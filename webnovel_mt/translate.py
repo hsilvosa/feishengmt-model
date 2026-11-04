@@ -5,7 +5,7 @@ Backends:
   hf            transformers, loading the merged model directory or the Hugging Face repo id
 
 Examples:
-  llama-server -m hy-mt2-wuxia-Q4_K_M.gguf -c 8192 -np 4 --jinja --port 8080
+  llama-server -m feishengmt-Q4_K_M.gguf -c 8192 -np 4 --jinja --port 8080
   webnovel-translate chapter.txt -o chapter.en.txt --backend llama-server --url http://127.0.0.1:8080
   webnovel-translate chapter.txt -o chapter.en.txt --backend hf --model ./merged_model
 """

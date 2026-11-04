@@ -2,7 +2,7 @@
 # Convert a merged Hugging Face checkpoint to GGUF (F16) and quantize it.
 #
 # Usage: scripts/quantize/make_gguf.sh <merged_model_dir> <output_prefix> [quant ...]
-#   e.g. scripts/quantize/make_gguf.sh work/merged_model work/hy-mt2-wuxia Q8_0 Q4_K_M
+#   e.g. scripts/quantize/make_gguf.sh work/merged_model work/feishengmt Q8_0 Q4_K_M
 #
 # Environment:
 #   LLAMA_CPP_SRC   llama.cpp source checkout (provides convert_hf_to_gguf.py); use the same revision as the binaries

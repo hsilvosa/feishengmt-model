@@ -8,7 +8,7 @@ dist/
 *.bin
 *.pt
 
-# Anything that contains corpus text (copyrighted web-novel translations) must stay out of the repository
+# Anything that contains corpus text (web-novel parallel corpus) must stay out of the repository
 /data/
 sample.json
 eval_chapters.json

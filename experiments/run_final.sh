@@ -15,8 +15,8 @@ $PY "$REPO/scripts/eval/term_items.py"                                    # buil
 $PY "$REPO/scripts/eval/term_eval.py" ft_gloss gloss
 
 $PY "$REPO/scripts/train/merge_adapter.py" ft_gloss merged_model
-"$REPO/scripts/quantize/make_gguf.sh" merged_model hy-mt2-wuxia Q4_K_M
-GLOSS=1 $PY "$REPO/scripts/quantize/eval_gguf.py" "$WEBNOVEL_WORK/hy-mt2-wuxia-Q4_K_M.gguf" q4_gloss
+"$REPO/scripts/quantize/make_gguf.sh" merged_model feishengmt Q4_K_M
+GLOSS=1 $PY "$REPO/scripts/quantize/eval_gguf.py" "$WEBNOVEL_WORK/feishengmt-Q4_K_M.gguf" q4_gloss
 
 # chapter-level tests (windowed mode with dialogue-aware segmentation, glossary on)
 MODES=windowed GLOSS=1 QUOTES=1 $PY "$REPO/scripts/eval/chapter_eval.py" final ft_gloss

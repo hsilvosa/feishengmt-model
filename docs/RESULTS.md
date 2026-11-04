@@ -7,7 +7,7 @@ point on this sample are within noise. Where a bootstrap confidence interval was
 
 * Base model: `tencent/Hy-MT2-1.8B` (Apache-2.0). Fine-tuning: LoRA r=16, alpha=32, all attention and MLP projections,
   learning rate 2e-4, one epoch, bf16, RTX 3060 12 GB.
-* Training data: the training splits of a Chinese-English web-novel corpus of fan translations (sentence-level
+* Training data: the training splits of a Chinese-English web-novel corpus (sentence-level
   segments, 100-400 character paragraphs). The corpus is not redistributed.
 * Evaluation sample: 150 sentences (10-150 characters) and 20 paragraphs (150-400 characters) drawn with a fixed seed
   from held-out splits, plus 4 held-out chapters (~3,200 Chinese characters each). `scripts/prepare/make_sample.py`
@@ -15,7 +15,7 @@ point on this sample are within noise. Where a bootstrap confidence interval was
 * Leakage control: the paragraph-level data overlaps the sentence-level test split, so every training example sharing a
   20-character source shingle with the evaluation sample or the evaluation chapters is dropped before sampling
   (`train_lora.py`). The 5k+1k model (`LoRA 5k sent + 1k para`) was trained with an earlier sentence-level filter only.
-* Metrics: SacreBLEU, chrF, and COMET (`Unbabel/wmt22-comet-da`, Chinese source). References are fan translations with
+* Metrics: SacreBLEU, chrF, and COMET (`Unbabel/wmt22-comet-da`, Chinese source). References have
   their own conventions and noise, which depresses BLEU; chrF and COMET are more reliable here.
 
 ## 1. Base models, zero-shot
