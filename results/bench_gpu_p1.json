@@ -1,0 +1,31 @@
+{
+ "summary": {
+  "tag": "gpu_p1",
+  "parallel": 1,
+  "threads": "8",
+  "ngl": "99",
+  "mean_s_per_chapter": 20.2,
+  "tok_per_s": 131.0,
+  "words_per_s": 104.6,
+  "vram_over_baseline_mb": 1699,
+  "server_ram_peak_mb": 2157
+ },
+ "chapters": [
+  {
+   "id": "c135",
+   "zh_chars": 3162,
+   "pieces": 89,
+   "out_words": 1944,
+   "seconds": 18.9,
+   "gen_tokens": 2459
+  },
+  {
+   "id": "c20",
+   "zh_chars": 3401,
+   "pieces": 67,
+   "out_words": 2294,
+   "seconds": 21.6,
+   "gen_tokens": 2848
+  }
+ ]
+}

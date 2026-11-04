@@ -1,0 +1,1366 @@
+{
+ "前辈": {
+  "n": 140,
+  "top": [
+   {
+    "en": "senior",
+    "in_segments": 114,
+    "dice": 0.68
+   },
+   {
+    "en": "my",
+    "in_segments": 19,
+    "dice": 0.02
+   },
+   {
+    "en": "is",
+    "in_segments": 43,
+    "dice": 0.01
+   },
+   {
+    "en": "you",
+    "in_segments": 40,
+    "dice": 0.01
+   }
+  ]
+ },
+ "晚辈": {
+  "n": 44,
+  "top": [
+   {
+    "en": "junior",
+    "in_segments": 23,
+    "dice": 0.25
+   },
+   {
+    "en": "senior",
+    "in_segments": 14,
+    "dice": 0.12
+   },
+   {
+    "en": "martial",
+    "in_segments": 6,
+    "dice": 0.02
+   },
+   {
+    "en": "my",
+    "in_segments": 7,
+    "dice": 0.01
+   }
+  ]
+ },
+ "道友": {
+  "n": 25,
+  "top": [
+   {
+    "en": "fellow daoist",
+    "in_segments": 19,
+    "dice": 0.83
+   },
+   {
+    "en": "fellow daoist bai",
+    "in_segments": 8,
+    "dice": 0.47
+   },
+   {
+    "en": "daoist bai",
+    "in_segments": 8,
+    "dice": 0.47
+   },
+   {
+    "en": "fellow",
+    "in_segments": 24,
+    "dice": 0.4
+   }
+  ]
+ },
+ "师兄": {
+  "n": 127,
+  "top": [
+   {
+    "en": "elder brother",
+    "in_segments": 35,
+    "dice": 0.39
+   },
+   {
+    "en": "martial brother",
+    "in_segments": 27,
+    "dice": 0.25
+   },
+   {
+    "en": "brother",
+    "in_segments": 101,
+    "dice": 0.2
+   },
+   {
+    "en": "older",
+    "in_segments": 17,
+    "dice": 0.17
+   }
+  ]
+ },
+ "师弟": {
+  "n": 80,
+  "top": [
+   {
+    "en": "junior brother",
+    "in_segments": 36,
+    "dice": 0.56
+   },
+   {
+    "en": "junior",
+    "in_segments": 39,
+    "dice": 0.35
+   },
+   {
+    "en": "junior brother bai",
+    "in_segments": 12,
+    "dice": 0.26
+   },
+   {
+    "en": "brother bai",
+    "in_segments": 12,
+    "dice": 0.23
+   }
+  ]
+ },
+ "师姐": {
+  "n": 26,
+  "top": [
+   {
+    "en": "elder sister",
+    "in_segments": 13,
+    "dice": 0.55
+   },
+   {
+    "en": "senior sister",
+    "in_segments": 9,
+    "dice": 0.5
+   },
+   {
+    "en": "sister zhou",
+    "in_segments": 6,
+    "dice": 0.38
+   },
+   {
+    "en": "elder sister zhou",
+    "in_segments": 6,
+    "dice": 0.38
+   }
+  ]
+ },
+ "师妹": {
+  "n": 29,
+  "top": [
+   {
+    "en": "martial sister",
+    "in_segments": 16,
+    "dice": 0.68
+   },
+   {
+    "en": "your martial sister",
+    "in_segments": 7,
+    "dice": 0.39
+   },
+   {
+    "en": "junior sister",
+    "in_segments": 6,
+    "dice": 0.32
+   },
+   {
+    "en": "sister",
+    "in_segments": 26,
+    "dice": 0.3
+   }
+  ]
+ },
+ "师父": {
+  "n": 445,
+  "top": [
+   {
+    "en": "master",
+    "in_segments": 319,
+    "dice": 0.32
+   },
+   {
+    "en": "masters",
+    "in_segments": 67,
+    "dice": 0.13
+   },
+   {
+    "en": "your",
+    "in_segments": 69,
+    "dice": 0.07
+   },
+   {
+    "en": "my",
+    "in_segments": 75,
+    "dice": 0.06
+   }
+  ]
+ },
+ "师尊": {
+  "n": 71,
+  "top": [
+   {
+    "en": "his master",
+    "in_segments": 24,
+    "dice": 0.32
+   },
+   {
+    "en": "bai hao",
+    "in_segments": 15,
+    "dice": 0.08
+   },
+   {
+    "en": "master",
+    "in_segments": 58,
+    "dice": 0.07
+   },
+   {
+    "en": "hao",
+    "in_segments": 15,
+    "dice": 0.06
+   }
+  ]
+ },
+ "师叔": {
+  "n": 46,
+  "top": [
+   {
+    "en": "martial uncle",
+    "in_segments": 20,
+    "dice": 0.58
+   },
+   {
+    "en": "sect uncle",
+    "in_segments": 14,
+    "dice": 0.47
+   },
+   {
+    "en": "uncle bai",
+    "in_segments": 9,
+    "dice": 0.33
+   },
+   {
+    "en": "sect uncle bai",
+    "in_segments": 9,
+    "dice": 0.33
+   }
+  ]
+ },
+ "弟子": {
+  "n": 503,
+  "top": [
+   {
+    "en": "disciples",
+    "in_segments": 270,
+    "dice": 0.6
+   },
+   {
+    "en": "disciple",
+    "in_segments": 122,
+    "dice": 0.32
+   },
+   {
+    "en": "sect disciples",
+    "in_segments": 66,
+    "dice": 0.23
+   },
+   {
+    "en": "sect",
+    "in_segments": 171,
+    "dice": 0.21
+   }
+  ]
+ },
+ "掌门": {
+  "n": 30,
+  "top": [
+   {
+    "en": "sect leader",
+    "in_segments": 20,
+    "dice": 0.6
+   },
+   {
+    "en": "the sect leader",
+    "in_segments": 13,
+    "dice": 0.54
+   },
+   {
+    "en": "sect leader and",
+    "in_segments": 5,
+    "dice": 0.29
+   },
+   {
+    "en": "the junior brother",
+    "in_segments": 5,
+    "dice": 0.27
+   }
+  ]
+ },
+ "长老": {
+  "n": 452,
+  "top": [
+   {
+    "en": "elder",
+    "in_segments": 337,
+    "dice": 0.59
+   },
+   {
+    "en": "supreme elder",
+    "in_segments": 171,
+    "dice": 0.52
+   },
+   {
+    "en": "supreme",
+    "in_segments": 191,
+    "dice": 0.51
+   },
+   {
+    "en": "first supreme",
+    "in_segments": 141,
+    "dice": 0.46
+   }
+  ]
+ },
+ "宗主": {
+  "n": 10,
+  "top": [
+   {
+    "en": "sect leader",
+    "in_segments": 6,
+    "dice": 0.26
+   },
+   {
+    "en": "of shadow sect",
+    "in_segments": 3,
+    "dice": 0.18
+   },
+   {
+    "en": "of shadow",
+    "in_segments": 3,
+    "dice": 0.13
+   },
+   {
+    "en": "shadow sect",
+    "in_segments": 3,
+    "dice": 0.04
+   }
+  ]
+ },
+ "少爷": {
+  "n": 10,
+  "top": [
+   {
+    "en": "young master fang",
+    "in_segments": 4,
+    "dice": 0.47
+   },
+   {
+    "en": "master fang",
+    "in_segments": 4,
+    "dice": 0.44
+   },
+   {
+    "en": "young master",
+    "in_segments": 10,
+    "dice": 0.25
+   },
+   {
+    "en": "young",
+    "in_segments": 10,
+    "dice": 0.03
+   }
+  ]
+ },
+ "小姐": {
+  "n": 82,
+  "top": [
+   {
+    "en": "miss",
+    "in_segments": 37,
+    "dice": 0.28
+   },
+   {
+    "en": "missy",
+    "in_segments": 13,
+    "dice": 0.27
+   },
+   {
+    "en": "miss cheng",
+    "in_segments": 16,
+    "dice": 0.23
+   },
+   {
+    "en": "young lady",
+    "in_segments": 10,
+    "dice": 0.19
+   }
+  ]
+ },
+ "公子": {
+  "n": 88,
+  "top": [
+   {
+    "en": "young master",
+    "in_segments": 31,
+    "dice": 0.39
+   },
+   {
+    "en": "young",
+    "in_segments": 49,
+    "dice": 0.12
+   },
+   {
+    "en": "the young",
+    "in_segments": 15,
+    "dice": 0.09
+   },
+   {
+    "en": "master",
+    "in_segments": 32,
+    "dice": 0.04
+   }
+  ]
+ },
+ "姑娘": {
+  "n": 208,
+  "top": [
+   {
+    "en": "lady white",
+    "in_segments": 55,
+    "dice": 0.42
+   },
+   {
+    "en": "lady white rabbit",
+    "in_segments": 49,
+    "dice": 0.38
+   },
+   {
+    "en": "lady",
+    "in_segments": 82,
+    "dice": 0.37
+   },
+   {
+    "en": "white rabbit",
+    "in_segments": 49,
+    "dice": 0.37
+   }
+  ]
+ },
+ "大侠": {
+  "n": 9,
+  "top": [
+   {
+    "en": "ke daxia",
+    "in_segments": 5,
+    "dice": 0.71
+   },
+   {
+    "en": "daxia",
+    "in_segments": 5,
+    "dice": 0.71
+   },
+   {
+    "en": "hero ke",
+    "in_segments": 3,
+    "dice": 0.5
+   },
+   {
+    "en": "hero",
+    "in_segments": 4,
+    "dice": 0.1
+   }
+  ]
+ },
+ "在下": {
+  "n": 103,
+  "top": [
+   {
+    "en": "i have",
+    "in_segments": 14,
+    "dice": 0.04
+   },
+   {
+    "en": "i am",
+    "in_segments": 16,
+    "dice": 0.04
+   },
+   {
+    "en": "am",
+    "in_segments": 16,
+    "dice": 0.03
+   },
+   {
+    "en": "i",
+    "in_segments": 50,
+    "dice": 0.02
+   }
+  ]
+ },
+ "老夫": {
+  "n": 111,
+  "top": [
+   {
+    "en": "me",
+    "in_segments": 28,
+    "dice": 0.03
+   },
+   {
+    "en": "your",
+    "in_segments": 22,
+    "dice": 0.03
+   },
+   {
+    "en": "my",
+    "in_segments": 27,
+    "dice": 0.02
+   },
+   {
+    "en": "i",
+    "in_segments": 63,
+    "dice": 0.02
+   }
+  ]
+ },
+ "本座": {
+  "n": 4,
+  "top": [
+   {
+    "en": "i have",
+    "in_segments": 3,
+    "dice": 0.01
+   },
+   {
+    "en": "have",
+    "in_segments": 4,
+    "dice": 0.0
+   },
+   {
+    "en": "i",
+    "in_segments": 4,
+    "dice": 0.0
+   },
+   {
+    "en": "you",
+    "in_segments": 4,
+    "dice": 0.0
+   }
+  ]
+ },
+ "小侄": {
+  "n": 6,
+  "top": []
+ },
+ "贤侄": {
+  "n": 21,
+  "top": [
+   {
+    "en": "nephew guo",
+    "in_segments": 7,
+    "dice": 0.5
+   },
+   {
+    "en": "nephew",
+    "in_segments": 10,
+    "dice": 0.23
+   },
+   {
+    "en": "test was",
+    "in_segments": 3,
+    "dice": 0.2
+   },
+   {
+    "en": "junior",
+    "in_segments": 8,
+    "dice": 0.1
+   }
+  ]
+ },
+ "贤弟": {
+  "n": 12,
+  "top": [
+   {
+    "en": "brother huang",
+    "in_segments": 5,
+    "dice": 0.48
+   },
+   {
+    "en": "yang kang",
+    "in_segments": 3,
+    "dice": 0.02
+   },
+   {
+    "en": "brother",
+    "in_segments": 10,
+    "dice": 0.02
+   },
+   {
+    "en": "kang",
+    "in_segments": 3,
+    "dice": 0.02
+   }
+  ]
+ },
+ "世伯": {
+  "n": 3,
+  "top": [
+   {
+    "en": "uncle",
+    "in_segments": 3,
+    "dice": 0.03
+   }
+  ]
+ },
+ "魔道": {
+  "n": 196,
+  "top": [
+   {
+    "en": "demonic path",
+    "in_segments": 141,
+    "dice": 0.83
+   },
+   {
+    "en": "demonic",
+    "in_segments": 191,
+    "dice": 0.83
+   },
+   {
+    "en": "demonic path gu",
+    "in_segments": 65,
+    "dice": 0.5
+   },
+   {
+    "en": "the demonic",
+    "in_segments": 58,
+    "dice": 0.42
+   }
+  ]
+ },
+ "正道": {
+  "n": 298,
+  "top": [
+   {
+    "en": "righteous path",
+    "in_segments": 258,
+    "dice": 0.92
+   },
+   {
+    "en": "righteous",
+    "in_segments": 279,
+    "dice": 0.9
+   },
+   {
+    "en": "the righteous",
+    "in_segments": 117,
+    "dice": 0.55
+   },
+   {
+    "en": "the righteous path",
+    "in_segments": 105,
+    "dice": 0.52
+   }
+  ]
+ },
+ "仙窍": {
+  "n": 615,
+  "top": [
+   {
+    "en": "immortal aperture",
+    "in_segments": 480,
+    "dice": 0.87
+   },
+   {
+    "en": "aperture",
+    "in_segments": 490,
+    "dice": 0.76
+   },
+   {
+    "en": "sovereign immortal",
+    "in_segments": 212,
+    "dice": 0.47
+   },
+   {
+    "en": "sovereign immortal aperture",
+    "in_segments": 187,
+    "dice": 0.47
+   }
+  ]
+ },
+ "元石": {
+  "n": 255,
+  "top": [
+   {
+    "en": "stones",
+    "in_segments": 223,
+    "dice": 0.83
+   },
+   {
+    "en": "primeval stones",
+    "in_segments": 113,
+    "dice": 0.61
+   },
+   {
+    "en": "immortal essence stones",
+    "in_segments": 112,
+    "dice": 0.61
+   },
+   {
+    "en": "essence stones",
+    "in_segments": 112,
+    "dice": 0.61
+   }
+  ]
+ },
+ "真元": {
+  "n": 182,
+  "top": [
+   {
+    "en": "primeval essence",
+    "in_segments": 160,
+    "dice": 0.91
+   },
+   {
+    "en": "primeval",
+    "in_segments": 172,
+    "dice": 0.69
+   },
+   {
+    "en": "essence",
+    "in_segments": 161,
+    "dice": 0.37
+   },
+   {
+    "en": "stage",
+    "in_segments": 25,
+    "dice": 0.1
+   }
+  ]
+ },
+ "仙元": {
+  "n": 353,
+  "top": [
+   {
+    "en": "immortal essence",
+    "in_segments": 340,
+    "dice": 0.98
+   },
+   {
+    "en": "essence",
+    "in_segments": 344,
+    "dice": 0.66
+   },
+   {
+    "en": "immortal essence stones",
+    "in_segments": 112,
+    "dice": 0.48
+   },
+   {
+    "en": "essence stones",
+    "in_segments": 112,
+    "dice": 0.48
+   }
+  ]
+ },
+ "福地": {
+  "n": 722,
+  "top": [
+   {
+    "en": "blessed",
+    "in_segments": 699,
+    "dice": 0.97
+   },
+   {
+    "en": "blessed land",
+    "in_segments": 624,
+    "dice": 0.92
+   },
+   {
+    "en": "land",
+    "in_segments": 633,
+    "dice": 0.64
+   },
+   {
+    "en": "ya blessed",
+    "in_segments": 163,
+    "dice": 0.37
+   }
+  ]
+ },
+ "洞天": {
+  "n": 328,
+  "top": [
+   {
+    "en": "grotto-heaven",
+    "in_segments": 230,
+    "dice": 0.82
+   },
+   {
+    "en": "grotto-heavens",
+    "in_segments": 48,
+    "dice": 0.26
+   },
+   {
+    "en": "heaven",
+    "in_segments": 45,
+    "dice": 0.05
+   },
+   {
+    "en": "heavenly",
+    "in_segments": 41,
+    "dice": 0.04
+   }
+  ]
+ },
+ "储物袋": {
+  "n": 103,
+  "top": [
+   {
+    "en": "of holding",
+    "in_segments": 84,
+    "dice": 0.82
+   },
+   {
+    "en": "bag of holding",
+    "in_segments": 77,
+    "dice": 0.81
+   },
+   {
+    "en": "bag of",
+    "in_segments": 77,
+    "dice": 0.77
+   },
+   {
+    "en": "bag",
+    "in_segments": 78,
+    "dice": 0.72
+   }
+  ]
+ },
+ "灵石": {
+  "n": 23,
+  "top": [
+   {
+    "en": "spirit stones",
+    "in_segments": 19,
+    "dice": 0.84
+   },
+   {
+    "en": "the spirit stones",
+    "in_segments": 5,
+    "dice": 0.33
+   },
+   {
+    "en": "spirit stone",
+    "in_segments": 3,
+    "dice": 0.23
+   },
+   {
+    "en": "of spirit stones",
+    "in_segments": 3,
+    "dice": 0.23
+   }
+  ]
+ },
+ "丹药": {
+  "n": 132,
+  "top": [
+   {
+    "en": "medicinal",
+    "in_segments": 80,
+    "dice": 0.59
+   },
+   {
+    "en": "medicinal pills",
+    "in_segments": 44,
+    "dice": 0.5
+   },
+   {
+    "en": "pills",
+    "in_segments": 64,
+    "dice": 0.43
+   },
+   {
+    "en": "medicinal pill",
+    "in_segments": 33,
+    "dice": 0.38
+   }
+  ]
+ },
+ "金丹": {
+  "n": 30,
+  "top": [
+   {
+    "en": "gold core",
+    "in_segments": 26,
+    "dice": 0.93
+   },
+   {
+    "en": "the gold core",
+    "in_segments": 9,
+    "dice": 0.46
+   },
+   {
+    "en": "heaven-dao gold core",
+    "in_segments": 8,
+    "dice": 0.42
+   },
+   {
+    "en": "heaven-dao gold",
+    "in_segments": 8,
+    "dice": 0.42
+   }
+  ]
+ },
+ "元婴": {
+  "n": 141,
+  "top": [
+   {
+    "en": "nascent soul",
+    "in_segments": 120,
+    "dice": 0.86
+   },
+   {
+    "en": "nascent",
+    "in_segments": 124,
+    "dice": 0.85
+   },
+   {
+    "en": "nascent soul stage",
+    "in_segments": 39,
+    "dice": 0.43
+   },
+   {
+    "en": "soul stage",
+    "in_segments": 39,
+    "dice": 0.43
+   }
+  ]
+ },
+ "渡劫": {
+  "n": 58,
+  "top": [
+   {
+    "en": "tribulation",
+    "in_segments": 44,
+    "dice": 0.37
+   },
+   {
+    "en": "the tribulation",
+    "in_segments": 12,
+    "dice": 0.28
+   },
+   {
+    "en": "undergo tribulation",
+    "in_segments": 7,
+    "dice": 0.21
+   },
+   {
+    "en": "undergo",
+    "in_segments": 10,
+    "dice": 0.21
+   }
+  ]
+ },
+ "修为": {
+  "n": 643,
+  "top": [
+   {
+    "en": "cultivation",
+    "in_segments": 509,
+    "dice": 0.69
+   },
+   {
+    "en": "cultivation base",
+    "in_segments": 257,
+    "dice": 0.56
+   },
+   {
+    "en": "base",
+    "in_segments": 257,
+    "dice": 0.53
+   },
+   {
+    "en": "his cultivation",
+    "in_segments": 156,
+    "dice": 0.37
+   }
+  ]
+ },
+ "宗门": {
+  "n": 186,
+  "top": [
+   {
+    "en": "the sect",
+    "in_segments": 83,
+    "dice": 0.4
+   },
+   {
+    "en": "sects",
+    "in_segments": 45,
+    "dice": 0.22
+   },
+   {
+    "en": "sect",
+    "in_segments": 130,
+    "dice": 0.2
+   },
+   {
+    "en": "spirit stream",
+    "in_segments": 25,
+    "dice": 0.15
+   }
+  ]
+ },
+ "外门": {
+  "n": 74,
+  "top": [
+   {
+    "en": "outer sect",
+    "in_segments": 56,
+    "dice": 0.85
+   },
+   {
+    "en": "outer",
+    "in_segments": 60,
+    "dice": 0.8
+   },
+   {
+    "en": "outer sect disciples",
+    "in_segments": 34,
+    "dice": 0.63
+   },
+   {
+    "en": "sect disciples",
+    "in_segments": 36,
+    "dice": 0.49
+   }
+  ]
+ },
+ "内门": {
+  "n": 37,
+  "top": [
+   {
+    "en": "inner sect",
+    "in_segments": 34,
+    "dice": 0.91
+   },
+   {
+    "en": "inner sect disciples",
+    "in_segments": 20,
+    "dice": 0.7
+   },
+   {
+    "en": "inner",
+    "in_segments": 36,
+    "dice": 0.57
+   },
+   {
+    "en": "the inner sect",
+    "in_segments": 14,
+    "dice": 0.53
+   }
+  ]
+ },
+ "内力": {
+  "n": 26,
+  "top": [
+   {
+    "en": "internal energy strength",
+    "in_segments": 6,
+    "dice": 0.38
+   },
+   {
+    "en": "energy strength",
+    "in_segments": 6,
+    "dice": 0.38
+   },
+   {
+    "en": "internal energy",
+    "in_segments": 16,
+    "dice": 0.31
+   },
+   {
+    "en": "the flute sound",
+    "in_segments": 6,
+    "dice": 0.31
+   }
+  ]
+ },
+ "内功": {
+  "n": 75,
+  "top": [
+   {
+    "en": "internal energy",
+    "in_segments": 32,
+    "dice": 0.42
+   },
+   {
+    "en": "neigong",
+    "in_segments": 20,
+    "dice": 0.39
+   },
+   {
+    "en": "internal",
+    "in_segments": 36,
+    "dice": 0.33
+   },
+   {
+    "en": "his internal",
+    "in_segments": 10,
+    "dice": 0.19
+   }
+  ]
+ },
+ "武功": {
+  "n": 314,
+  "top": [
+   {
+    "en": "martial arts",
+    "in_segments": 125,
+    "dice": 0.42
+   },
+   {
+    "en": "arts",
+    "in_segments": 125,
+    "dice": 0.42
+   },
+   {
+    "en": "martial",
+    "in_segments": 193,
+    "dice": 0.41
+   },
+   {
+    "en": "martial art",
+    "in_segments": 53,
+    "dice": 0.25
+   }
+  ]
+ },
+ "轻功": {
+  "n": 22,
+  "top": [
+   {
+    "en": "lightness",
+    "in_segments": 17,
+    "dice": 0.61
+   },
+   {
+    "en": "lightness kungfu",
+    "in_segments": 10,
+    "dice": 0.53
+   },
+   {
+    "en": "kungfu",
+    "in_segments": 10,
+    "dice": 0.5
+   },
+   {
+    "en": "his lightness kungfu",
+    "in_segments": 7,
+    "dice": 0.44
+   }
+  ]
+ },
+ "江湖": {
+  "n": 59,
+  "top": [
+   {
+    "en": "jianghu",
+    "in_segments": 24,
+    "dice": 0.52
+   },
+   {
+    "en": "the jianghu",
+    "in_segments": 8,
+    "dice": 0.22
+   },
+   {
+    "en": "name",
+    "in_segments": 9,
+    "dice": 0.05
+   },
+   {
+    "en": "martial",
+    "in_segments": 11,
+    "dice": 0.03
+   }
+  ]
+ },
+ "武林": {
+  "n": 35,
+  "top": [
+   {
+    "en": "wulin",
+    "in_segments": 9,
+    "dice": 0.4
+   },
+   {
+    "en": "the martial",
+    "in_segments": 7,
+    "dice": 0.18
+   },
+   {
+    "en": "heroes",
+    "in_segments": 5,
+    "dice": 0.11
+   },
+   {
+    "en": "saber",
+    "in_segments": 5,
+    "dice": 0.1
+   }
+  ]
+ },
+ "蛊师": {
+  "n": 850,
+  "top": [
+   {
+    "en": "gu masters",
+    "in_segments": 410,
+    "dice": 0.64
+   },
+   {
+    "en": "gu master",
+    "in_segments": 361,
+    "dice": 0.58
+   },
+   {
+    "en": "masters",
+    "in_segments": 411,
+    "dice": 0.56
+   },
+   {
+    "en": "master",
+    "in_segments": 363,
+    "dice": 0.3
+   }
+  ]
+ },
+ "蛊仙": {
+  "n": 2601,
+  "top": [
+   {
+    "en": "gu immortals",
+    "in_segments": 1458,
+    "dice": 0.71
+   },
+   {
+    "en": "immortals",
+    "in_segments": 1477,
+    "dice": 0.67
+   },
+   {
+    "en": "gu immortal",
+    "in_segments": 961,
+    "dice": 0.53
+   },
+   {
+    "en": "gu",
+    "in_segments": 2486,
+    "dice": 0.47
+   }
+  ]
+ },
+ "蛊虫": {
+  "n": 666,
+  "top": [
+   {
+    "en": "gu worms",
+    "in_segments": 372,
+    "dice": 0.7
+   },
+   {
+    "en": "worms",
+    "in_segments": 372,
+    "dice": 0.69
+   },
+   {
+    "en": "gu worm",
+    "in_segments": 167,
+    "dice": 0.4
+   },
+   {
+    "en": "worm",
+    "in_segments": 168,
+    "dice": 0.37
+   }
+  ]
+ },
+ "杀招": {
+  "n": 1406,
+  "top": [
+   {
+    "en": "killer",
+    "in_segments": 1268,
+    "dice": 0.93
+   },
+   {
+    "en": "killer move",
+    "in_segments": 954,
+    "dice": 0.8
+   },
+   {
+    "en": "move",
+    "in_segments": 973,
+    "dice": 0.63
+   },
+   {
+    "en": "immortal killer",
+    "in_segments": 405,
+    "dice": 0.45
+   }
+  ]
+ },
+ "时辰": {
+  "n": 120,
+  "top": [
+   {
+    "en": "hours",
+    "in_segments": 71,
+    "dice": 0.72
+   },
+   {
+    "en": "hour",
+    "in_segments": 30,
+    "dice": 0.36
+   },
+   {
+    "en": "two hours",
+    "in_segments": 21,
+    "dice": 0.3
+   },
+   {
+    "en": "an hour",
+    "in_segments": 22,
+    "dice": 0.3
+   }
+  ]
+ },
+ "炉鼎": {
+  "n": 6,
+  "top": [
+   {
+    "en": "test tube",
+    "in_segments": 3,
+    "dice": 0.67
+   },
+   {
+    "en": "tube",
+    "in_segments": 3,
+    "dice": 0.55
+   },
+   {
+    "en": "cauldron",
+    "in_segments": 3,
+    "dice": 0.1
+   },
+   {
+    "en": "test",
+    "in_segments": 3,
+    "dice": 0.06
+   }
+  ]
+ }
+}

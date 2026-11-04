@@ -1,0 +1,23 @@
+{
+ "summary": {
+  "tag": "cpu_p4",
+  "parallel": 4,
+  "threads": "8",
+  "ngl": "0",
+  "mean_s_per_chapter": 56.9,
+  "tok_per_s": 42.9,
+  "words_per_s": 33.9,
+  "vram_over_baseline_mb": 87,
+  "server_ram_peak_mb": 2003
+ },
+ "chapters": [
+  {
+   "id": "c135",
+   "zh_chars": 3162,
+   "pieces": 89,
+   "out_words": 1931,
+   "seconds": 56.9,
+   "gen_tokens": 2443
+  }
+ ]
+}

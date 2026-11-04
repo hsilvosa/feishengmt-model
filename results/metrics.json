@@ -1,0 +1,291 @@
+{
+ "gemma": {
+  "label": "Gemma 4 E2B (base)",
+  "gen_seconds": 1894.9,
+  "gen_tokens": 7667,
+  "sentence": {
+   "n": 150,
+   "bleu": 12.0,
+   "chrf": 40.3,
+   "untranslated_cjk": 10
+  },
+  "paragraph": {
+   "n": 20,
+   "bleu": 10.0,
+   "chrf": 44.7,
+   "untranslated_cjk": 1
+  }
+ },
+ "gloss_q4g": {
+  "label": "Final, GGUF Q4_K_M, glossary prompt",
+  "gen_seconds": 34.1,
+  "gen_tokens": 7212,
+  "sentence": {
+   "n": 150,
+   "bleu": 22.1,
+   "chrf": 47.0,
+   "untranslated_cjk": 0
+  },
+  "paragraph": {
+   "n": 20,
+   "bleu": 15.2,
+   "chrf": 46.9,
+   "untranslated_cjk": 0
+  }
+ },
+ "gloss_q4p": {
+  "label": "Final, GGUF Q4_K_M, plain prompt",
+  "gen_seconds": 32.7,
+  "gen_tokens": 7143,
+  "sentence": {
+   "n": 150,
+   "bleu": 20.8,
+   "chrf": 46.1,
+   "untranslated_cjk": 0
+  },
+  "paragraph": {
+   "n": 20,
+   "bleu": 15.4,
+   "chrf": 46.1,
+   "untranslated_cjk": 0
+  }
+ },
+ "hy": {
+  "label": "Hy-MT2-1.8B (base)",
+  "gen_seconds": 112.7,
+  "gen_tokens": 8151,
+  "sentence": {
+   "n": 150,
+   "bleu": 10.5,
+   "chrf": 38.6,
+   "untranslated_cjk": 1
+  },
+  "paragraph": {
+   "n": 20,
+   "bleu": 8.9,
+   "chrf": 43.4,
+   "untranslated_cjk": 0
+  }
+ },
+ "hy_ft": {
+  "label": "LoRA 5k sent + 1k para",
+  "gen_seconds": 96.1,
+  "gen_tokens": 7230,
+  "sentence": {
+   "n": 150,
+   "bleu": 19.5,
+   "chrf": 44.6,
+   "untranslated_cjk": 1
+  },
+  "paragraph": {
+   "n": 20,
+   "bleu": 13.7,
+   "chrf": 45.4,
+   "untranslated_cjk": 0
+  }
+ },
+ "hy_gloss_g": {
+  "label": "Final, glossary prompt",
+  "gen_seconds": 97.0,
+  "gen_tokens": 7202,
+  "sentence": {
+   "n": 150,
+   "bleu": 22.9,
+   "chrf": 47.9,
+   "untranslated_cjk": 0
+  },
+  "paragraph": {
+   "n": 20,
+   "bleu": 16.1,
+   "chrf": 47.1,
+   "untranslated_cjk": 0
+  }
+ },
+ "hy_gloss_p": {
+  "label": "Final (20k + 3k, glossary-trained), plain prompt",
+  "gen_seconds": 96.9,
+  "gen_tokens": 7206,
+  "sentence": {
+   "n": 150,
+   "bleu": 21.5,
+   "chrf": 46.4,
+   "untranslated_cjk": 0
+  },
+  "paragraph": {
+   "n": 20,
+   "bleu": 15.7,
+   "chrf": 47.0,
+   "untranslated_cjk": 0
+  }
+ },
+ "hy_p3k": {
+  "label": "LoRA 5k sent + 3k para",
+  "gen_seconds": 98.2,
+  "gen_tokens": 7164,
+  "sentence": {
+   "n": 150,
+   "bleu": 20.8,
+   "chrf": 45.9,
+   "untranslated_cjk": 0
+  },
+  "paragraph": {
+   "n": 20,
+   "bleu": 15.3,
+   "chrf": 46.7,
+   "untranslated_cjk": 0
+  }
+ },
+ "hy_s10k": {
+  "label": "LoRA 10k sent + 1k para",
+  "gen_seconds": 108.6,
+  "gen_tokens": 7136,
+  "sentence": {
+   "n": 150,
+   "bleu": 21.5,
+   "chrf": 46.4,
+   "untranslated_cjk": 0
+  },
+  "paragraph": {
+   "n": 20,
+   "bleu": 15.1,
+   "chrf": 45.7,
+   "untranslated_cjk": 0
+  }
+ },
+ "hy_s20k": {
+  "label": "LoRA 20k sent + 1k para",
+  "gen_seconds": 92.6,
+  "gen_tokens": 7140,
+  "sentence": {
+   "n": 150,
+   "bleu": 22.5,
+   "chrf": 47.2,
+   "untranslated_cjk": 0
+  },
+  "paragraph": {
+   "n": 20,
+   "bleu": 14.8,
+   "chrf": 45.9,
+   "untranslated_cjk": 0
+  }
+ },
+ "hy_s20k_g": {
+  "label": "LoRA 20k + 1k, glossary prompt",
+  "gen_seconds": 101.5,
+  "gen_tokens": 7167,
+  "sentence": {
+   "n": 150,
+   "bleu": 22.6,
+   "chrf": 46.9,
+   "untranslated_cjk": 0
+  },
+  "paragraph": {
+   "n": 20,
+   "bleu": 15.0,
+   "chrf": 46.1,
+   "untranslated_cjk": 0
+  }
+ },
+ "hy_s2k": {
+  "label": "LoRA 2k sent + 1k para",
+  "gen_seconds": 100.4,
+  "gen_tokens": 7240,
+  "sentence": {
+   "n": 150,
+   "bleu": 18.0,
+   "chrf": 43.3,
+   "untranslated_cjk": 0
+  },
+  "paragraph": {
+   "n": 20,
+   "bleu": 12.6,
+   "chrf": 45.0,
+   "untranslated_cjk": 0
+  }
+ },
+ "index": {
+  "label": "Index-Translate-2B (base)",
+  "gen_seconds": 108.3,
+  "gen_tokens": 8186,
+  "sentence": {
+   "n": 150,
+   "bleu": 10.6,
+   "chrf": 41.0,
+   "untranslated_cjk": 3
+  },
+  "paragraph": {
+   "n": 20,
+   "bleu": 10.5,
+   "chrf": 45.2,
+   "untranslated_cjk": 1
+  }
+ },
+ "q_f16": {
+  "label": "GGUF F16 (5k + 1k model)",
+  "gen_seconds": 94.7,
+  "gen_tokens": 7239,
+  "sentence": {
+   "n": 150,
+   "bleu": 19.1,
+   "chrf": 44.2,
+   "untranslated_cjk": 1
+  },
+  "paragraph": {
+   "n": 20,
+   "bleu": 13.9,
+   "chrf": 45.6,
+   "untranslated_cjk": 0
+  }
+ },
+ "q_Q4_K_M": {
+  "label": "GGUF Q4_K_M (5k + 1k model)",
+  "gen_seconds": 35.1,
+  "gen_tokens": 7154,
+  "sentence": {
+   "n": 150,
+   "bleu": 19.0,
+   "chrf": 44.1,
+   "untranslated_cjk": 0
+  },
+  "paragraph": {
+   "n": 20,
+   "bleu": 12.8,
+   "chrf": 45.2,
+   "untranslated_cjk": 0
+  }
+ },
+ "q_Q8_0": {
+  "label": "GGUF Q8_0 (5k + 1k model)",
+  "gen_seconds": 41.8,
+  "gen_tokens": 7251,
+  "sentence": {
+   "n": 150,
+   "bleu": 19.2,
+   "chrf": 44.2,
+   "untranslated_cjk": 1
+  },
+  "paragraph": {
+   "n": 20,
+   "bleu": 14.3,
+   "chrf": 46.1,
+   "untranslated_cjk": 0
+  }
+ },
+ "qwen": {
+  "label": "Qwen3.5-2B (base)",
+  "gen_seconds": 111.3,
+  "gen_tokens": 7855,
+  "sentence": {
+   "n": 150,
+   "bleu": 9.2,
+   "chrf": 36.3,
+   "untranslated_cjk": 10
+  },
+  "paragraph": {
+   "n": 20,
+   "bleu": 7.9,
+   "chrf": 41.8,
+   "untranslated_cjk": 3
+  }
+ }
+}

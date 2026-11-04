@@ -1,0 +1,21 @@
+15:30:23 START chap_base
+15:44:45 END   chap_base (exit 0)
+15:44:45 START chap_ft_hy
+16:02:50 END   chap_ft_hy (exit 0)
+16:02:50 START train_p3k
+16:25:54 END   train_p3k (exit 0)
+16:25:54 START eval_p3k
+16:27:50 END   eval_p3k (exit 0)
+16:27:50 START train_s2k
+16:36:19 END   train_s2k (exit 0)
+16:36:20 START eval_s2k
+16:38:18 END   eval_s2k (exit 0)
+16:38:18 START train_s10k
+16:56:30 END   train_s10k (exit 0)
+16:56:30 START eval_s10k
+16:58:39 END   eval_s10k (exit 0)
+16:58:40 START train_s20k
+17:28:55 END   train_s20k (exit 0)
+17:28:55 START eval_s20k
+17:30:45 END   eval_s20k (exit 0)
+17:30:45 ALL DONE

@@ -1,0 +1,47 @@
+{
+ "summary": {
+  "tag": "gpu_p4b",
+  "parallel": 4,
+  "threads": "8",
+  "ngl": "99",
+  "mean_s_per_chapter": 12.7,
+  "tok_per_s": 207.0,
+  "words_per_s": 164.2,
+  "vram_over_baseline_mb": 1863,
+  "server_ram_peak_mb": 2719
+ },
+ "chapters": [
+  {
+   "id": "c135",
+   "zh_chars": 3162,
+   "pieces": 89,
+   "out_words": 1932,
+   "seconds": 12.4,
+   "gen_tokens": 2448
+  },
+  {
+   "id": "c20",
+   "zh_chars": 3401,
+   "pieces": 67,
+   "out_words": 2292,
+   "seconds": 13.5,
+   "gen_tokens": 2833
+  },
+  {
+   "id": "c172",
+   "zh_chars": 3181,
+   "pieces": 85,
+   "out_words": 2000,
+   "seconds": 13.2,
+   "gen_tokens": 2514
+  },
+  {
+   "id": "c34",
+   "zh_chars": 3157,
+   "pieces": 42,
+   "out_words": 2084,
+   "seconds": 11.5,
+   "gen_tokens": 2677
+  }
+ ]
+}

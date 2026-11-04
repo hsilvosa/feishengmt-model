@@ -1,0 +1,17 @@
+19:19:37 START train_gloss
+20:15:29 END   train_gloss (exit 0)
+20:15:29 START eval_gloss_plain
+20:17:46 END   eval_gloss_plain (exit 0)
+20:17:46 START eval_gloss_gloss
+20:19:39 END   eval_gloss_gloss (exit 0)
+20:19:39 START term_eval
+20:20:44 END   term_eval (exit 0)
+20:20:44 START term_eval_s20k
+20:21:48 END   term_eval_s20k (exit 0)
+20:21:48 START quantize
+20:23:23 END   quantize (exit 0)
+20:23:23 START eval_q4_gloss
+20:24:00 END   eval_q4_gloss (exit 0)
+20:24:00 START eval_q4_plain
+20:24:36 END   eval_q4_plain (exit 0)
+20:24:36 ALL DONE
