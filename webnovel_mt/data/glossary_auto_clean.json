@@ -1,0 +1,1528 @@
+[
+ {
+  "zh": "方源",
+  "en": "Fang Yuan",
+  "n": 8323,
+  "consistency": 0.8,
+  "dice": 0.92
+ },
+ {
+  "zh": "郭靖",
+  "en": "Guo Jing",
+  "n": 1626,
+  "consistency": 0.88,
+  "dice": 0.68
+ },
+ {
+  "zh": "黄蓉",
+  "en": "Huang Rong",
+  "n": 1256,
+  "consistency": 0.89,
+  "dice": 0.68
+ },
+ {
+  "zh": "仙子",
+  "en": "Fairy",
+  "n": 669,
+  "consistency": 0.96,
+  "dice": 0.96
+ },
+ {
+  "zh": "星宿",
+  "en": "Star Constellation Immortal",
+  "n": 627,
+  "consistency": 0.85,
+  "dice": 0.97
+ },
+ {
+  "zh": "凝冰",
+  "en": "Bai Ning Bing",
+  "n": 549,
+  "consistency": 0.83,
+  "dice": 0.96
+ },
+ {
+  "zh": "洪七公",
+  "en": "Hong Qigong",
+  "n": 537,
+  "consistency": 0.82,
+  "dice": 0.86
+ },
+ {
+  "zh": "楼兰",
+  "en": "Hei Lou Lan",
+  "n": 533,
+  "consistency": 0.83,
+  "dice": 0.98
+ },
+ {
+  "zh": "巨阳仙",
+  "en": "Giant Sun Immortal",
+  "n": 521,
+  "consistency": 0.78,
+  "dice": 0.95
+ },
+ {
+  "zh": "地灵",
+  "en": "land spirit",
+  "n": 507,
+  "consistency": 0.84,
+  "dice": 0.91
+ },
+ {
+  "zh": "欧阳锋",
+  "en": "Ouyang Feng",
+  "n": 477,
+  "consistency": 0.91,
+  "dice": 0.83
+ },
+ {
+  "zh": "幽魂",
+  "en": "Spectral Soul",
+  "n": 461,
+  "consistency": 0.81,
+  "dice": 0.98
+ },
+ {
+  "zh": "中洲",
+  "en": "Central",
+  "n": 432,
+  "consistency": 0.96,
+  "dice": 0.94
+ },
+ {
+  "zh": "太古",
+  "en": "immemorial",
+  "n": 415,
+  "consistency": 0.75,
+  "dice": 0.85
+ },
+ {
+  "zh": "南疆",
+  "en": "Southern",
+  "n": 404,
+  "consistency": 0.95,
+  "dice": 0.93
+ },
+ {
+  "zh": "战场",
+  "en": "battlefield",
+  "n": 399,
+  "consistency": 0.77,
+  "dice": 0.81
+ },
+ {
+  "zh": "北原",
+  "en": "Northern Plains",
+  "n": 381,
+  "consistency": 0.78,
+  "dice": 0.87
+ },
+ {
+  "zh": "道痕",
+  "en": "dao marks",
+  "n": 369,
+  "consistency": 0.92,
+  "dice": 0.89
+ },
+ {
+  "zh": "黄药师",
+  "en": "Huang Yaoshi",
+  "n": 356,
+  "consistency": 0.88,
+  "dice": 0.87
+ },
+ {
+  "zh": "白云",
+  "en": "Tai Bai Yun",
+  "n": 351,
+  "consistency": 0.92,
+  "dice": 0.96
+ },
+ {
+  "zh": "方正",
+  "en": "Fang Zheng",
+  "n": 343,
+  "consistency": 0.85,
+  "dice": 0.89
+ },
+ {
+  "zh": "紫薇",
+  "en": "Fairy Zi Wei",
+  "n": 319,
+  "consistency": 0.85,
+  "dice": 0.97
+ },
+ {
+  "zh": "白浩",
+  "en": "Bai Hao",
+  "n": 313,
+  "consistency": 0.79,
+  "dice": 0.79
+ },
+ {
+  "zh": "周伯通",
+  "en": "Zhou Botong",
+  "n": 310,
+  "consistency": 0.83,
+  "dice": 0.81
+ },
+ {
+  "zh": "智道",
+  "en": "wisdom path",
+  "n": 301,
+  "consistency": 0.98,
+  "dice": 0.92
+ },
+ {
+  "zh": "龙公",
+  "en": "Duke Long",
+  "n": 301,
+  "consistency": 0.85,
+  "dice": 0.83
+ },
+ {
+  "zh": "鬼王",
+  "en": "the Giant Ghost",
+  "n": 283,
+  "consistency": 0.78,
+  "dice": 0.82
+ },
+ {
+  "zh": "力道",
+  "en": "strength path",
+  "n": 273,
+  "consistency": 0.86,
+  "dice": 0.9
+ },
+ {
+  "zh": "丘处机",
+  "en": "Qiu Chuji",
+  "n": 273,
+  "consistency": 0.91,
+  "dice": 0.89
+ },
+ {
+  "zh": "荒兽",
+  "en": "desolate",
+  "n": 260,
+  "consistency": 0.99,
+  "dice": 0.86
+ },
+ {
+  "zh": "东海",
+  "en": "Eastern Sea",
+  "n": 254,
+  "consistency": 0.77,
+  "dice": 0.87
+ },
+ {
+  "zh": "欧阳克",
+  "en": "Ouyang Ke",
+  "n": 243,
+  "consistency": 0.92,
+  "dice": 0.81
+ },
+ {
+  "zh": "梅超风",
+  "en": "Mei Chaofeng",
+  "n": 224,
+  "consistency": 0.79,
+  "dice": 0.82
+ },
+ {
+  "zh": "上古",
+  "en": "ancient",
+  "n": 216,
+  "consistency": 0.95,
+  "dice": 0.66
+ },
+ {
+  "zh": "武庸",
+  "en": "Wu Yong",
+  "n": 216,
+  "consistency": 0.85,
+  "dice": 0.86
+ },
+ {
+  "zh": "气海",
+  "en": "Qi Sea",
+  "n": 206,
+  "consistency": 0.99,
+  "dice": 0.98
+ },
+ {
+  "zh": "杨康",
+  "en": "Yang Kang",
+  "n": 201,
+  "consistency": 0.96,
+  "dice": 0.86
+ },
+ {
+  "zh": "朱聪",
+  "en": "Zhu Cong",
+  "n": 198,
+  "consistency": 0.85,
+  "dice": 0.8
+ },
+ {
+  "zh": "狐仙",
+  "en": "Hu Immortal",
+  "n": 189,
+  "consistency": 0.95,
+  "dice": 0.97
+ },
+ {
+  "zh": "吴帅",
+  "en": "Wu Shuai",
+  "n": 183,
+  "consistency": 0.87,
+  "dice": 0.93
+ },
+ {
+  "zh": "赵怜云",
+  "en": "Zhao Lian Yun",
+  "n": 181,
+  "consistency": 0.91,
+  "dice": 0.99
+ },
+ {
+  "zh": "乐土",
+  "en": "Paradise",
+  "n": 181,
+  "consistency": 0.92,
+  "dice": 0.93
+ },
+ {
+  "zh": "宗师",
+  "en": "grandmaster",
+  "n": 176,
+  "consistency": 0.9,
+  "dice": 0.76
+ },
+ {
+  "zh": "铁木真",
+  "en": "Temujin",
+  "n": 161,
+  "consistency": 0.76,
+  "dice": 0.81
+ },
+ {
+  "zh": "天意",
+  "en": "heaven's will",
+  "n": 161,
+  "consistency": 0.86,
+  "dice": 0.9
+ },
+ {
+  "zh": "光阴",
+  "en": "River of Time",
+  "n": 160,
+  "consistency": 0.81,
+  "dice": 0.87
+ },
+ {
+  "zh": "宿命",
+  "en": "fate",
+  "n": 157,
+  "consistency": 0.95,
+  "dice": 0.76
+ },
+ {
+  "zh": "信道",
+  "en": "information path",
+  "n": 155,
+  "consistency": 0.97,
+  "dice": 0.98
+ },
+ {
+  "zh": "楚度",
+  "en": "Chu Du",
+  "n": 148,
+  "consistency": 0.87,
+  "dice": 0.91
+ },
+ {
+  "zh": "凤金煌",
+  "en": "Feng Jin Huang",
+  "n": 144,
+  "consistency": 0.81,
+  "dice": 1.0
+ },
+ {
+  "zh": "人祖",
+  "en": "Ren Zu",
+  "n": 141,
+  "consistency": 0.84,
+  "dice": 0.82
+ },
+ {
+  "zh": "真阳楼",
+  "en": "True Yang Building",
+  "n": 141,
+  "consistency": 0.93,
+  "dice": 0.9
+ },
+ {
+  "zh": "完颜洪烈",
+  "en": "Wanyan Honglie",
+  "n": 139,
+  "consistency": 0.8,
+  "dice": 0.82
+ },
+ {
+  "zh": "心慈",
+  "en": "Shang Xin Ci",
+  "n": 137,
+  "consistency": 0.8,
+  "dice": 0.95
+ },
+ {
+  "zh": "逆流",
+  "en": "Reverse Flow",
+  "n": 136,
+  "consistency": 0.97,
+  "dice": 0.99
+ },
+ {
+  "zh": "毛民",
+  "en": "hairy",
+  "n": 135,
+  "consistency": 0.99,
+  "dice": 0.92
+ },
+ {
+  "zh": "穆念慈",
+  "en": "Mu Nianci",
+  "n": 135,
+  "consistency": 0.93,
+  "dice": 0.89
+ },
+ {
+  "zh": "秦鼎菱",
+  "en": "Qin Ding Ling",
+  "n": 125,
+  "consistency": 0.92,
+  "dice": 1.0
+ },
+ {
+  "zh": "黎山",
+  "en": "Fairy Li Shan",
+  "n": 122,
+  "consistency": 0.93,
+  "dice": 0.99
+ },
+ {
+  "zh": "彭连虎",
+  "en": "Peng Lianhu",
+  "n": 119,
+  "consistency": 0.87,
+  "dice": 0.87
+ },
+ {
+  "zh": "宙道",
+  "en": "time path",
+  "n": 117,
+  "consistency": 0.93,
+  "dice": 0.76
+ },
+ {
+  "zh": "陆冠英",
+  "en": "Lu Guanying",
+  "n": 116,
+  "consistency": 0.86,
+  "dice": 0.86
+ },
+ {
+  "zh": "仙游",
+  "en": "Fixed Immortal Travel",
+  "n": 116,
+  "consistency": 0.97,
+  "dice": 0.99
+ },
+ {
+  "zh": "杨铁心",
+  "en": "Yang Tiexin",
+  "n": 114,
+  "consistency": 0.86,
+  "dice": 0.9
+ },
+ {
+  "zh": "百足",
+  "en": "Bai Zu",
+  "n": 114,
+  "consistency": 0.9,
+  "dice": 0.94
+ },
+ {
+  "zh": "完颜康",
+  "en": "Wanyan Kang",
+  "n": 110,
+  "consistency": 0.88,
+  "dice": 0.9
+ },
+ {
+  "zh": "陆畏",
+  "en": "Lu Wei Yin",
+  "n": 110,
+  "consistency": 0.93,
+  "dice": 0.92
+ },
+ {
+  "zh": "魔仙",
+  "en": "Demon Immortal Qi",
+  "n": 110,
+  "consistency": 0.77,
+  "dice": 0.9
+ },
+ {
+  "zh": "天塔",
+  "en": "Heaven Overseeing Tower",
+  "n": 109,
+  "consistency": 0.95,
+  "dice": 0.97
+ },
+ {
+  "zh": "筑基",
+  "en": "Foundation Establishment",
+  "n": 108,
+  "consistency": 0.81,
+  "dice": 0.82
+ },
+ {
+  "zh": "优势",
+  "en": "advantage",
+  "n": 107,
+  "consistency": 0.78,
+  "dice": 0.52
+ },
+ {
+  "zh": "龙宫",
+  "en": "Dragon Palace",
+  "n": 106,
+  "consistency": 0.95,
+  "dice": 0.97
+ },
+ {
+  "zh": "记忆",
+  "en": "memories",
+  "n": 104,
+  "consistency": 0.75,
+  "dice": 0.72
+ },
+ {
+  "zh": "长河",
+  "en": "River of Time",
+  "n": 103,
+  "consistency": 0.86,
+  "dice": 0.74
+ },
+ {
+  "zh": "成吉思汗",
+  "en": "Genghis Khan",
+  "n": 101,
+  "consistency": 0.92,
+  "dice": 0.91
+ },
+ {
+  "zh": "色火",
+  "en": "flame",
+  "n": 100,
+  "consistency": 0.85,
+  "dice": 0.5
+ },
+ {
+  "zh": "冰塞川",
+  "en": "Bing Sai Chuan",
+  "n": 99,
+  "consistency": 0.87,
+  "dice": 0.98
+ },
+ {
+  "zh": "王庭",
+  "en": "Imperial Court",
+  "n": 99,
+  "consistency": 0.97,
+  "dice": 0.93
+ },
+ {
+  "zh": "天魔",
+  "en": "Thieving Heaven Demon",
+  "n": 98,
+  "consistency": 0.83,
+  "dice": 0.91
+ },
+ {
+  "zh": "无极",
+  "en": "Limitless",
+  "n": 98,
+  "consistency": 0.82,
+  "dice": 0.87
+ },
+ {
+  "zh": "桃花岛",
+  "en": "Peach Blossom Island",
+  "n": 97,
+  "consistency": 0.81,
+  "dice": 0.71
+ },
+ {
+  "zh": "黑家",
+  "en": "Hei tribe",
+  "n": 97,
+  "consistency": 0.8,
+  "dice": 0.86
+ },
+ {
+  "zh": "天鹰",
+  "en": "upper extreme heavenly",
+  "n": 96,
+  "consistency": 0.93,
+  "dice": 0.98
+ },
+ {
+  "zh": "神识",
+  "en": "divine sense",
+  "n": 95,
+  "consistency": 0.83,
+  "dice": 0.68
+ },
+ {
+  "zh": "包惜弱",
+  "en": "Bao Xiruo",
+  "n": 94,
+  "consistency": 0.87,
+  "dice": 0.89
+ },
+ {
+  "zh": "女儿",
+  "en": "daughter",
+  "n": 93,
+  "consistency": 0.75,
+  "dice": 0.62
+ },
+ {
+  "zh": "气道",
+  "en": "qi path",
+  "n": 92,
+  "consistency": 0.96,
+  "dice": 0.96
+ },
+ {
+  "zh": "僵盟",
+  "en": "Zombie Alliance",
+  "n": 91,
+  "consistency": 0.85,
+  "dice": 0.9
+ },
+ {
+  "zh": "压力",
+  "en": "pressure",
+  "n": 91,
+  "consistency": 0.89,
+  "dice": 0.51
+ },
+ {
+  "zh": "马钰",
+  "en": "Ma Yu",
+  "n": 91,
+  "consistency": 0.97,
+  "dice": 0.89
+ },
+ {
+  "zh": "紫山真",
+  "en": "Mountain True Monarch",
+  "n": 89,
+  "consistency": 0.89,
+  "dice": 0.78
+ },
+ {
+  "zh": "血道",
+  "en": "blood path",
+  "n": 89,
+  "consistency": 0.94,
+  "dice": 0.91
+ },
+ {
+  "zh": "长城",
+  "en": "Great Wall",
+  "n": 87,
+  "consistency": 0.78,
+  "dice": 0.75
+ },
+ {
+  "zh": "仙鹤",
+  "en": "Immortal Crane",
+  "n": 87,
+  "consistency": 0.94,
+  "dice": 0.97
+ },
+ {
+  "zh": "奴道",
+  "en": "enslavement path",
+  "n": 85,
+  "consistency": 0.94,
+  "dice": 0.95
+ },
+ {
+  "zh": "元始",
+  "en": "Primordial Origin Immortal",
+  "n": 85,
+  "consistency": 0.75,
+  "dice": 0.93
+ },
+ {
+  "zh": "黑城",
+  "en": "Hei Cheng",
+  "n": 85,
+  "consistency": 0.85,
+  "dice": 0.91
+ },
+ {
+  "zh": "韩小莹",
+  "en": "Han Xiaoying",
+  "n": 84,
+  "consistency": 0.77,
+  "dice": 0.8
+ },
+ {
+  "zh": "王处一",
+  "en": "Wang Chuyi",
+  "n": 82,
+  "consistency": 0.84,
+  "dice": 0.84
+ },
+ {
+  "zh": "雪胡",
+  "en": "Old Ancestor Xue",
+  "n": 82,
+  "consistency": 0.98,
+  "dice": 0.84
+ },
+ {
+  "zh": "天君",
+  "en": "Heavenly Lord Bai",
+  "n": 82,
+  "consistency": 0.99,
+  "dice": 0.97
+ },
+ {
+  "zh": "沙通天",
+  "en": "Sha Tongtian",
+  "n": 81,
+  "consistency": 0.89,
+  "dice": 0.86
+ },
+ {
+  "zh": "古派",
+  "en": "great ancient sects",
+  "n": 80,
+  "consistency": 0.85,
+  "dice": 0.92
+ },
+ {
+  "zh": "冰晶",
+  "en": "Ice Crystal Immortal",
+  "n": 79,
+  "consistency": 0.85,
+  "dice": 0.98
+ },
+ {
+  "zh": "太子",
+  "en": "Prince Feng Xian",
+  "n": 79,
+  "consistency": 0.84,
+  "dice": 0.96
+ },
+ {
+  "zh": "百胜",
+  "en": "Qin Bai Sheng",
+  "n": 78,
+  "consistency": 0.85,
+  "dice": 0.93
+ },
+ {
+  "zh": "鲨魔",
+  "en": "Shark Demon",
+  "n": 78,
+  "consistency": 0.86,
+  "dice": 0.92
+ },
+ {
+  "zh": "侯通海",
+  "en": "Hou Tonghai",
+  "n": 77,
+  "consistency": 0.9,
+  "dice": 0.86
+ },
+ {
+  "zh": "韩宝驹",
+  "en": "Han Baoju",
+  "n": 77,
+  "consistency": 0.81,
+  "dice": 0.82
+ },
+ {
+  "zh": "仙王",
+  "en": "Ice Crystal Immortal",
+  "n": 76,
+  "consistency": 0.83,
+  "dice": 0.88
+ },
+ {
+  "zh": "地灾",
+  "en": "earthly calamity",
+  "n": 75,
+  "consistency": 0.79,
+  "dice": 0.78
+ },
+ {
+  "zh": "常山",
+  "en": "Chang Shan Yin",
+  "n": 75,
+  "consistency": 0.91,
+  "dice": 0.84
+ },
+ {
+  "zh": "秘境",
+  "en": "secluded domain",
+  "n": 74,
+  "consistency": 0.77,
+  "dice": 0.86
+ },
+ {
+  "zh": "沈从声",
+  "en": "Shen Cong Sheng",
+  "n": 74,
+  "consistency": 0.84,
+  "dice": 0.97
+ },
+ {
+  "zh": "铁若男",
+  "en": "Tie Ruo Nan",
+  "n": 72,
+  "consistency": 0.81,
+  "dice": 0.92
+ },
+ {
+  "zh": "凤仙",
+  "en": "Prince Feng Xian",
+  "n": 72,
+  "consistency": 0.88,
+  "dice": 0.97
+ },
+ {
+  "zh": "运道",
+  "en": "luck path",
+  "n": 72,
+  "consistency": 0.9,
+  "dice": 0.68
+ },
+ {
+  "zh": "尹志平",
+  "en": "Yin Zhiping",
+  "n": 71,
+  "consistency": 0.96,
+  "dice": 0.93
+ },
+ {
+  "zh": "飞车",
+  "en": "Myriad Year Flying",
+  "n": 71,
+  "consistency": 1.0,
+  "dice": 0.99
+ },
+ {
+  "zh": "阵道",
+  "en": "formation path",
+  "n": 71,
+  "consistency": 0.96,
+  "dice": 0.9
+ },
+ {
+  "zh": "毛六",
+  "en": "Sixth Hair",
+  "n": 71,
+  "consistency": 0.87,
+  "dice": 0.89
+ },
+ {
+  "zh": "老顽童",
+  "en": "Old Urchin",
+  "n": 70,
+  "consistency": 0.9,
+  "dice": 0.92
+ },
+ {
+  "zh": "魔窟",
+  "en": "Crazed Demon Cave",
+  "n": 70,
+  "consistency": 0.94,
+  "dice": 0.97
+ },
+ {
+  "zh": "陈衣",
+  "en": "Chen Yi",
+  "n": 70,
+  "consistency": 0.9,
+  "dice": 0.89
+ },
+ {
+  "zh": "学堂",
+  "en": "The academy",
+  "n": 70,
+  "consistency": 0.79,
+  "dice": 0.91
+ },
+ {
+  "zh": "老毒物",
+  "en": "Old Poison",
+  "n": 69,
+  "consistency": 0.77,
+  "dice": 0.85
+ },
+ {
+  "zh": "鲁有脚",
+  "en": "Lu Youjiao",
+  "n": 69,
+  "consistency": 0.88,
+  "dice": 0.85
+ },
+ {
+  "zh": "土道",
+  "en": "earth path",
+  "n": 68,
+  "consistency": 0.97,
+  "dice": 0.94
+ },
+ {
+  "zh": "许宝",
+  "en": "Xu Baocai",
+  "n": 68,
+  "consistency": 0.78,
+  "dice": 0.67
+ },
+ {
+  "zh": "铁蛋",
+  "en": "Bruiser",
+  "n": 68,
+  "consistency": 0.82,
+  "dice": 0.88
+ },
+ {
+  "zh": "沈伤",
+  "en": "Shen Shang",
+  "n": 67,
+  "consistency": 0.81,
+  "dice": 0.82
+ },
+ {
+  "zh": "瞳孔",
+  "en": "pupils",
+  "n": 66,
+  "consistency": 0.83,
+  "dice": 0.69
+ },
+ {
+  "zh": "上极",
+  "en": "upper extreme heavenly",
+  "n": 66,
+  "consistency": 0.97,
+  "dice": 0.83
+ },
+ {
+  "zh": "司马",
+  "en": "Sima",
+  "n": 65,
+  "consistency": 0.88,
+  "dice": 0.81
+ },
+ {
+  "zh": "白麟",
+  "en": "Bai Lin",
+  "n": 65,
+  "consistency": 0.78,
+  "dice": 0.82
+ },
+ {
+  "zh": "长毛",
+  "en": "Long Hair",
+  "n": 64,
+  "consistency": 0.91,
+  "dice": 0.88
+ },
+ {
+  "zh": "陆庄主",
+  "en": "Master Lu",
+  "n": 64,
+  "consistency": 0.89,
+  "dice": 0.86
+ },
+ {
+  "zh": "白兔",
+  "en": "Lady White Rabbit",
+  "n": 64,
+  "consistency": 0.77,
+  "dice": 0.92
+ },
+ {
+  "zh": "李青候",
+  "en": "Li Qinghou",
+  "n": 63,
+  "consistency": 0.76,
+  "dice": 0.69
+ },
+ {
+  "zh": "面具",
+  "en": "mask",
+  "n": 63,
+  "consistency": 0.84,
+  "dice": 0.81
+ },
+ {
+  "zh": "灵缘斋",
+  "en": "Spirit Affinity House",
+  "n": 62,
+  "consistency": 0.81,
+  "dice": 0.98
+ },
+ {
+  "zh": "神宫",
+  "en": "Divine Bean Palace",
+  "n": 62,
+  "consistency": 0.92,
+  "dice": 0.94
+ },
+ {
+  "zh": "血气",
+  "en": "blood qi",
+  "n": 62,
+  "consistency": 0.82,
+  "dice": 0.83
+ },
+ {
+  "zh": "全金发",
+  "en": "Quan Jinfa",
+  "n": 61,
+  "consistency": 0.75,
+  "dice": 0.79
+ },
+ {
+  "zh": "黄老邪",
+  "en": "Old Heretic Huang",
+  "n": 61,
+  "consistency": 0.92,
+  "dice": 0.94
+ },
+ {
+  "zh": "胆识",
+  "en": "guts Gu",
+  "n": 61,
+  "consistency": 0.95,
+  "dice": 0.97
+ },
+ {
+  "zh": "天山",
+  "en": "Yi Tian Mountain",
+  "n": 60,
+  "consistency": 0.9,
+  "dice": 0.94
+ },
+ {
+  "zh": "杀机",
+  "en": "killing intent",
+  "n": 60,
+  "consistency": 0.78,
+  "dice": 0.58
+ },
+ {
+  "zh": "宝黄天",
+  "en": "treasure yellow heaven",
+  "n": 60,
+  "consistency": 0.98,
+  "dice": 0.55
+ },
+ {
+  "zh": "兽王",
+  "en": "beast king",
+  "n": 59,
+  "consistency": 0.86,
+  "dice": 0.81
+ },
+ {
+  "zh": "结丹",
+  "en": "Core Formation",
+  "n": 59,
+  "consistency": 0.88,
+  "dice": 0.82
+ },
+ {
+  "zh": "长凡",
+  "en": "Fang Chang Fan",
+  "n": 58,
+  "consistency": 0.79,
+  "dice": 0.8
+ },
+ {
+  "zh": "通天河",
+  "en": "Heavenspan River",
+  "n": 58,
+  "consistency": 0.78,
+  "dice": 0.8
+ },
+ {
+  "zh": "青仇",
+  "en": "Qing Chou",
+  "n": 58,
+  "consistency": 0.78,
+  "dice": 0.8
+ },
+ {
+  "zh": "余亮",
+  "en": "Dong Fang Yu",
+  "n": 56,
+  "consistency": 0.98,
+  "dice": 0.96
+ },
+ {
+  "zh": "梦道",
+  "en": "dream path",
+  "n": 56,
+  "consistency": 0.95,
+  "dice": 0.67
+ },
+ {
+  "zh": "池曲",
+  "en": "Chi Qu You",
+  "n": 56,
+  "consistency": 0.93,
+  "dice": 0.95
+ },
+ {
+  "zh": "月光",
+  "en": "moonlight",
+  "n": 56,
+  "consistency": 0.91,
+  "dice": 0.86
+ },
+ {
+  "zh": "小红马",
+  "en": "little red horse",
+  "n": 55,
+  "consistency": 0.76,
+  "dice": 0.85
+ },
+ {
+  "zh": "水道",
+  "en": "water path",
+  "n": 55,
+  "consistency": 0.95,
+  "dice": 0.96
+ },
+ {
+  "zh": "商队",
+  "en": "caravan",
+  "n": 55,
+  "consistency": 0.8,
+  "dice": 0.85
+ },
+ {
+  "zh": "周心琪",
+  "en": "Zhou Xinqi",
+  "n": 55,
+  "consistency": 0.76,
+  "dice": 0.86
+ },
+ {
+  "zh": "庙明",
+  "en": "Miao Ming Shen",
+  "n": 55,
+  "consistency": 0.95,
+  "dice": 0.8
+ },
+ {
+  "zh": "武遗海",
+  "en": "Wu Yi Hai",
+  "n": 55,
+  "consistency": 0.8,
+  "dice": 0.9
+ },
+ {
+  "zh": "星光",
+  "en": "starlight",
+  "n": 55,
+  "consistency": 0.87,
+  "dice": 0.72
+ },
+ {
+  "zh": "一灯",
+  "en": "Yideng",
+  "n": 54,
+  "consistency": 0.91,
+  "dice": 0.58
+ },
+ {
+  "zh": "南希仁",
+  "en": "Nan Xiren",
+  "n": 54,
+  "consistency": 0.81,
+  "dice": 0.82
+ },
+ {
+  "zh": "支流",
+  "en": "tributary of the",
+  "n": 54,
+  "consistency": 0.81,
+  "dice": 0.92
+ },
+ {
+  "zh": "药皇",
+  "en": "Yao Huang",
+  "n": 54,
+  "consistency": 0.87,
+  "dice": 0.9
+ },
+ {
+  "zh": "中峰",
+  "en": "Middle Peak",
+  "n": 53,
+  "consistency": 0.75,
+  "dice": 0.83
+ },
+ {
+  "zh": "魏央",
+  "en": "Wei Yang",
+  "n": 53,
+  "consistency": 0.83,
+  "dice": 0.8
+ },
+ {
+  "zh": "夏琳",
+  "en": "Xia Lin",
+  "n": 52,
+  "consistency": 0.75,
+  "dice": 0.83
+ },
+ {
+  "zh": "龙鱼",
+  "en": "dragonfish",
+  "n": 52,
+  "consistency": 0.92,
+  "dice": 0.63
+ },
+ {
+  "zh": "酒虫",
+  "en": "Liquor worm",
+  "n": 52,
+  "consistency": 0.83,
+  "dice": 0.89
+ },
+ {
+  "zh": "西毒",
+  "en": "Western Poison",
+  "n": 52,
+  "consistency": 0.81,
+  "dice": 0.78
+ },
+ {
+  "zh": "广目",
+  "en": "Vir p k",
+  "n": 51,
+  "consistency": 0.78,
+  "dice": 0.84
+ },
+ {
+  "zh": "天机",
+  "en": "heavenly secret",
+  "n": 50,
+  "consistency": 0.9,
+  "dice": 0.95
+ },
+ {
+  "zh": "龙人",
+  "en": "dragonman",
+  "n": 50,
+  "consistency": 0.88,
+  "dice": 0.81
+ },
+ {
+  "zh": "海域",
+  "en": "sea area",
+  "n": 50,
+  "consistency": 0.82,
+  "dice": 0.86
+ },
+ {
+  "zh": "白晴",
+  "en": "Fairy Bai Qing",
+  "n": 50,
+  "consistency": 0.86,
+  "dice": 0.94
+ },
+ {
+  "zh": "段天德",
+  "en": "Duan Tiande",
+  "n": 50,
+  "consistency": 0.9,
+  "dice": 0.91
+ },
+ {
+  "zh": "炎道",
+  "en": "fire path",
+  "n": 50,
+  "consistency": 0.94,
+  "dice": 0.8
+ },
+ {
+  "zh": "青书",
+  "en": "Qing Shu",
+  "n": 49,
+  "consistency": 0.82,
+  "dice": 0.89
+ },
+ {
+  "zh": "云雷子",
+  "en": "Master Cloud",
+  "n": 49,
+  "consistency": 0.8,
+  "dice": 0.77
+ },
+ {
+  "zh": "匕首",
+  "en": "dagger",
+  "n": 49,
+  "consistency": 0.78,
+  "dice": 0.52
+ },
+ {
+  "zh": "凝气",
+  "en": "Qi Condensation",
+  "n": 49,
+  "consistency": 0.76,
+  "dice": 0.8
+ },
+ {
+  "zh": "储物",
+  "en": "bag of holding",
+  "n": 49,
+  "consistency": 0.76,
+  "dice": 0.54
+ },
+ {
+  "zh": "道极",
+  "en": "Dao Polarity Sect",
+  "n": 48,
+  "consistency": 0.79,
+  "dice": 0.61
+ },
+ {
+  "zh": "元莲仙",
+  "en": "Genesis Lotus Immortal",
+  "n": 48,
+  "consistency": 1.0,
+  "dice": 0.99
+ },
+ {
+  "zh": "雪松",
+  "en": "Xue Song",
+  "n": 47,
+  "consistency": 1.0,
+  "dice": 1.0
+ },
+ {
+  "zh": "战部",
+  "en": "Zhan Bu Du",
+  "n": 47,
+  "consistency": 0.89,
+  "dice": 0.97
+ },
+ {
+  "zh": "底牌",
+  "en": "trump",
+  "n": 47,
+  "consistency": 0.77,
+  "dice": 0.53
+ },
+ {
+  "zh": "那书生",
+  "en": "The scholar",
+  "n": 47,
+  "consistency": 0.98,
+  "dice": 0.77
+ },
+ {
+  "zh": "妙音",
+  "en": "Fairy Miao Yin",
+  "n": 47,
+  "consistency": 0.83,
+  "dice": 0.97
+ },
+ {
+  "zh": "大法师",
+  "en": "Five Elements Grandmaster",
+  "n": 47,
+  "consistency": 0.96,
+  "dice": 0.96
+ },
+ {
+  "zh": "李小白",
+  "en": "Li Xiao Bai",
+  "n": 46,
+  "consistency": 0.85,
+  "dice": 0.95
+ },
+ {
+  "zh": "黄蓉叫",
+  "en": "Rong called out",
+  "n": 46,
+  "consistency": 0.76,
+  "dice": 0.76
+ },
+ {
+  "zh": "灵气",
+  "en": "spiritual energy",
+  "n": 46,
+  "consistency": 0.85,
+  "dice": 0.8
+ },
+ {
+  "zh": "大雪山",
+  "en": "Snowy Mountain blessed",
+  "n": 46,
+  "consistency": 0.78,
+  "dice": 0.91
+ },
+ {
+  "zh": "木道",
+  "en": "wood path",
+  "n": 46,
+  "consistency": 0.96,
+  "dice": 0.94
+ },
+ {
+  "zh": "仙胎",
+  "en": "sovereign immortal fetus",
+  "n": 45,
+  "consistency": 0.93,
+  "dice": 0.96
+ },
+ {
+  "zh": "玄溪宗",
+  "en": "Profound Stream Sect",
+  "n": 45,
+  "consistency": 0.87,
+  "dice": 0.9
+ },
+ {
+  "zh": "渔人",
+  "en": "The fisherman",
+  "n": 45,
+  "consistency": 0.87,
+  "dice": 0.85
+ },
+ {
+  "zh": "郭啸天",
+  "en": "Guo Xiaotian",
+  "n": 44,
+  "consistency": 0.91,
+  "dice": 0.92
+ },
+ {
+  "zh": "小王爷",
+  "en": "young prince",
+  "n": 43,
+  "consistency": 0.77,
+  "dice": 0.78
+ },
+ {
+  "zh": "地沟",
+  "en": "Earth Trench",
+  "n": 43,
+  "consistency": 0.77,
+  "dice": 0.89
+ },
+ {
+  "zh": "三王",
+  "en": "three kings",
+  "n": 43,
+  "consistency": 0.93,
+  "dice": 0.95
+ },
+ {
+  "zh": "农夫",
+  "en": "the farmer",
+  "n": 43,
+  "consistency": 0.88,
+  "dice": 0.81
+ },
+ {
+  "zh": "天灵",
+  "en": "heavenly spirit",
+  "n": 42,
+  "consistency": 0.81,
+  "dice": 0.82
+ },
+ {
+  "zh": "侯云飞",
+  "en": "Hou Yunfei",
+  "n": 41,
+  "consistency": 0.78,
+  "dice": 0.82
+ },
+ {
+  "zh": "元宝",
+  "en": "Heavenly Essence Treasure",
+  "n": 41,
+  "consistency": 0.98,
+  "dice": 0.95
+ },
+ {
+  "zh": "证据",
+  "en": "evidence",
+  "n": 41,
+  "consistency": 0.85,
+  "dice": 0.67
+ },
+ {
+  "zh": "房功",
+  "en": "Fang Gong",
+  "n": 41,
+  "consistency": 0.85,
+  "dice": 0.88
+ },
+ {
+  "zh": "传奇",
+  "en": "legendary",
+  "n": 40,
+  "consistency": 0.75,
+  "dice": 0.65
+ },
+ {
+  "zh": "魂药",
+  "en": "soul medicine",
+  "n": 40,
+  "consistency": 0.82,
+  "dice": 0.74
+ },
+ {
+  "zh": "石磊",
+  "en": "Shi Lei",
+  "n": 40,
+  "consistency": 0.82,
+  "dice": 0.85
+ },
+ {
+  "zh": "食道",
+  "en": "food path",
+  "n": 40,
+  "consistency": 1.0,
+  "dice": 1.0
+ },
+ {
+  "zh": "周雄信",
+  "en": "Zhou Xiong Xin",
+  "n": 40,
+  "consistency": 0.8,
+  "dice": 0.9
+ }
+]

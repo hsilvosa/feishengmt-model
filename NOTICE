@@ -1,0 +1,13 @@
+webnovel-mt
+Copyright 2026 the webnovel-mt authors.
+
+This repository is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+It builds on third-party work:
+
+* Hy-MT2-1.8B, Copyright (C) 2026 Tencent, licensed under the Apache License, Version 2.0.
+  https://huggingface.co/tencent/Hy-MT2-1.8B
+  The model weights published from this project are a LoRA fine-tune of Hy-MT2-1.8B that was merged into the base
+  weights and, in a second artifact, quantized to GGUF. They are modified versions of the original model and are not
+  endorsed by Tencent.
+* llama.cpp (MIT) is used for GGUF conversion, quantization and serving.

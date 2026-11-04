@@ -1,0 +1,26 @@
+# Working directory (adapters, merged weights, GGUF files, logs, model outputs)
+work/
+dist/
+
+# Model weights and large binaries
+*.gguf
+*.safetensors
+*.bin
+*.pt
+
+# Anything that contains corpus text (copyrighted web-novel translations) must stay out of the repository
+/data/
+sample.json
+eval_chapters.json
+out_*.json
+term_eval.json
+term3_*.json
+quote_windows*
+
+# Logs and caches
+*.log
+__pycache__/
+*.egg-info/
+.venv*/
+venv*/
+.env

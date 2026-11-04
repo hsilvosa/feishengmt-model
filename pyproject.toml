@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "webnovel-mt"
+version = "0.1.0"
+description = "Chinese-to-English web-novel translation: glossary injection, dialogue-aware segmentation and tooling around a LoRA fine-tune of Hy-MT2-1.8B."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+dependencies = []
+
+[project.optional-dependencies]
+hf = ["torch", "transformers>=5.6.0", "accelerate", "peft"]
+train = ["torch", "transformers>=5.6.0", "accelerate", "peft", "pyarrow", "numpy>=2", "sacrebleu", "jieba"]
+release = ["huggingface_hub>=1.0"]
+
+[project.scripts]
+webnovel-translate = "webnovel_mt.translate:main"
+
+[tool.setuptools]
+packages = ["webnovel_mt"]
+
+[tool.setuptools.package-data]
+webnovel_mt = ["data/*.json"]

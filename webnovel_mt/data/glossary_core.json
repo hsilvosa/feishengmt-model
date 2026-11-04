@@ -1,0 +1,310 @@
+[
+ {
+  "zh": "前辈",
+  "en": "Senior",
+  "status": "ok",
+  "n_train": 140,
+  "corpus": "senior (114); my (19); is (43)"
+ },
+ {
+  "zh": "晚辈",
+  "en": "Junior",
+  "status": "ok",
+  "n_train": 44,
+  "corpus": "junior (23); senior (14); martial (6)"
+ },
+ {
+  "zh": "道友",
+  "en": "Fellow Daoist",
+  "status": "ok",
+  "n_train": 25,
+  "corpus": "fellow daoist (19); fellow daoist bai (8); daoist bai (8)"
+ },
+ {
+  "zh": "师兄",
+  "en": "Senior Brother",
+  "status": "decide",
+  "n_train": 127,
+  "corpus": "elder brother (35); martial brother (27); brother (101)"
+ },
+ {
+  "zh": "师弟",
+  "en": "Junior Brother",
+  "status": "ok",
+  "n_train": 80,
+  "corpus": "junior brother (36); junior (39); junior brother bai (12)"
+ },
+ {
+  "zh": "师姐",
+  "en": "Senior Sister",
+  "status": "decide",
+  "n_train": 26,
+  "corpus": "elder sister (13); senior sister (9); sister zhou (6)"
+ },
+ {
+  "zh": "师妹",
+  "en": "Junior Sister",
+  "status": "decide",
+  "n_train": 29,
+  "corpus": "martial sister (16); your martial sister (7); junior sister (6)"
+ },
+ {
+  "zh": "师叔",
+  "en": "Martial Uncle",
+  "status": "decide",
+  "n_train": 46,
+  "corpus": "martial uncle (20); sect uncle (14); uncle bai (9)"
+ },
+ {
+  "zh": "师父",
+  "en": "Master",
+  "status": "ok",
+  "n_train": 445,
+  "corpus": "master (319); masters (67); your (69)"
+ },
+ {
+  "zh": "师尊",
+  "en": "Master",
+  "status": "ok",
+  "n_train": 71,
+  "corpus": "his master (24); bai hao (15); master (58)"
+ },
+ {
+  "zh": "贤侄",
+  "en": "Junior",
+  "status": "decide",
+  "n_train": 21,
+  "corpus": "nephew guo (7); nephew (10); test was (3)"
+ },
+ {
+  "zh": "贤弟",
+  "en": "Junior Brother",
+  "status": "decide",
+  "n_train": 12,
+  "corpus": "brother huang (5); yang kang (3); brother (10)"
+ },
+ {
+  "zh": "弟子",
+  "en": "disciple",
+  "status": "ok",
+  "n_train": 503,
+  "corpus": "disciples (270); disciple (122); sect disciples (66)"
+ },
+ {
+  "zh": "长老",
+  "en": "Elder",
+  "status": "ok",
+  "n_train": 452,
+  "corpus": "elder (337); supreme elder (171); supreme (191)"
+ },
+ {
+  "zh": "掌门",
+  "en": "Sect Leader",
+  "status": "ok",
+  "n_train": 30,
+  "corpus": "sect leader (20); the sect leader (13); sect leader and (5)"
+ },
+ {
+  "zh": "宗主",
+  "en": "Sect Leader",
+  "status": "ok",
+  "n_train": 10,
+  "corpus": "sect leader (6); of shadow sect (3); of shadow (3)"
+ },
+ {
+  "zh": "少爷",
+  "en": "Young Master",
+  "status": "ok",
+  "n_train": 10,
+  "corpus": "young master fang (4); master fang (4); young master (10)"
+ },
+ {
+  "zh": "公子",
+  "en": "Young Master",
+  "status": "ok",
+  "n_train": 88,
+  "corpus": "young master (31); young (49); the young (15)"
+ },
+ {
+  "zh": "小姐",
+  "en": "Miss",
+  "status": "decide",
+  "n_train": 82,
+  "corpus": "miss (37); missy (13); miss cheng (16)"
+ },
+ {
+  "zh": "魔道",
+  "en": "demonic path",
+  "status": "ok",
+  "n_train": 196,
+  "corpus": "demonic path (141); demonic (191); demonic path gu (65)"
+ },
+ {
+  "zh": "正道",
+  "en": "righteous path",
+  "status": "ok",
+  "n_train": 298,
+  "corpus": "righteous path (258); righteous (279); the righteous (117)"
+ },
+ {
+  "zh": "仙窍",
+  "en": "immortal aperture",
+  "status": "ok",
+  "n_train": 615,
+  "corpus": "immortal aperture (480); aperture (490); sovereign immortal (212)"
+ },
+ {
+  "zh": "福地",
+  "en": "blessed land",
+  "status": "ok",
+  "n_train": 722,
+  "corpus": "blessed (699); blessed land (624); land (633)"
+ },
+ {
+  "zh": "洞天",
+  "en": "grotto-heaven",
+  "status": "ok",
+  "n_train": 328,
+  "corpus": "grotto-heaven (230); grotto-heavens (48); heaven (45)"
+ },
+ {
+  "zh": "储物袋",
+  "en": "bag of holding",
+  "status": "ok",
+  "n_train": 103,
+  "corpus": "of holding (84); bag of holding (77); bag of (77)"
+ },
+ {
+  "zh": "元石",
+  "en": "primeval stones",
+  "status": "ok",
+  "n_train": 255,
+  "corpus": "stones (223); primeval stones (113); immortal essence stones (112)"
+ },
+ {
+  "zh": "真元",
+  "en": "primeval essence",
+  "status": "ok",
+  "n_train": 182,
+  "corpus": "primeval essence (160); primeval (172); essence (161)"
+ },
+ {
+  "zh": "仙元",
+  "en": "immortal essence",
+  "status": "ok",
+  "n_train": 353,
+  "corpus": "immortal essence (340); essence (344); immortal essence stones (112)"
+ },
+ {
+  "zh": "元婴",
+  "en": "Nascent Soul",
+  "status": "ok",
+  "n_train": 141,
+  "corpus": "nascent soul (120); nascent (124); nascent soul stage (39)"
+ },
+ {
+  "zh": "金丹",
+  "en": "Gold Core",
+  "status": "ok",
+  "n_train": 30,
+  "corpus": "gold core (26); the gold core (9); heaven-dao gold core (8)"
+ },
+ {
+  "zh": "修为",
+  "en": "cultivation base",
+  "status": "ok",
+  "n_train": 643,
+  "corpus": "cultivation (509); cultivation base (257); base (257)"
+ },
+ {
+  "zh": "渡劫",
+  "en": "tribulation",
+  "status": "ok",
+  "n_train": 58,
+  "corpus": "tribulation (44); the tribulation (12); undergo tribulation (7)"
+ },
+ {
+  "zh": "外门",
+  "en": "Outer Sect",
+  "status": "ok",
+  "n_train": 74,
+  "corpus": "outer sect (56); outer (60); outer sect disciples (34)"
+ },
+ {
+  "zh": "内门",
+  "en": "Inner Sect",
+  "status": "ok",
+  "n_train": 37,
+  "corpus": "inner sect (34); inner sect disciples (20); inner (36)"
+ },
+ {
+  "zh": "蛊师",
+  "en": "Gu Master",
+  "status": "ok",
+  "n_train": 850,
+  "corpus": "gu masters (410); gu master (361); masters (411)"
+ },
+ {
+  "zh": "蛊仙",
+  "en": "Gu Immortal",
+  "status": "ok",
+  "n_train": 2601,
+  "corpus": "gu immortals (1458); immortals (1477); gu immortal (961)"
+ },
+ {
+  "zh": "蛊虫",
+  "en": "Gu worm",
+  "status": "ok",
+  "n_train": 666,
+  "corpus": "gu worms (372); worms (372); gu worm (167)"
+ },
+ {
+  "zh": "杀招",
+  "en": "killer move",
+  "status": "ok",
+  "n_train": 1406,
+  "corpus": "killer (1268); killer move (954); move (973)"
+ },
+ {
+  "zh": "内功",
+  "en": "internal energy",
+  "status": "decide",
+  "n_train": 75,
+  "corpus": "internal energy (32); neigong (20); internal (36)"
+ },
+ {
+  "zh": "武功",
+  "en": "martial arts",
+  "status": "ok",
+  "n_train": 314,
+  "corpus": "martial arts (125); arts (125); martial (193)"
+ },
+ {
+  "zh": "轻功",
+  "en": "lightness kungfu",
+  "status": "decide",
+  "n_train": 22,
+  "corpus": "lightness (17); lightness kungfu (10); kungfu (10)"
+ },
+ {
+  "zh": "江湖",
+  "en": "jianghu",
+  "status": "ok",
+  "n_train": 59,
+  "corpus": "jianghu (24); the jianghu (8); name (9)"
+ },
+ {
+  "zh": "武林",
+  "en": "wulin",
+  "status": "decide",
+  "n_train": 35,
+  "corpus": "wulin (9); the martial (7); heroes (5)"
+ },
+ {
+  "zh": "炉鼎",
+  "en": "furnace",
+  "status": "decide",
+  "n_train": 6,
+  "corpus": "test tube (3); tube (3); cauldron (3)"
+ }
+]
