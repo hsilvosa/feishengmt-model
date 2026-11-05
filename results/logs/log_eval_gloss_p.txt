@@ -1,0 +1,62 @@
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='dynamic': {'alpha', 'mscale', 'mscale_all_dim', 'beta_fast', 'beta_slow'}
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='dynamic': {'alpha', 'mscale', 'mscale_all_dim', 'beta_fast', 'beta_slow'}
+W1104 20:16:01.525000 27864 venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+
+Loading weights:   0%|          | 0/355 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/355 [00:00<01:11,  4.94it/s]
+Loading weights:   3%|▎         | 11/355 [00:00<00:07, 44.26it/s]
+Loading weights:   7%|▋         | 25/355 [00:00<00:04, 79.49it/s]
+Loading weights:  11%|█         | 39/355 [00:00<00:03, 98.09it/s]
+Loading weights:  14%|█▍        | 50/355 [00:00<00:03, 99.94it/s]
+Loading weights:  17%|█▋        | 62/355 [00:00<00:02, 104.95it/s]
+Loading weights:  21%|██▏       | 76/355 [00:00<00:02, 114.68it/s]
+Loading weights:  25%|██▍       | 88/355 [00:00<00:02, 106.89it/s]
+Loading weights:  28%|██▊       | 100/355 [00:01<00:02, 103.25it/s]
+Loading weights:  32%|███▏      | 112/355 [00:01<00:02, 100.34it/s]
+Loading weights:  35%|███▌      | 125/355 [00:01<00:02, 106.66it/s]
+Loading weights:  39%|███▊      | 137/355 [00:01<00:02, 107.38it/s]
+Loading weights:  42%|████▏     | 149/355 [00:01<00:01, 110.39it/s]
+Loading weights:  45%|████▌     | 161/355 [00:01<00:01, 108.31it/s]
+Loading weights:  48%|████▊     | 172/355 [00:01<00:01, 107.38it/s]
+Loading weights:  52%|█████▏    | 183/355 [00:01<00:01, 106.96it/s]
+Loading weights:  55%|█████▍    | 195/355 [00:01<00:01, 109.96it/s]
+Loading weights:  58%|█████▊    | 207/355 [00:02<00:01, 110.70it/s]
+Loading weights:  62%|██████▏   | 219/355 [00:02<00:01, 97.34it/s] 
+Loading weights:  65%|██████▍   | 230/355 [00:02<00:01, 91.76it/s]
+Loading weights:  68%|██████▊   | 241/355 [00:02<00:01, 91.50it/s]
+Loading weights:  71%|███████   | 251/355 [00:02<00:01, 92.98it/s]
+Loading weights:  74%|███████▎  | 261/355 [00:02<00:00, 94.49it/s]
+Loading weights:  76%|███████▋  | 271/355 [00:02<00:00, 94.35it/s]
+Loading weights:  79%|███████▉  | 281/355 [00:02<00:00, 93.76it/s]
+Loading weights:  82%|████████▏ | 292/355 [00:02<00:00, 97.22it/s]
+Loading weights:  85%|████████▌ | 302/355 [00:03<00:00, 97.91it/s]
+Loading weights:  88%|████████▊ | 313/355 [00:03<00:00, 100.74it/s]
+Loading weights:  91%|█████████▏| 324/355 [00:03<00:00, 100.47it/s]
+Loading weights:  94%|█████████▍| 335/355 [00:03<00:00, 94.40it/s] 
+Loading weights:  97%|█████████▋| 346/355 [00:03<00:00, 97.77it/s]
+Loading weights: 100%|██████████| 355/355 [00:03<00:00, 99.51it/s]
+loaded tencent/Hy-MT2-1.8B in 12s, vram 3.6 GB
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+8/170  2s
+16/170  3s
+24/170  4s
+32/170  5s
+40/170  7s
+48/170  8s
+56/170  10s
+64/170  12s
+72/170  14s
+80/170  15s
+88/170  17s
+96/170  20s
+104/170  23s
+112/170  26s
+120/170  28s
+128/170  31s
+136/170  36s
+144/170  41s
+152/170  51s
+160/170  66s
+168/170  82s
+170/170  97s
+{'model': 'tencent/Hy-MT2-1.8B', 'load_s': 12, 'gen_s': 96.9, 'gen_tokens': 7206, 'tok_per_s_batched': 74.3, 'peak_vram_gb': 3.87}

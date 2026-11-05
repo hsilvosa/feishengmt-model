@@ -1,0 +1,55 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+W1104 12:23:28.878000 27916 venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+
+Loading weights:   0%|          | 0/1951 [00:00<?, ?it/s]
+Loading weights:   6%|▋         | 126/1951 [00:00<00:01, 1251.52it/s]
+Loading weights:  13%|█▎        | 254/1951 [00:00<00:01, 1223.30it/s]
+Loading weights:  19%|█▉        | 377/1951 [00:00<00:01, 1090.75it/s]
+Loading weights:  25%|██▌       | 488/1951 [00:00<00:01, 988.75it/s] 
+Loading weights:  30%|███       | 589/1951 [00:00<00:01, 935.63it/s]
+Loading weights:  35%|███▌      | 691/1951 [00:00<00:01, 926.54it/s]
+Loading weights:  40%|████      | 785/1951 [00:08<00:28, 41.51it/s] 
+Loading weights:  44%|████▎     | 849/1951 [00:08<00:21, 50.56it/s]
+Loading weights:  46%|████▌     | 899/1951 [00:08<00:17, 58.84it/s]
+Loading weights:  48%|████▊     | 939/1951 [00:09<00:15, 66.11it/s]
+Loading weights:  50%|████▉     | 971/1951 [00:09<00:14, 68.03it/s]
+Loading weights:  51%|█████     | 996/1951 [00:09<00:13, 71.87it/s]
+Loading weights:  52%|█████▏    | 1017/1951 [00:10<00:14, 62.70it/s]
+Loading weights:  53%|█████▎    | 1033/1951 [00:10<00:14, 61.31it/s]
+Loading weights:  54%|█████▎    | 1046/1951 [00:10<00:14, 61.83it/s]
+Loading weights:  54%|█████▍    | 1057/1951 [00:10<00:13, 64.95it/s]
+Loading weights:  55%|█████▍    | 1068/1951 [00:11<00:15, 58.57it/s]
+Loading weights:  55%|█████▌    | 1077/1951 [00:11<00:14, 60.94it/s]
+Loading weights:  56%|█████▌    | 1086/1951 [00:11<00:14, 60.46it/s]
+Loading weights:  56%|█████▌    | 1094/1951 [00:11<00:13, 62.70it/s]
+Loading weights:  57%|█████▋    | 1104/1951 [00:11<00:12, 66.73it/s]
+Loading weights:  57%|█████▋    | 1112/1951 [00:11<00:13, 62.45it/s]
+Loading weights:  71%|███████   | 1383/1951 [00:11<00:00, 604.96it/s]
+Loading weights:  85%|████████▍ | 1649/1951 [00:11<00:00, 1068.12it/s]
+Loading weights:  94%|█████████▍| 1841/1951 [00:12<00:00, 1271.87it/s]
+Loading weights: 100%|██████████| 1951/1951 [00:12<00:00, 160.72it/s] 
+Some parameters are on the meta device because they were offloaded to the cpu.
+loaded google/gemma-4-E2B-it in 1654s, vram 1.7 GB
+8/170  18s
+16/170  36s
+24/170  57s
+32/170  81s
+40/170  108s
+48/170  134s
+56/170  166s
+64/170  195s
+72/170  230s
+80/170  264s
+88/170  326s
+96/170  401s
+104/170  471s
+112/170  543s
+120/170  606s
+128/170  682s
+136/170  765s
+144/170  857s
+152/170  1108s
+160/170  1337s
+168/170  1621s
+170/170  1895s
+{'model': 'google/gemma-4-E2B-it', 'load_s': 1654, 'gen_s': 1894.9, 'gen_tokens': 7667, 'tok_per_s_batched': 4.0, 'peak_vram_gb': 6.52}

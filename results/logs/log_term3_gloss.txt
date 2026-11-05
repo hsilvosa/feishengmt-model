@@ -1,0 +1,26 @@
+W1104 20:19:48.856000 27692 venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='dynamic': {'alpha', 'beta_fast', 'mscale', 'mscale_all_dim', 'beta_slow'}
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='dynamic': {'alpha', 'beta_fast', 'mscale', 'mscale_all_dim', 'beta_slow'}
+
+Loading weights:   0%|          | 0/355 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/355 [00:00<00:41,  8.50it/s]
+Loading weights:   5%|▍         | 16/355 [00:00<00:03, 85.61it/s]
+Loading weights:   9%|▉         | 32/355 [00:00<00:02, 116.13it/s]
+Loading weights:  13%|█▎        | 46/355 [00:00<00:02, 114.16it/s]
+Loading weights:  17%|█▋        | 61/355 [00:00<00:02, 125.38it/s]
+Loading weights:  22%|██▏       | 77/355 [00:00<00:02, 123.44it/s]
+Loading weights:  28%|██▊       | 99/355 [00:00<00:01, 137.98it/s]
+Loading weights:  34%|███▍      | 122/355 [00:00<00:01, 157.89it/s]
+Loading weights:  40%|████      | 143/355 [00:01<00:01, 168.09it/s]
+Loading weights:  47%|████▋     | 166/355 [00:01<00:01, 178.00it/s]
+Loading weights:  53%|█████▎    | 188/355 [00:01<00:00, 185.59it/s]
+Loading weights:  59%|█████▉    | 211/355 [00:01<00:00, 196.62it/s]
+Loading weights:  65%|██████▌   | 232/355 [00:01<00:00, 199.68it/s]
+Loading weights:  71%|███████▏  | 253/355 [00:01<00:00, 187.28it/s]
+Loading weights:  78%|███████▊  | 276/355 [00:01<00:00, 194.85it/s]
+Loading weights:  84%|████████▎ | 297/355 [00:01<00:00, 190.76it/s]
+Loading weights:  90%|████████▉ | 318/355 [00:01<00:00, 190.55it/s]
+Loading weights:  96%|█████████▌| 340/355 [00:02<00:00, 196.33it/s]
+Loading weights: 100%|██████████| 355/355 [00:02<00:00, 170.69it/s]
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+{"rows": {"前辈": {"n": 13, "plain": 38, "gloss": 92}, "晚辈": {"n": 3, "plain": 0, "gloss": 67}, "道友": {"n": 3, "plain": 67, "gloss": 100}, "魔道": {"n": 29, "plain": 100, "gloss": 100}, "蛊师": {"n": 30, "plain": 97, "gloss": 100}, "蛊仙": {"n": 30, "plain": 93, "gloss": 100}, "师兄": {"n": 4, "plain": 0, "gloss": 75}, "师弟": {"n": 4, "plain": 0, "gloss": 100}, "师姐": {"n": 2, "plain": 0, "gloss": 100}, "贤侄": {"n": 1, "plain": 0, "gloss": 100}}, "chrF": {"plain": 49.6, "gloss": 52.3}}

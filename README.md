@@ -1,4 +1,7 @@
-# webnovel-mt
+# feisheng-model
+
+This is where feishengmt is trained, evaluated and exported. The Python package is called `webnovel_mt`; the web
+site that uses the model is a separate repository (`feisheng-mt`).
 
 Chinese-to-English web-novel translation around a LoRA fine-tune of
 [Hy-MT2-1.8B](https://huggingface.co/tencent/Hy-MT2-1.8B). The fine-tune learns the vocabulary and conventions of the
@@ -66,10 +69,11 @@ no quotation marks and no final punctuation, and does not follow the glossary co
 | `scripts/train/` | LoRA training (`train_lora.py`) and adapter merge |
 | `scripts/quantize/` | GGUF conversion/quantization and llama-server evaluation |
 | `scripts/eval/` | BLEU/chrF/COMET, terminology tests, chapter tests, resource benchmark, metric export |
+| `scripts/onnx/` | Browser (WebGPU) build: GenAI builder wrapper, `layout.py`, and the superseded `optimum` path in `legacy/` |
 | `scripts/hf/` | Preparation of the Hugging Face release (no upload without `--yes`) |
-| `experiments/` | Commands that reproduce the data curve and the final model |
+| `experiments/` | Commands that reproduce the data curve and the final model; `legacy/` has the earlier scripts and original execution chains |
 | `release/` | Model cards for the Hugging Face repositories |
-| `docs/`, `results/` | Results, glossary proposal, metrics and timings (no corpus text) |
+| `docs/`, `results/` | `ITERATIONS.md` (what was tried and why), `RESULTS.md`, `ONNX.md`, glossary proposal; metrics, timings and training/evaluation logs (no corpus text) |
 
 ## Reproduce
 

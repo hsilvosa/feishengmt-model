@@ -1,0 +1,69 @@
+W1104 16:02:59.822000 3284 venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+sentences: drew 5000 (requested 5000), skipped 4 leaking
+paragraphs: drew 3000 (requested 3000), skipped 14 leaking
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='dynamic': {'beta_slow', 'alpha', 'mscale_all_dim', 'mscale', 'beta_fast'}
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='dynamic': {'beta_slow', 'alpha', 'mscale_all_dim', 'mscale', 'beta_fast'}
+
+Loading weights:   0%|          | 0/355 [00:00<?, ?it/s]
+Loading weights:   3%|▎         | 11/355 [00:00<00:03, 92.26it/s]
+Loading weights:   7%|▋         | 26/355 [00:00<00:02, 123.35it/s]
+Loading weights:  11%|█         | 39/355 [00:00<00:02, 122.63it/s]
+Loading weights:  15%|█▌        | 55/355 [00:00<00:02, 114.03it/s]
+Loading weights:  19%|█▉        | 69/355 [00:00<00:02, 121.98it/s]
+Loading weights:  23%|██▎       | 82/355 [00:00<00:02, 122.80it/s]
+Loading weights:  27%|██▋       | 95/355 [00:00<00:02, 123.93it/s]
+Loading weights:  31%|███       | 110/355 [00:00<00:01, 127.07it/s]
+Loading weights:  35%|███▍      | 123/355 [00:01<00:01, 119.32it/s]
+Loading weights:  39%|███▉      | 138/355 [00:01<00:01, 122.21it/s]
+Loading weights:  43%|████▎     | 153/355 [00:01<00:01, 125.80it/s]
+Loading weights:  47%|████▋     | 166/355 [00:01<00:01, 118.93it/s]
+Loading weights:  51%|█████     | 181/355 [00:01<00:01, 123.96it/s]
+Loading weights:  55%|█████▌    | 197/355 [00:01<00:01, 126.83it/s]
+Loading weights:  59%|█████▉    | 210/355 [00:01<00:01, 117.85it/s]
+Loading weights:  63%|██████▎   | 223/355 [00:01<00:01, 120.97it/s]
+Loading weights:  66%|██████▋   | 236/355 [00:01<00:01, 118.35it/s]
+Loading weights:  70%|██████▉   | 248/355 [00:02<00:00, 110.47it/s]
+Loading weights:  73%|███████▎  | 260/355 [00:02<00:00, 111.87it/s]
+Loading weights:  77%|███████▋  | 272/355 [00:02<00:00, 112.75it/s]
+Loading weights:  80%|████████  | 284/355 [00:02<00:00, 106.37it/s]
+Loading weights:  83%|████████▎ | 296/355 [00:02<00:00, 109.88it/s]
+Loading weights:  87%|████████▋ | 308/355 [00:02<00:00, 94.84it/s] 
+Loading weights:  91%|█████████ | 322/355 [00:02<00:00, 105.06it/s]
+Loading weights:  94%|█████████▍| 335/355 [00:02<00:00, 108.13it/s]
+Loading weights:  98%|█████████▊| 347/355 [00:03<00:00, 106.38it/s]
+Loading weights: 100%|██████████| 355/355 [00:03<00:00, 117.35it/s]
+attention implementation: sdpa
+trainable params: 19,398,656 || all params: 1,810,479,104 || trainable%: 1.0715
+examples: 8000 mean tokens/example: 173 total tokens: 1385300 max: 703
+micro-batches: 786, optimizer steps planned: 131
+step 1/131 loss 3.814 elapsed 11s real 962 tok/s peak 5.4 GB
+step 6/131 loss 2.056 elapsed 63s real 1020 tok/s peak 5.7 GB
+step 11/131 loss 1.943 elapsed 114s real 1018 tok/s peak 5.7 GB
+step 16/131 loss 1.764 elapsed 165s real 1025 tok/s peak 5.7 GB
+step 21/131 loss 1.872 elapsed 217s real 1027 tok/s peak 5.7 GB
+step 26/131 loss 1.658 elapsed 269s real 1026 tok/s peak 5.7 GB
+step 31/131 loss 1.763 elapsed 321s real 1028 tok/s peak 5.7 GB
+step 36/131 loss 1.919 elapsed 373s real 1028 tok/s peak 5.7 GB
+step 41/131 loss 1.551 elapsed 425s real 1029 tok/s peak 5.7 GB
+step 46/131 loss 1.772 elapsed 475s real 1029 tok/s peak 5.7 GB
+step 51/131 loss 1.736 elapsed 527s real 1029 tok/s peak 5.7 GB
+step 56/131 loss 1.713 elapsed 577s real 1029 tok/s peak 5.7 GB
+step 61/131 loss 1.762 elapsed 628s real 1029 tok/s peak 5.7 GB
+step 66/131 loss 1.766 elapsed 682s real 1026 tok/s peak 5.7 GB
+step 71/131 loss 1.761 elapsed 733s real 1027 tok/s peak 5.7 GB
+step 76/131 loss 1.556 elapsed 786s real 1026 tok/s peak 5.7 GB
+step 81/131 loss 1.780 elapsed 837s real 1026 tok/s peak 5.7 GB
+step 86/131 loss 1.815 elapsed 889s real 1026 tok/s peak 5.7 GB
+step 91/131 loss 1.606 elapsed 942s real 1026 tok/s peak 5.7 GB
+step 96/131 loss 1.739 elapsed 991s real 1027 tok/s peak 5.7 GB
+step 101/131 loss 1.510 elapsed 1045s real 1027 tok/s peak 5.7 GB
+step 106/131 loss 1.604 elapsed 1095s real 1028 tok/s peak 5.7 GB
+step 111/131 loss 1.766 elapsed 1146s real 1027 tok/s peak 5.7 GB
+step 116/131 loss 1.633 elapsed 1201s real 1022 tok/s peak 5.7 GB
+step 121/131 loss 1.719 elapsed 1254s real 1020 tok/s peak 5.7 GB
+step 126/131 loss 1.598 elapsed 1308s real 1018 tok/s peak 5.7 GB
+step 131/131 loss 1.650 elapsed 1363s real 1017 tok/s peak 5.7 GB
+{"model": "hy", "steps": 131, "seconds": 1363, "real_tok_per_s": 1017, "peak_gb": 5.69}
+<venv>\Lib\site-packages\peft\utils\save_and_load.py:313: UserWarning: Could not find a config file in tencent/Hy-MT2-1.8B - will assume that the vocabulary was not modified.
+  warnings.warn(
+saved adapter to ft_p3k

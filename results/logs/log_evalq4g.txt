@@ -1,0 +1,1 @@
+{'model': 'hy_gloss_Q4_K_M.gguf', 'load_s': 0, 'gen_s': 34.1, 'gen_tokens': 7212, 'tok_per_s_batched': 211.7, 'peak_vram_gb': 0}
