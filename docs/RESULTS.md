@@ -140,6 +140,18 @@ whole chapters with the final pipeline (`scripts/eval/bench_chapter.py`).
 For comparison, the unquantized model in transformers needs 3.9 GB of VRAM and about 32 s per chapter. These are single
 measurements on one machine; weaker CPUs will be slower.
 
+## 8. In the browser (ONNX int4, WebGPU)
+
+Same evaluation sample, RTX 3060, Chrome. Details in [ONNX.md](ONNX.md).
+
+| Version | Sent. BLEU / chrF | Para. BLEU / chrF |
+|---|---|---|
+| Unquantized | 22.9 / 47.9 | 16.1 / 47.1 |
+| GGUF Q4_K_M | 22.1 / 47.0 | 15.2 / 46.9 |
+| ONNX int4 (WebGPU) | 22.3 / 46.3 | 15.6 / 47.3 |
+
+A 3,215-character chapter (109 pieces) takes 50 s at 62 tokens/s; the first visit downloads 1.07 GB, cached afterwards.
+
 ## Known limitations
 
 * Evaluation is small (170 segments, 4 chapters), single-seed, and in-domain. It does not measure generalization to

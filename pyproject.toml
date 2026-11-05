@@ -15,6 +15,7 @@ dependencies = []
 hf = ["torch", "transformers>=5.6.0", "accelerate", "peft"]
 train = ["torch", "transformers>=5.6.0", "accelerate", "peft", "pyarrow", "numpy>=2", "sacrebleu", "jieba"]
 release = ["huggingface_hub>=1.0"]
+onnx = ["onnx", "onnxruntime-genai"]
 
 [project.scripts]
 webnovel-translate = "webnovel_mt.translate:main"

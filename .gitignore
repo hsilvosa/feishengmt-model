@@ -7,6 +7,9 @@ dist/
 *.safetensors
 *.bin
 *.pt
+*.onnx
+*.onnx_data
+*.onnx.data
 
 # Anything that contains corpus text (web-novel parallel corpus) must stay out of the repository
 /data/
