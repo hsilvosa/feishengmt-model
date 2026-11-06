@@ -63,12 +63,12 @@ no quotation marks and no final punctuation, and does not follow the glossary co
 
 | Path | Contents |
 |---|---|
-| `webnovel_mt/` | Library: `glossary.py` (prompt construction, `时辰` rule), `docmt.py` (segmentation, quote and punctuation restoration), `translate.py` (CLI), `data/` (the glossary) |
-| `scripts/prepare/` | Evaluation sample, chapter-overlap audit, aligned dialogue windows |
+| `webnovel_mt/` | Library: `glossary.py` (prompt construction, `时辰` rule), `docmt.py` (segmentation, quote and punctuation restoration), `windows.py` (paragraph-window pipeline for the window-trained model), `perturb.py` (source perturbations used to build training windows), `translate.py` (CLI), `data/` (the glossary) |
+| `scripts/prepare/` | Evaluation sample, chapter-overlap audit, aligned dialogue windows, `build_blocks.py` (paragraph blocks with quotes from the original chapters) and `build_dataset.py` (training and evaluation windows) |
 | `scripts/glossary/` | Candidate extraction from the training split and glossary assembly |
 | `scripts/train/` | LoRA training (`train_lora.py`) and adapter merge |
 | `scripts/quantize/` | GGUF conversion/quantization and llama-server evaluation |
-| `scripts/eval/` | BLEU/chrF/COMET, terminology tests, chapter tests, resource benchmark, metric export |
+| `scripts/eval/` | BLEU/chrF/COMET, terminology tests, chapter tests, resource benchmark, metric export, `eval_blocks.py` (paragraph windows: chrF and dialogue structure per variant) and `library_check.py` (public-domain texts, no reference) |
 | `scripts/onnx/` | Browser (WebGPU) build: GenAI builder wrapper, `layout.py`, and the superseded `optimum` path in `legacy/` |
 | `scripts/hf/` | Preparation of the Hugging Face release (no upload without `--yes`) |
 | `experiments/` | Commands that reproduce the data curve and the final model; `legacy/` has the earlier scripts and original execution chains |

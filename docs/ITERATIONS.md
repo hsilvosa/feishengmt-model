@@ -99,9 +99,87 @@ Question: can the model run in the user's browser, with nothing to install? Yes.
 `optimum` export works but is about six times slower; the ONNX Runtime GenAI builder gives a fused graph with quality
 equal to GGUF Q4_K_M and a 3.2k-character chapter in about 50 s on the RTX 3060.
 
+## 12. Paragraph windows and robust dialogue (candidate v0.2)
+
+Problem: on texts the model never saw (classical novels in traditional Chinese with corner-bracket quotes, quotes that
+continue over several paragraphs) the `docmt` pipeline loses dialogue or leaves quote marks out, because the model was
+trained without quotes and the pipeline only knows quotes that open and close on one line. The processed corpus cannot fix
+this by itself: it has no paragraph breaks, and the alignment files have no quotes.
+
+**Data.** `scripts/prepare/build_blocks.py` rebuilds paragraph blocks, with quotes, from the original chapters of the three
+novels (GU, AWE, Condor). The LaBSE alignment is used as anchors: each pair is located in order inside the original ZH and EN
+chapter (letters only), and consecutive pairs that fall in one ZH paragraph form a block. Located pairs: GU 99.9 %, AWE 99.7 %,
+Condor 98.6 %. Three details were needed: the alignment numbering skips a chapter in GU (1213 to 1215), the Condor alignment had
+expanded contractions and dropped possessive `'s`, and AWE had 177 chapters whose tag stands alone. `chapter_data` turned out to
+be one novel only (GU).
+`scripts/prepare/build_dataset.py` then groups consecutive paragraphs into windows (cap drawn per window, 60 to 600 characters),
+cleans stray spaces, rejoins words the source split (`dow n`), unifies English quotes to curly, and keeps only blocks whose
+quotes agree between the languages. The English target is always the same; the Chinese source is perturbed in part of the
+windows: traditional script (OpenCC `s2t`, `s2tw`, `s2hk`), corner-bracket, mixed or straight quotes, indentation, and a quote
+split over two paragraphs at a sentence boundary both languages share (the Chinese may or may not repeat the opening mark; the
+English always does). Held out: the last chapters of every novel (`valid_in`), and for the experiments Condor as a whole.
+
+**Training.** Same recipe as before (LoRA r=16, glossary in the prompt, one epoch), on windows only for the experiments.
+Pilot 1.5 M tokens (31 min), full 5.8 M tokens (97 min), final 7.4 M tokens (132 min, 715 steps, final loss about 1.3: windows
+with Condor at 30 % of the tokens, 4,000 sentences and every honorific segment). Measured speed 770 to 1,000 tok/s on the RTX 3060.
+
+**Results** (`scripts/eval/eval_blocks.py`; chrF, 28 to 50 windows per variant, one run).
+Variants: clean source, traditional, corner quotes, both. The baseline is the release of section 10 with the `docmt` pipeline.
+The baseline saw sentences and paragraphs of every novel in training, so both comparisons favour it.
+
+| Held-out chapters | Baseline | Pilot | Full | Final |
+|---|---|---|---|---|
+| GU and AWE, direct, clean / traditional | 61.7 / 59.5 | 60.6 / 60.8 | 64.9 / 64.4 | 63.9 / 63.8 |
+| Condor, final model saw the rest of the novel | 44.8 / 44.4 | | | 47.8 / 47.3 (pipeline) |
+| Condor, absent from the pilot and full training (the baseline had seen it) | 47.0 / 46.2 | 46.1 / 45.7 | 45.8 / 45.3 | |
+
+* Four times more data (pilot to full) did not help on a novel absent from training (46.1 to 45.8) but helped in-domain
+  (60.6 to 64.9). That is why the final model includes Condor.
+* A quote split over two paragraphs, the form the old pipeline cannot produce: the output has the quotes of the reference in
+  0 to 2 % (baseline), 87.5 % (pilot), 98 % (full, direct) and 96 % (final, with the pipeline) of the windows.
+* Traditional script no longer costs quality (final: +0.1 to -0.5 chrF; baseline: -0.4 to -2.2). Chinese left in the output:
+  baseline 2.5 to 4 % of the windows, final 0 % on Condor and 3 to 6 % on GU and AWE (names the model does not translate).
+* Real texts of the library (hardest excerpt of each of five works, no reference; 38 paragraphs with quote marks, counting
+  `「」『』“”‘’` as quotes and comparing opening and closing marks per paragraph): the old pipeline writes the same number of
+  marks as the source in 19 paragraphs and writes none in 5; the new one matches in 26 and never writes none. Paragraphs that
+  start with an opening mark keep an English opening mark in 13 of 13 (old: 6 of 13). The reported Lao Can example now opens
+  its quote and repeats the mark in the next two paragraphs.
+
+**Pipeline** (`webnovel_mt/windows.py`). Windows of up to 400 characters; a window that starts inside a quote the previous one
+left open gets the opening mark put back; each answer is checked (paragraph count, same closing marks, opening marks of the
+source plus the repeats the English makes, no Chinese, no repetition) and a window that fails is split and translated again.
+Three bugs of its first versions are worth remembering. Counting net open quotes rejected correct answers (the English repeats
+the opening mark where the Chinese does not), which made split quotes come out at 47 % until it was fixed. Carrying an open
+quote into the next paragraph without checking that it goes on put an opening mark in front of narration: Lao Can opens
+every paragraph of a long speech again and closes only at the end, and the Seven Heroes text has a missing closing mark, so
+the state stayed open for several paragraphs. A quote is now carried only if the next mark in the text is its closer. And
+`--limit` on the evaluation files silently took only the first novel.
+
+**Limits.** On the library excerpts 12 of 38 paragraphs still differ from the number of marks in the source. Most of them are
+source problems the model repairs or rewrites: stray closing marks, a missing closer, book titles in `《》` that the English
+puts in quotes, names or titles in single quotes. A paragraph that leaves a quote open for the next one is closed by the
+model sometimes; the pipeline removes that closing mark. Some sources write quotes with the same mark inside each other (`「…「…」…」`); that
+case was not measured separately. Strange Tales (classical Chinese, not web-novel Chinese) was measured on one excerpt
+only. All figures are single runs on 28 to 50 windows; differences of one chrF point are within noise. The windows of the
+split variant are not the windows of the clean variant, so their chrF is not comparable.
+
+## 13. Export of the final model
+
+The final adapter was merged into Hy-MT2-1.8B (`scripts/train/merge_adapter.py`, bf16, 3.6 GB), converted to GGUF and
+quantized (`scripts/quantize/make_gguf.sh`, Q4_K_M, 1.13 GB) and built for the browser (`scripts/onnx/build_onnx.sh`, int4
+weights and fp16 activations, graph 0.36 MB plus 1.07 GB of weights, same layout as the published build).
+
+GGUF Q4_K_M against the unquantized model, same pipeline and the 40 held-out Condor windows per variant (`eval_blocks.py
+--gguf`): chrF clean 47.5 (47.8), traditional 46.5 (47.3), corner quotes 47.9 (48.0), split quote 47.0 (47.7); the share of
+windows with the quote marks of the reference is equal or higher in all variants (clean 100 % against 97.5 %). The ONNX build was not run: the graph
+needs WebGPU, and it has to be checked in a browser as the previous one was.
+
 ## What a next iteration should address
 
-* Evaluation on novels absent from the training corpus (the corpus has no novel identifiers, so this split could not be built).
-* Training with quotation marks and final punctuation, to drop the preprocessing dependency.
+* More windows with quotes split over paragraphs and closing marks in unusual places, and some classical-Chinese text, to
+  fix the closers and nested quotes above.
+* Port `windows.py` and the Traditional-to-Simplified glossary lookup to `static/js/segment.js`, check the ONNX build in a
+  browser, and clean Wikisource leftovers on import (navigation tails, `==` headings, notes). The site cannot use the new
+  model with the old segmentation: the window-trained model expects paragraphs, not 250-character pieces.
 * Batching several pieces per call in the browser worker.
 * More than one convention for school-relative terms, selectable per novel.
