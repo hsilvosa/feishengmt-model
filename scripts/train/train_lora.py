@@ -38,6 +38,7 @@ ap.add_argument("model")
 ap.add_argument("--n_sent", type=int, default=5000)
 ap.add_argument("--n_para", type=int, default=1000)
 ap.add_argument("--n_chap", type=int, default=0)
+ap.add_argument("--blocks", default="", help="JSONL of paragraph windows from scripts/prepare/build_dataset.py")
 ap.add_argument("--epochs", type=int, default=1)
 ap.add_argument("--steps", type=int, default=0)
 ap.add_argument("--lr", type=float, default=2e-4)
@@ -117,6 +118,13 @@ if args.n_para:
 if args.n_chap:
     data += draw(read(f"{ROOT}/chapter_data/train/data-00000-of-00001.arrow"), args.n_chap,
                  lambda r: 2000 <= len(r["zh"]) <= 4500 and r["en"].strip(), "chapters")
+if args.blocks:
+    # windows already carry perturbed sources; the leakage guard looks at the clean text (zh_clean)
+    with open(args.blocks, encoding="utf-8") as f:
+        win = [json.loads(line) for line in f]
+    kept = [r for r in win if not leaks(r["zh_clean"])]
+    print(f"windows: {len(kept)} of {len(win)} ({len(win) - len(kept)} dropped as leaking)", flush=True)
+    data += kept
 
 tok = AutoTokenizer.from_pretrained(cfg["repo"], trust_remote_code=True)
 model = AutoModelForCausalLM.from_pretrained(cfg["repo"], dtype=torch.bfloat16, device_map={"": 0},
@@ -139,8 +147,9 @@ def encode(r):
     if cfg["think"] is False:
         kw["enable_thinking"] = False
     if args.gloss:
-        en_target = glossary.normalize_ref(r["zh"], r["en"])
-        content = glossary.build_prompt(r["zh"], glossary.entries_for(r["zh"], ref=en_target))
+        g = r.get("zh_clean", r["zh"])  # glossary terms are simplified: look them up in the clean text
+        en_target = glossary.normalize_ref(g, r["en"])
+        content = glossary.build_prompt(r["zh"], glossary.entries_for(g, ref=en_target))
     else:
         en_target = r["en"]
         content = cfg["prompt"].format(src=r["zh"])
@@ -153,8 +162,11 @@ def encode(r):
 
 enc = [encode(r) for r in data]
 if args.gloss:
-    n_ent = sum(1 for r in data if glossary.entries_for(r["zh"], ref=glossary.normalize_ref(r["zh"], r["en"])))
-    n_norm = sum(1 for r in data if glossary.normalize_ref(r["zh"], r["en"]) != r["en"])
+    def gz(r):
+        return r.get("zh_clean", r["zh"])
+
+    n_ent = sum(1 for r in data if glossary.entries_for(gz(r), ref=glossary.normalize_ref(gz(r), r["en"])))
+    n_norm = sum(1 for r in data if glossary.normalize_ref(gz(r), r["en"]) != r["en"])
     print(f"examples with glossary entries in the prompt: {n_ent}/{len(data)}; references rewritten to the school-term "
           f"convention: {n_norm}", flush=True)
 print("examples:", len(enc), "mean tokens/example:", round(sum(len(i) for i, _ in enc) / len(enc)),

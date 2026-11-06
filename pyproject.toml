@@ -16,6 +16,7 @@ hf = ["torch", "transformers>=5.6.0", "accelerate", "peft"]
 train = ["torch", "transformers>=5.6.0", "accelerate", "peft", "pyarrow", "numpy>=2", "sacrebleu", "jieba"]
 release = ["huggingface_hub>=1.0"]
 onnx = ["onnx", "onnxruntime-genai"]
+data = ["opencc-python-reimplemented", "contractions"]
 
 [project.scripts]
 webnovel-translate = "webnovel_mt.translate:main"

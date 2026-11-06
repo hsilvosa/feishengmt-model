@@ -2,6 +2,7 @@
 
 WEBNOVEL_WORK       working directory for adapters, merged weights, GGUF files and model outputs (default: ./work)
 WUXIA_CORPUS_ROOT   the corpus' `processed_data` directory (only needed by training and evaluation scripts)
+WUXIA_RAW_ROOT      the corpus' `wuxia_corpus/data` directory (segmented chapters and alignments; only the block builder needs it)
 LLAMA_CPP_BIN       directory with llama-server / llama-quantize (default: look them up on PATH)
 """
 import os
@@ -16,6 +17,13 @@ def corpus_root() -> Path:
     root = os.environ.get("WUXIA_CORPUS_ROOT")
     if not root:
         raise RuntimeError("Set WUXIA_CORPUS_ROOT to the corpus' processed_data directory.")
+    return Path(root)
+
+
+def raw_root() -> Path:
+    root = os.environ.get("WUXIA_RAW_ROOT")
+    if not root:
+        raise RuntimeError("Set WUXIA_RAW_ROOT to the corpus' wuxia_corpus/data directory (segmented chapters and alignments).")
     return Path(root)
 
 
