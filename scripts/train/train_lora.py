@@ -15,11 +15,11 @@ import time
 
 import pyarrow as pa
 import torch
-from peft import LoraConfig, get_peft_model
+from peft import LoraConfig, PeftModel, get_peft_model
 from torch.utils.checkpoint import checkpoint
 from transformers import AutoModelForCausalLM, AutoTokenizer
 
-from webnovel_mt import config, glossary
+from webnovel_mt import config, glossary, perturb
 
 ROOT = str(config.corpus_root())
 MT = str(config.WORK)
@@ -39,6 +39,10 @@ ap.add_argument("--n_sent", type=int, default=5000)
 ap.add_argument("--n_para", type=int, default=1000)
 ap.add_argument("--n_chap", type=int, default=0)
 ap.add_argument("--blocks", default="", help="JSONL of paragraph windows from scripts/prepare/build_dataset.py")
+ap.add_argument("--multi", default="", help="JSONL of targets in other languages from scripts/prepare/build_multilang.py")
+ap.add_argument("--init", default="", help="LoRA adapter to continue training from (instead of a fresh one)")
+ap.add_argument("--zhname_share", type=float, default=0.0,
+                help="share of ZH->EN prompts that name the language in Chinese (英语) instead of English")
 ap.add_argument("--epochs", type=int, default=1)
 ap.add_argument("--steps", type=int, default=0)
 ap.add_argument("--lr", type=float, default=2e-4)
@@ -125,6 +129,25 @@ if args.blocks:
     kept = [r for r in win if not leaks(r["zh_clean"])]
     print(f"windows: {len(kept)} of {len(win)} ({len(win) - len(kept)} dropped as leaking)", flush=True)
     data += kept
+if args.multi:
+    # targets in other languages made by the model itself; the Chinese side is perturbed like the ZH->EN windows
+    LANG_NAMES = {"fr": ("法语", "French"), "pt": ("葡萄牙语", "Portuguese"), "es": ("西班牙语", "Spanish"),
+                  "id": ("印尼语", "Indonesian"), "ja": ("日语", "Japanese"), "ko": ("韩语", "Korean")}
+    with open(args.multi, encoding="utf-8") as f:
+        multi = [json.loads(line) for line in f if line.strip()]
+    kept_multi, per_lang = [], {}
+    for r in multi:
+        if leaks(r["zh"]):
+            continue
+        zh, roll = r["zh"], rng.random()
+        if roll < 0.25:
+            zh = perturb.to_script(zh, rng.choice(perturb.SCRIPTS))
+        elif roll < 0.40:
+            zh = perturb.to_quote_style(zh, "corner")
+        kept_multi.append({"lang": r["lang"], "zh": zh, "zh_clean": r["zh"], "target": r["target"]})
+        per_lang[r["lang"]] = per_lang.get(r["lang"], 0) + 1
+    print(f"multilingual examples: {len(kept_multi)} of {len(multi)} {per_lang}", flush=True)
+    data += kept_multi
 
 tok = AutoTokenizer.from_pretrained(cfg["repo"], trust_remote_code=True)
 model = AutoModelForCausalLM.from_pretrained(cfg["repo"], dtype=torch.bfloat16, device_map={"": 0},
@@ -135,9 +158,12 @@ eos = eos[0] if isinstance(eos, list) else eos
 model.config.use_cache = False
 model.gradient_checkpointing_enable()
 model.enable_input_require_grads()
-model = get_peft_model(model, LoraConfig(
-    r=args.rank, lora_alpha=2 * args.rank, lora_dropout=0.05, task_type="CAUSAL_LM",
-    target_modules=["q_proj", "k_proj", "v_proj", "o_proj", "gate_proj", "up_proj", "down_proj"]))
+if args.init:
+    model = PeftModel.from_pretrained(model, args.init, is_trainable=True)
+else:
+    model = get_peft_model(model, LoraConfig(
+        r=args.rank, lora_alpha=2 * args.rank, lora_dropout=0.05, task_type="CAUSAL_LM",
+        target_modules=["q_proj", "k_proj", "v_proj", "o_proj", "gate_proj", "up_proj", "down_proj"]))
 model.print_trainable_parameters()
 causal = model.base_model.model  # the underlying *ForCausalLM
 
@@ -146,13 +172,19 @@ def encode(r):
     kw = dict(add_generation_prompt=True, tokenize=False)
     if cfg["think"] is False:
         kw["enable_thinking"] = False
-    if args.gloss:
+    if "lang" in r:  # another target language: no glossary, the language named in Chinese or in English
+        name = rng.choice(LANG_NAMES[r["lang"]])
+        content = f"将以下文本翻译为{name}，注意只需要输出翻译后的结果，不要额外解释：\n\n{r['zh']}"
+        en_target = r["target"]
+    elif args.gloss:
         g = r.get("zh_clean", r["zh"])  # glossary terms are simplified: look them up in the clean text
         en_target = glossary.normalize_ref(g, r["en"])
         content = glossary.build_prompt(r["zh"], glossary.entries_for(g, ref=en_target))
     else:
         en_target = r["en"]
         content = cfg["prompt"].format(src=r["zh"])
+    if "lang" not in r and args.zhname_share and rng.random() < args.zhname_share:
+        content = content.replace("翻译为English", "翻译为英语", 1)
     prompt = tok.apply_chat_template([{"role": "user", "content": content}], **kw)
     p = tok(prompt, add_special_tokens=False)["input_ids"]
     a = tok(en_target.strip(), add_special_tokens=False)["input_ids"] + [eos]
@@ -165,10 +197,11 @@ if args.gloss:
     def gz(r):
         return r.get("zh_clean", r["zh"])
 
-    n_ent = sum(1 for r in data if glossary.entries_for(gz(r), ref=glossary.normalize_ref(gz(r), r["en"])))
-    n_norm = sum(1 for r in data if glossary.normalize_ref(gz(r), r["en"]) != r["en"])
-    print(f"examples with glossary entries in the prompt: {n_ent}/{len(data)}; references rewritten to the school-term "
-          f"convention: {n_norm}", flush=True)
+    en_rows = [r for r in data if "lang" not in r]
+    n_ent = sum(1 for r in en_rows if glossary.entries_for(gz(r), ref=glossary.normalize_ref(gz(r), r["en"])))
+    n_norm = sum(1 for r in en_rows if glossary.normalize_ref(gz(r), r["en"]) != r["en"])
+    print(f"examples with glossary entries in the prompt: {n_ent}/{len(en_rows)}; references rewritten to the "
+          f"school-term convention: {n_norm}", flush=True)
 print("examples:", len(enc), "mean tokens/example:", round(sum(len(i) for i, _ in enc) / len(enc)),
       "total tokens:", sum(len(i) for i, _ in enc), "max:", max(len(i) for i, _ in enc), flush=True)
 
