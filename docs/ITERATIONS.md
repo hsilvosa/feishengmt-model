@@ -231,14 +231,29 @@ English conventions, so for other languages it would reject correct answers (Fre
 only for English until it is made language-aware. The glossary is English only. One run on 60 windows; the GU drop of
 0.36 chrF is inside the noise of such a run but is negative in every variant.
 
+## 15. Release v1.0
+
+The release is the adapter of section 14 (`ft_multi`): it passes the ZH to EN gate and answers in the requested language.
+Exported as in section 13 (merge, GGUF Q4_K_M, ONNX q4f16). Measured on the GGUF (Condor held-out windows, 40 per variant,
+28 for the split quote): chrF 47.6, 47.7, 47.1, 47.0 and 47.0 against 47.9, 48.1, 48.3, 47.1 and 47.1 for the bf16
+checkpoint (-0.1 to -1.2); quote marks as the reference 93 to 95 % against 95 to 97.5 %. The ONNX build was run in Chrome
+(WebGPU) through the window pipeline of the website: one chapter of 30 paragraphs in 18 windows, translated and published
+in about 2 minutes, quotes well formed. The other languages were not measured on the GGUF or the ONNX.
+
+Three private repositories on the Hub (model with adapter and pipeline, GGUF, ONNX), built by
+`scripts/hf/prepare_release.py` and uploaded by `scripts/hf/upload.py`. The cards say that the model is trained on wuxia
+text, fine-tuned from the original model, mainly for English and adapted to other languages, and do not name the novels of
+the corpus (`upload.py` checks the names). The v0.1 results files are no longer shipped. The command line of the pipeline
+(`python -m webnovel_mt.translate`) and the website use the window pipeline by default; `--pipeline pieces` keeps the old
+one for the v0.1 model.
+
 ## What a next iteration should address
 
 * More windows with quotes split over paragraphs and closing marks in unusual places, and some classical-Chinese text, to
   fix the closers and nested quotes above.
-* Make `windows.py` language-aware (quote conventions) and add more Portuguese in the style of GU and AWE; export
-  `ft_multi` (merge, GGUF, ONNX) and check the ONNX build in a browser.
-* Port `windows.py` and the Traditional-to-Simplified glossary lookup to `static/js/segment.js`, check the ONNX build in a
-  browser, and clean Wikisource leftovers on import (navigation tails, `==` headings, notes). The site cannot use the new
-  model with the old segmentation: the window-trained model expects paragraphs, not 250-character pieces.
+* Make `windows.py` language-aware (quote conventions) and add more Portuguese in the style of GU and AWE.
+* Clean Wikisource leftovers on import (navigation tails, `==` headings, notes). The site uses the window pipeline
+  (ported to `static/js/segment.js`); the window-trained model expects paragraphs, not 250-character pieces. When a
+  paragraph still fails after splitting it is accepted as it is: split it by sentences before accepting.
 * Batching several pieces per call in the browser worker.
 * More than one convention for school-relative terms, selectable per novel.

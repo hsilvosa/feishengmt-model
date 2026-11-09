@@ -2,12 +2,14 @@
 
 Usage:
   python scripts/hf/prepare_release.py --merged work/merged_model --adapter work/ft_gloss \
-      --gguf work/feishengmt-Q4_K_M.gguf [--model-repo USER/NAME] [--gguf-repo USER/NAME-GGUF] [--out dist]
+      --gguf work/feishengmt-Q4_K_M.gguf [--onnx work/feishengmt-onnx] [--model-repo USER/NAME]
+      [--gguf-repo USER/NAME-GGUF] [--onnx-repo USER/NAME-ONNX] [--out dist]
 
 Produces:
   dist/model/  merged checkpoint, adapter/, pipeline/ (webnovel_mt package), README.md (model card), LICENSE, NOTICE,
-               RESULTS.md, results/metrics.json, SHA256SUMS
+               SHA256SUMS
   dist/gguf/   the GGUF file, pipeline/, README.md (GGUF card), LICENSE, NOTICE, SHA256SUMS
+  dist/onnx/   the WebGPU ONNX model folder (when --onnx is given), README.md (ONNX card), LICENSE, NOTICE, SHA256SUMS
 Large files are hard-linked when possible to save disk space and time.
 """
 import argparse
@@ -70,12 +72,16 @@ def main():
     ap.add_argument("--gguf", required=True, type=Path, help="Q4_K_M GGUF file")
     ap.add_argument("--model-repo", default=DEFAULT_MODEL_REPO)
     ap.add_argument("--gguf-repo", default=None, help="default: <model-repo>-GGUF")
+    ap.add_argument("--onnx", type=Path, default=None, help="ONNX model folder (transformers.js layout)")
+    ap.add_argument("--onnx-repo", default=None, help="default: <model-repo>-ONNX")
     ap.add_argument("--out", type=Path, default=REPO / "dist")
     args = ap.parse_args()
     gguf_repo = args.gguf_repo or args.model_repo + "-GGUF"
+    onnx_repo = args.onnx_repo or args.model_repo + "-ONNX"
     gguf_file = "feishengmt-Q4_K_M.gguf"
     values = {"MODEL_REPO": args.model_repo, "GGUF_REPO": gguf_repo, "MODEL_NAME": args.model_repo.split("/")[-1],
-              "GGUF_NAME": gguf_repo.split("/")[-1], "GGUF_FILE": gguf_file}
+              "GGUF_NAME": gguf_repo.split("/")[-1], "GGUF_FILE": gguf_file, "ONNX_REPO": onnx_repo,
+              "ONNX_NAME": onnx_repo.split("/")[-1]}
 
     missing = [str(p) for p in [args.merged / f for f in MODEL_FILES] + [args.adapter / f for f in ADAPTER_FILES] + [args.gguf]
                if not p.exists()]
@@ -95,24 +101,37 @@ def main():
     copy_pipeline(model)
     (model / "README.md").write_text(fill((REPO / "release/MODEL_CARD.md").read_text(encoding="utf-8"), values),
                                      encoding="utf-8", newline="\n")
-    shutil.copy2(REPO / "docs/RESULTS.md", model / "RESULTS.md")
-    (model / "results").mkdir()
-    shutil.copy2(REPO / "results/metrics.json", model / "results/metrics.json")
 
     link_or_copy(args.gguf, gguf / gguf_file)
     copy_pipeline(gguf)
     (gguf / "README.md").write_text(fill((REPO / "release/MODEL_CARD_GGUF.md").read_text(encoding="utf-8"), values),
                                     encoding="utf-8", newline="\n")
 
-    for d in (model, gguf):
+    folders = [model, gguf]
+    if args.onnx:
+        onnx = args.out / "onnx"
+        if onnx.exists():
+            shutil.rmtree(onnx)
+        for p in sorted(args.onnx.rglob("*")):
+            if p.is_file():
+                link_or_copy(p, onnx / p.relative_to(args.onnx))
+        (onnx / "README.md").write_text(fill((REPO / "release/MODEL_CARD_ONNX.md").read_text(encoding="utf-8"), values),
+                                        encoding="utf-8", newline="\n")
+        folders.append(onnx)
+
+    for d in folders:
         shutil.copy2(REPO / "LICENSE", d / "LICENSE")
         shutil.copy2(REPO / "NOTICE", d / "NOTICE")
         write_checksums(d)
 
     import json
     (args.out / "release.json").write_text(json.dumps({"model_repo": args.model_repo, "gguf_repo": gguf_repo,
-                                                      "gguf_file": gguf_file}, indent=1) + "\n", encoding="utf-8")
-    for name, d, repo in (("model", model, args.model_repo), ("gguf", gguf, gguf_repo)):
+                                                      "gguf_file": gguf_file,
+                                                      "onnx_repo": onnx_repo if args.onnx else None}, indent=1) + "\n", encoding="utf-8")
+    listing = [("model", model, args.model_repo), ("gguf", gguf, gguf_repo)]
+    if args.onnx:
+        listing.append(("onnx", args.out / "onnx", onnx_repo))
+    for name, d, repo in listing:
         total = sum(p.stat().st_size for p in d.rglob("*") if p.is_file())
         print(f"{name}: {d}  ->  {repo}  ({total / 1e9:.2f} GB, {sum(1 for p in d.rglob('*') if p.is_file())} files)")
 

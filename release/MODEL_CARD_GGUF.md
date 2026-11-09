@@ -5,6 +5,12 @@ base_model_relation: quantized
 language:
 - zh
 - en
+- fr
+- pt
+- es
+- id
+- ja
+- ko
 library_name: gguf
 pipeline_tag: translation
 tags:
@@ -12,6 +18,7 @@ tags:
 - chinese
 - english
 - web-novel
+- wuxia
 - gguf
 - llama.cpp
 - hy-mt2
@@ -19,33 +26,30 @@ tags:
 
 # {{GGUF_NAME}}
 
-GGUF **Q4_K_M** (1.1 GB) of [{{MODEL_REPO}}](https://huggingface.co/{{MODEL_REPO}}), a LoRA fine-tune of
-[tencent/Hy-MT2-1.8B](https://huggingface.co/tencent/Hy-MT2-1.8B) for Chinese-to-English web-novel translation. v0.1
-preview; not endorsed by Tencent. Read the main model card for training data, evaluation and limitations.
+GGUF **Q4_K_M** (1.1 GB) of [{{MODEL_REPO}}](https://huggingface.co/{{MODEL_REPO}}), a fine-tune of
+[tencent/Hy-MT2-1.8B](https://huggingface.co/tencent/Hy-MT2-1.8B) for Chinese-to-English translation of wuxia and xianxia
+fiction, mainly English and adapted to answer also in French, Portuguese, Spanish, Indonesian, Japanese and Korean.
+Version 1.0; not endorsed by Tencent. Read the main model card for the training, the evaluation and the limits.
 
-## Quality and cost
+## Quality
 
-Quantization changes the scores very little on the held-out sample (150 sentences, 20 paragraphs, one run, glossary
-prompt):
+Quantization changes the scores little. Held-out windows of one set of chapters (set 2 of the main card), 40 windows per
+variant (28 for the split quote), pipeline in windows mode, greedy decoding, one run:
 
-| Version | Size | Sentences BLEU / chrF / COMET | Paragraphs BLEU / chrF / COMET |
+| Variant of the source | bf16 (merged checkpoint, 3.6 GB) chrF | **GGUF Q4_K_M (this file)** chrF | Quote marks as the reference, bf16 / GGUF |
 |---|---|---|---|
-| bf16 (merged checkpoint) | 3.6 GB | 22.9 / 47.9 / 75.8 | 16.1 / 47.1 / 75.5 |
-| **GGUF Q4_K_M (this file)** | **1.1 GB** | 22.1 / 47.0 / 75.5 | 15.2 / 46.9 / 75.9 |
+| Clean | 47.9 | 47.6 | 97.5 % / 95 % |
+| Corner quotes `「」` | 48.1 | 47.7 | 95 % / 95 % |
+| Quote cut across paragraphs | 48.3 | 47.1 | 96 % / 93 % |
+| Traditional characters | 47.1 | 47.0 | 97.5 % / 95 % |
+| Traditional and `「」` | 47.1 | 47.0 | 95 % / 95 % |
 
-The Q4_K_M difference is within the noise of the sample. Time and memory for a ~3,200-character chapter, measured with
-llama.cpp (Vulkan) on a Ryzen 7 5700X and an RTX 3060:
-
-| Setup | Time per chapter | Memory |
-|---|---|---|
-| GPU, 4 parallel requests | 12.7 s | 1.9 GB VRAM extra, 2.7 GB RAM |
-| GPU, 1 request | 20.2 s | 1.7 GB VRAM extra, 2.2 GB RAM |
-| CPU only, 8 threads | 57-102 s | 1.7-2.0 GB RAM |
+The loss is 0.1 to 1.2 chrF, on the order of the noise of one run. The other languages were not measured on the GGUF.
 
 ## Use it
 
-The `pipeline/` folder contains the glossary and the translation CLI. The raw model writes no quotation marks or final
-punctuation and follows the glossary only when the entries are in the prompt, so use the pipeline.
+The `pipeline/` folder contains the glossary and the translation CLI. It cuts the text into windows of paragraphs and
+checks the answer, so use it for English.
 
 ```bash
 huggingface-cli download {{GGUF_REPO}} --local-dir feishengmt
@@ -56,9 +60,10 @@ cd feishengmt/pipeline
 python -m webnovel_mt.translate chapter_zh.txt -o chapter_en.txt --url http://127.0.0.1:8080
 ```
 
-`-np 4` with `-c 8192` gives each of the four parallel slots 2,048 tokens of context, enough for one 250-character
-piece plus the glossary lines. Tested with `llama-server` only (build 10615); other runtimes such as Ollama or LM Studio
-were not tested. With a plain chat interface, use the prompt format given in the main model card.
+`-np 4` with `-c 8192` gives each of the four parallel slots 2,048 tokens of context: enough for a window of up to 400
+characters, the glossary lines and the answer. Tested with `llama-server` only (build 10615); other runtimes such as
+Ollama or LM Studio were not tested. With a plain chat interface use the prompt of the main model card, where the way to
+ask for another language is also described.
 
 ## License and attribution
 
