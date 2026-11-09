@@ -15,7 +15,7 @@ import sys
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
-from webnovel_mt import docmt, glossary
+from webnovel_mt import docmt, glossary, windows
 
 
 def translate_document(text, translate_prompts, size=250, use_glossary=True):
@@ -92,7 +92,10 @@ def main(argv=None):
     ap.add_argument("--url", default="http://127.0.0.1:8080", help="llama-server base URL")
     ap.add_argument("--model", help="merged model directory or HF repo id (hf backend)")
     ap.add_argument("--workers", type=int, default=4, help="parallel requests (llama-server backend)")
-    ap.add_argument("--window", type=int, default=250, help="maximum characters per translated piece")
+    ap.add_argument("--pipeline", choices=["windows", "pieces"], default="windows",
+                    help="windows: paragraph windows (the v1.0 model); pieces: 250-character pieces (the v0.1 model)")
+    ap.add_argument("--window", type=int, default=None,
+                    help="maximum characters per window (default 400) or per piece (default 250)")
     ap.add_argument("--no-glossary", action="store_true", help="do not inject glossary entries")
     args = ap.parse_args(argv)
 
@@ -103,7 +106,11 @@ def main(argv=None):
         backend = hf_backend(args.model)
     else:
         backend = llama_server_backend(args.url, args.workers)
-    result = translate_document(text, backend, size=args.window, use_glossary=not args.no_glossary)
+    if args.pipeline == "windows":
+        result = windows.translate_document_windows(text, backend, cap=args.window or 400,
+                                                    use_glossary=not args.no_glossary)
+    else:
+        result = translate_document(text, backend, size=args.window or 250, use_glossary=not args.no_glossary)
     if args.output:
         with open(args.output, "w", encoding="utf-8") as f:
             f.write(result + "\n")

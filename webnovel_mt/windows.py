@@ -71,7 +71,7 @@ def plan(text, cap=400):
         windows.append(cur)
     # put back the opening mark of a quote that was left open before a window starts, but only when the quote really
     # goes on: the next mark in the text is its closer. If the next mark is an opener at the start of a paragraph the
-    # Chinese repeats the mark (Lao Can style) and nothing is left open; if no closer follows soon, it is a typo.
+    # Chinese repeats the mark (as some classical novels do) and nothing is left open; if no closer follows soon, it is a typo.
     opener = "「" if "「" in text else "“"
     depth = 0
     first = {w[0] for w in windows}
