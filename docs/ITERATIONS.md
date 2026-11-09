@@ -174,10 +174,69 @@ GGUF Q4_K_M against the unquantized model, same pipeline and the 40 held-out Con
 windows with the quote marks of the reference is equal or higher in all variants (clean 100 % against 97.5 %). The ONNX build was not run: the graph
 needs WebGPU, and it has to be checked in a browser as the previous one was.
 
+## 14. Other target languages (multilingual top-up)
+
+Problem: the final adapter of section 12 only learned to write English. Asked for French, Portuguese, Spanish,
+Indonesian, Japanese or Korean it answered in the requested language in 48 to 92 % of 60 held-out windows when the
+language is named in Chinese (as the base model card does) and in 0 to 20 % when it is named in English (as the adapter
+was trained). The rest came out in English, and part of the answers mixed English or Chinese into the other language.
+The base model, Hy-MT2-1.8B, writes the five of them that were tested (100 % in the same test; Spanish was not tested).
+
+**Data.** `scripts/prepare/build_multilang.py` makes the targets with the final adapter itself (no other model): it
+translates Chinese training windows with the Chinese language name in the prompt and keeps an answer only if it has the
+same number of paragraphs, is detected as the requested language (kana for Japanese, hangul for Korean), has no English
+function words or English lines, no Chinese characters (a long run of kanji without kana for Japanese), no repetition, a
+LaBSE similarity with the source of at least 0.72, and quote marks or dashes when the source has quotes. A pilot of 100
+windows per language gave 25 to 93 % accepted with greedy decoding; two sampled retries added only 3 to 10 points, and a
+stronger instruction in the prompt recovered 5 to 11 % of the windows that had failed, so neither is used. The yield
+depends on the novel: in the pilot, GU and AWE gave 33 and 37 % against 87 % for Condor (all languages but Japanese). The
+collection therefore draws windows until each language has a quota per novel (45 % GU, 25 % AWE, 30 % Condor, 200 per
+language) and stops a novel after six times its quota. Result: French 200, Japanese 200, Indonesian 186, Spanish 178,
+Korean 172, Portuguese 86 (GU 13 of 90 and AWE 13 of 50: the model almost never writes Portuguese for those two). 1,022
+examples in total; the Chinese side comes from the training windows of the corpus, so the file is kept out of the
+repository like the corpus.
+
+**Training.** `train_lora.py` got `--multi` (the file above, source perturbed like the ZH to EN windows: 25 % traditional
+script, 15 % corner quotes), `--init` (continue from an adapter) and `--zhname_share` (a share of the ZH to EN prompts name
+the language as 英语). Continued from `ft_final`, learning rate 1e-4 (half), one epoch over 2,816 examples: 1,498 ZH to EN
+windows and 300 sentences repeated from the original mix plus 1,018 multilingual ones (the leakage guard dropped 4). The
+language is named in Chinese or in English at random, no glossary. 99 steps, 18 minutes, 1.0 M tokens.
+
+**Results** (60 held-out windows: 30 of the web novels, 30 of the classical library; one run; no references, so only
+language adherence and LaBSE similarity can be measured):
+
+| Language | `ft_final`, Chinese name | `ft_final`, English name | `ft_multi`, Chinese name | `ft_multi`, English name |
+|---|---|---|---|---|
+| French | 72 % | 15 % | 98 % | 100 % |
+| Portuguese | 48 % | 0 % | 97 % | 95 % |
+| Spanish | not measured | not measured | 97 % | 100 % |
+| Indonesian | 67 % | 20 % | 97 % | 100 % |
+| Japanese | 92 % | 0 % | 98 % | 85 % |
+| Korean | 75 % | 0 % | 100 % | 100 % |
+
+(The English-name columns of `ft_multi` use 20 windows.) Answers with English function words in French, Portuguese and
+Indonesian: 28, 53 and 33 % before, 2, 3 and 3 % now. The windows that `ft_final` answered in English (17, 31 and 20 in
+those three languages) are now answered in the right language in 16, 29 and 18. The LaBSE similarity with the source is
+the one of the base model (differences of -0.02 to +0.01).
+
+ZH to EN gate (windows mode, same held-out windows as section 12): Condor mean chrF +0.08 (worst variant -0.2), GU -0.36
+(worst -0.5, all five variants slightly lower); share of answers with the quote marks of the reference unchanged except
+one Condor window in the two traditional-script variants. The gate was: mean chrF not more than 0.5 below, no variant more than 1.0
+below, quotes not more than 0.03 below.
+
+**Limits.** The translations in the other languages are about as good as the base model's (they were made by this model
+and filtered for form, not for meaning): names and some words come out wrong, and a title or a name is sometimes left in
+English. Portuguese has the fewest examples and none of the GU style beyond 13. `windows.py` still checks quotes with
+English conventions, so for other languages it would reject correct answers (French guillemets, Spanish dashes): use it
+only for English until it is made language-aware. The glossary is English only. One run on 60 windows; the GU drop of
+0.36 chrF is inside the noise of such a run but is negative in every variant.
+
 ## What a next iteration should address
 
 * More windows with quotes split over paragraphs and closing marks in unusual places, and some classical-Chinese text, to
   fix the closers and nested quotes above.
+* Make `windows.py` language-aware (quote conventions) and add more Portuguese in the style of GU and AWE; export
+  `ft_multi` (merge, GGUF, ONNX) and check the ONNX build in a browser.
 * Port `windows.py` and the Traditional-to-Simplified glossary lookup to `static/js/segment.js`, check the ONNX build in a
   browser, and clean Wikisource leftovers on import (navigation tails, `==` headings, notes). The site cannot use the new
   model with the old segmentation: the window-trained model expects paragraphs, not 250-character pieces.

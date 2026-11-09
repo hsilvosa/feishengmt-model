@@ -64,7 +64,7 @@ no quotation marks and no final punctuation, and does not follow the glossary co
 | Path | Contents |
 |---|---|
 | `webnovel_mt/` | Library: `glossary.py` (prompt construction, `时辰` rule), `docmt.py` (segmentation, quote and punctuation restoration), `windows.py` (paragraph-window pipeline for the window-trained model), `perturb.py` (source perturbations used to build training windows), `translate.py` (CLI), `data/` (the glossary) |
-| `scripts/prepare/` | Evaluation sample, chapter-overlap audit, aligned dialogue windows, `build_blocks.py` (paragraph blocks with quotes from the original chapters) and `build_dataset.py` (training and evaluation windows) |
+| `scripts/prepare/` | Evaluation sample, chapter-overlap audit, aligned dialogue windows, `build_blocks.py` (paragraph blocks with quotes from the original chapters) and `build_dataset.py` (training and evaluation windows) and `build_multilang.py` (targets in other languages made by the model itself, filtered) |
 | `scripts/glossary/` | Candidate extraction from the training split and glossary assembly |
 | `scripts/train/` | LoRA training (`train_lora.py`) and adapter merge |
 | `scripts/quantize/` | GGUF conversion/quantization and llama-server evaluation |
