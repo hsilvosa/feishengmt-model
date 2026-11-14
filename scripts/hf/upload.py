@@ -66,6 +66,8 @@ def main():
     ap.add_argument("--model-repo", default=None, help="override the repo id (default: read from the model card)")
     ap.add_argument("--gguf-repo", default=None)
     ap.add_argument("--onnx-repo", default=None)
+    ap.add_argument("--version", default="v1.1", help="release name used in the commit message")
+    ap.add_argument("--only", nargs="*", default=None, help="upload only these kinds (model, gguf, onnx)")
     ap.add_argument("--yes", action="store_true", help="really upload (default: dry run)")
     ap.add_argument("--public", action="store_true", help="create the repositories as public")
     args = ap.parse_args()
@@ -104,10 +106,12 @@ def main():
     api = HfApi()
     print("authenticated as:", api.whoami()["name"])
     for (kind, folder), repo in zip(targets, repos):
+        if args.only and kind not in args.only:
+            continue
         api.create_repo(repo, repo_type="model", private=not args.public, exist_ok=True)
         # the repository mirrors the folder: files of the previous version that are not in it are removed
         api.upload_folder(repo_id=repo, repo_type="model", folder_path=str(folder), delete_patterns=["*"],
-                          commit_message=f"Upload {kind} v1.0", ignore_patterns=["__pycache__/*", "*.pyc"])
+                          commit_message=f"Upload {kind} {args.version}", ignore_patterns=["__pycache__/*", "*.pyc"])
         print("uploaded", repo)
 
 
