@@ -26,7 +26,8 @@ tags:
 ONNX export (int4 weights, fp16 activations, 1.07 GB) of [{{MODEL_REPO}}](https://huggingface.co/{{MODEL_REPO}}), a
 fine-tune of [tencent/Hy-MT2-1.8B](https://huggingface.co/tencent/Hy-MT2-1.8B) for Chinese-to-English translation of
 wuxia and xianxia fiction. It is built mainly for English and adapted to answer also in French, Portuguese, Spanish,
-Indonesian, Japanese and Korean. Version 1.0. The export was made with the ONNX Runtime GenAI model builder for the WebGPU
+Indonesian, Japanese and Korean. Version 1.1 (each release is also a tag of this repository, e.g.
+`revision: "v1.1"`). The export was made with the ONNX Runtime GenAI model builder for the WebGPU
 execution provider, so it runs inside a browser tab with [transformers.js](https://github.com/huggingface/transformers.js).
 
 Modified version of Hy-MT2-1.8B, not endorsed by Tencent. Read the [main model card](https://huggingface.co/{{MODEL_REPO}})

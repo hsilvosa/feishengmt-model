@@ -29,22 +29,22 @@ tags:
 GGUF **Q4_K_M** (1.1 GB) of [{{MODEL_REPO}}](https://huggingface.co/{{MODEL_REPO}}), a fine-tune of
 [tencent/Hy-MT2-1.8B](https://huggingface.co/tencent/Hy-MT2-1.8B) for Chinese-to-English translation of wuxia and xianxia
 fiction, mainly English and adapted to answer also in French, Portuguese, Spanish, Indonesian, Japanese and Korean.
-Version 1.0; not endorsed by Tencent. Read the main model card for the training, the evaluation and the limits.
+Version 1.1; not endorsed by Tencent. Read the main model card for the training, the evaluation and the limits.
 
 ## Quality
 
-Quantization changes the scores little. Held-out windows of one set of chapters (set 2 of the main card), 40 windows per
-variant (28 for the split quote), pipeline in windows mode, greedy decoding, one run:
+Quantization does not change the scores: on the external test of the main card (263 windows, the whole window as one
+prompt, greedy decoding, one run):
 
-| Variant of the source | bf16 (merged checkpoint, 3.6 GB) chrF | **GGUF Q4_K_M (this file)** chrF | Quote marks as the reference, bf16 / GGUF |
-|---|---|---|---|
-| Clean | 47.9 | 47.6 | 97.5 % / 95 % |
-| Corner quotes `「」` | 48.1 | 47.7 | 95 % / 95 % |
-| Quote cut across paragraphs | 48.3 | 47.1 | 96 % / 93 % |
-| Traditional characters | 47.1 | 47.0 | 97.5 % / 95 % |
-| Traditional and `「」` | 47.1 | 47.0 | 95 % / 95 % |
+| | bf16 (merged checkpoint, 3.6 GB) | **GGUF Q4_K_M (this file)** |
+|---|---|---|
+| chrF | 51.6 | 51.9 |
+| BLEU | 21.8 | 22.0 |
+| Same paragraphs as the source | 99.2 % | 98.9 % |
+| Chinese left in the output | 0 % | 0.8 % |
 
-The loss is 0.1 to 1.2 chrF, on the order of the noise of one run. The other languages were not measured on the GGUF.
+Speed on an RTX 3060 with llama.cpp (24 windows): 1.67 s per window with one request, 0.97 s with four in parallel
+(Index-Translate-2B Q4_K_M on the same windows: 2.02 s and 1.17 s). The other languages were not measured on the GGUF.
 
 ## Use it
 

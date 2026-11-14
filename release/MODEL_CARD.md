@@ -39,7 +39,7 @@ What it learned beyond the base model:
   `「」` or Traditional characters, when a quote runs over several paragraphs, and when the input starts or ends in the
   middle of a quote.
 
-Version 1.0. It is a modified version of Hy-MT2-1.8B and is not endorsed by Tencent. A quantized GGUF version (1.1 GB) is
+Version 1.1. It is a modified version of Hy-MT2-1.8B and is not endorsed by Tencent. A quantized GGUF version (1.1 GB) is
 at [{{GGUF_REPO}}](https://huggingface.co/{{GGUF_REPO}}) and a WebGPU (ONNX) version for the browser is at
 [{{ONNX_REPO}}](https://huggingface.co/{{ONNX_REPO}}).
 
@@ -81,69 +81,80 @@ and check the result yourself.
 
 ## Results
 
-All numbers are one run with greedy decoding on windows of chapters that were held out from training. Reference
-translations are from a human-made corpus; they follow their own conventions, so chrF is only a rough guide.
+Version 1.1 was trained on far more data than 1.0: about 112,000 paragraph windows (29 million tokens) from about 200
+novels, against 23,000 windows (7.4 million tokens) from 3 novels. It was evaluated on three sets, one run, greedy
+decoding, the whole window as one prompt. feishengmt uses its glossary prompt in every run; the other models use their
+own standard prompt.
 
-**Chinese to English (pipeline, windows mode)**, two held-out sets from different novels, chrF and the share of answers
-whose quote marks are those of the reference. The variants perturb the Chinese source in the ways described above.
+- **Unseen novels**: 120 windows from 10 novels of the genre that were left out of training entirely.
+- **External test**: 263 windows from a public Chinese-English web-novel test set (6 novels, not in training).
+- **In-domain**: 180 windows of held-out chapters of novels that are in the training data.
 
-| Variant of the source | Set 1 (30 windows) chrF / quotes | Set 2 (40 windows, 28 for the split quote) chrF / quotes |
-|---|---|---|
-| Clean | 63.0 / 100 % | 47.9 / 97.5 % |
-| Corner quotes `「」` | 62.9 / 100 % | 48.1 / 95 % |
-| Quote cut across paragraphs | 63.8 / 100 % | 48.3 / 96 % |
-| Traditional characters | 63.0 / 100 % | 47.1 / 97.5 % |
-| Traditional and `「」` | 62.9 / 100 % | 47.1 / 95 % |
+| System             | Unseen novels chrF / BLEU / COMET | External test chrF / BLEU / COMET | In-domain chrF / BLEU / COMET |
+| ------------------ | --------------------------------- | --------------------------------- | ----------------------------- |
+| **feishengmt 1.1** | 47.7 / **19.1** / 77.3            | 51.6 / **21.8** / 80.6            | **53.3** / **22.3** / 76.6    |
+| feishengmt 1.0     | 43.2 / 15.2 / 76.2                | 48.2 / 18.6 / 79.6                | 52.9 / 21.6 / 76.8            |
+| Hy-MT2-1.8B (base) | 45.9 / 15.9 / 78.0                | 49.0 / 18.7 / 81.0                | 45.9 / 13.2 / 76.5            |
+| Index-Translate-2B | **48.7** / 18.8 / **78.3**        | **51.8** / 21.3 / **81.2**        | 50.3 / 15.5 / **77.1**        |
 
-For comparison, the first version of this model (v0.1) with 250-character pieces scored chrF 44.8 on set 2, and
-reproduced the quote marks of a quote split across paragraphs in none of the windows (against 96 % here). On a small check
-with excerpts of older Chinese novels, 26 of 38 paragraphs with quotes came out with the same number of quote marks as
-the original (19 for v0.1); most of the other 12 come from typos in the source and from book titles in `《》`.
+- **Against version 1.0**: +1.0 COMET on unseen novels (95 % interval +0.6 to +1.5) and +0.9 on the external test
+  (+0.6 to +1.4), +3.4 to +4.5 chrF, and no loss in-domain.
+- **Against the base model**: higher chrF and BLEU on all three sets (+1.8 to +7.4 chrF). COMET is the same in-domain and
+  0.4 to 0.8 lower on unseen novels: the fine-tune adapts names, terms and form to the genre more than it changes meaning.
+- **Against Index-Translate-2B**: higher chrF and BLEU in-domain (+3.0 chrF, +6.8 BLEU), equal chrF and slightly higher
+  BLEU on the external test; Index-Translate-2B has the higher COMET (0.5 to 1.1).
 
-**Other languages**, 60 windows (30 from the novels of the training corpus, 30 from older novels), no references, so only two things were measured: whether
-the answer is in the requested language and whether it is as close in meaning to the source as the base model's answer
-(LaBSE similarity).
+**Form of the output**, same windows (share of windows):
 
-| Language | Answer in the requested language (name given in Chinese) | (name given in English, 20 windows) |
-|---|---|---|
-| French | 98 % | 100 % |
-| Portuguese | 97 % | 95 % |
-| Spanish | 97 % | 100 % |
-| Indonesian | 97 % | 100 % |
-| Japanese | 98 % | 85 % |
-| Korean | 100 % | 100 % |
+|                    | Same paragraphs as the source | Curly quotes `“ ”` in dialogue  | Chinese left in the output |
+| ------------------ | ----------------------------- | ------------------------------- | -------------------------- |
+| **feishengmt 1.1** | **97-99 %**                   | **98-100 %**                    | **0-0.8 %**                |
+| Hy-MT2-1.8B (base) | 51-57 %                       | 98-100 %                        | 1.1-3.9 %                  |
+| Index-Translate-2B | 79-93 %                       | 7-11 % (straight `"` otherwise) | 1.7-4.2 %                  |
 
-Before the second stage the figures were 48 to 92 % with the name in Chinese and 0 to 20 % with the name in English
-(Spanish was not measured): the model answered in English or mixed languages. The LaBSE similarity is the same as the
-base model's (differences of -0.02 to +0.01).
+The base model merges paragraphs (26-42 % of the windows); Index-Translate-2B splits them (6-21 %).
+
+**Robustness to the form of the source** (in-domain, 40 windows per variant, pipeline): chrF 63.4 clean, 63.3 with
+`「」` quotes, 63.0 in Traditional characters, 62.9 with both, 60.9 with a quote cut across paragraphs; the quote marks
+match the reference in 100 % of the windows in every variant.
+
+**Names with a glossary** (external test, 647 name occurrences, the glossary gives the reference's rendering of each name):
+feishengmt writes the given name in 98.9 % of the cases (79.3 % without glossary), and the same way in every window of
+the chapter for 220 of 225 names.
+
+**Other languages**, 60 windows per language, no references: the answer is in the requested language in 100 % of the
+windows for French, Portuguese, Spanish, Indonesian, Japanese and Korean, with the language named in Chinese and in
+English (version 1.0: 97-100 % and 85-100 %). LaBSE similarity to the source is the same as version 1.0 (differences
+of -0.01 to +0.01).
+
+**Speed** (RTX 3060, GGUF Q4_K_M with llama.cpp, the same 24 windows): 1.67 s per window with one request and
+0.97 s with four in parallel; Index-Translate-2B Q4_K_M: 2.02 s and 1.17 s. The GGUF file is 1.13 GB (Index-Translate-2B 1.31 GB).
+The GGUF loses no quality on the external test (chrF 51.9, BLEU 22.0, against 51.6 and 21.8 in bf16).
 
 ## Training
 
-* Base: Hy-MT2-1.8B. LoRA r=16, alpha=32, all attention and MLP projections, bf16, one RTX 3060.
-* **Stage 1, English.** About 23,000 examples (7.4 million tokens) of Chinese paragraph windows with their English
-  translation, from a Chinese-English wuxia and xianxia corpus. The Chinese side was perturbed at random (Traditional
-  characters, `「」` quotes, cut borders) while the English side kept clean double quotes, so that the model learns to
-  write the quotes by itself. A glossary (honorifics, cultivation vocabulary, recurring names) is in the
-  prompt during training. Learning rate 2e-4, one epoch, 715 steps, 2 h 12 min.
-* **Stage 2, other languages.** About 1,000 examples in the six other languages, made by the stage 1 model itself from
-  Chinese training windows and kept only if they have the same paragraphs, are in the right language, have no English or
-  Chinese left over and have a LaBSE similarity of at least 0.72 with the source. Training continued from stage 1 with
-  these examples mixed with 1,500 English windows and 300 sentences, learning rate 1e-4, 99 steps (18 minutes).
-  The English results above are after this stage.
-* The corpus and the generated examples are not redistributed.
+- Base: Hy-MT2-1.8B. LoRA r=16, alpha=32, all attention and MLP projections, bf16, one RTX 3060.
+- **Stage 1, English.** About 112,000 examples (29 million tokens) of Chinese paragraph windows with their English
+  translation, plus 4,400 sentences. Pairs were filtered for alignment (LaBSE similarity, length ratio, consistent quote
+  marks, no leftover web text). The Chinese side was perturbed at random (Traditional characters, `「」` quotes, cut
+  borders) while the English side kept clean double quotes. A glossary is in the prompt during training. Learning rate
+  2e-4, one epoch, 2,750 steps, 11 h 25 min.
+- **Stage 2, other languages.** 1,018 examples in the six other languages (made by the model and filtered for form and
+  LaBSE similarity), mixed with 1,500 English windows and 300 sentences; learning rate 1e-4, 82 steps, 15 minutes.
+- The training data is not redistributed.
 
 ## Limitations
 
 * **English is the priority.** The other languages were only taught to follow the request, and their quality is about the
   one of the base model: they were made by this model and filtered for form, not for meaning. Names and some terms come
   out wrong or stay in English. Portuguese had the fewest training examples.
-* Stage 2 cost a little in English: -0.4 chrF on average on set 1 and no change on set 2 (one run; the drop is within the
-  noise of such a run, but it is negative in all five variants of set 1).
+* COMET (a learned measure of meaning) is 0.4 to 0.8 below the base model and 0.5 to 1.1 below Index-Translate-2B on
+  novels outside the training data. The gains are in names, terms, form and n-gram agreement with the references.
 * Domain: wuxia and xianxia. Modern text, technical text and literary or classical Chinese were not trained or measured,
-  apart from the small check above. The glossary encodes one convention (Senior/Junior); other translators use Martial Brother or
+  apart from the robustness variants above. The glossary encodes one convention (Senior/Junior); other translators use Martial Brother or
   Elder Brother.
-* Small evaluation (two sets of 30 and 40 windows, one run). Differences below about 1 chrF point are noise. The
-  non-English results have no reference translations.
+* One run per system on 120 to 263 windows per set. Differences below about 0.3 COMET or 1 chrF point are noise.
+  The non-English results have no reference translations.
 * Known errors: dropped or repeated sentences in very long dialogues, characters left in Chinese when a name is rare,
   and a quote mark that is lost or added when the source has a typo in its quotes.
 * A model of 1.8 billion parameters: do not use it where an error matters.
