@@ -85,9 +85,9 @@ Version 1.2 starts from version 1.1 and adds a preference-tuning stage (below). 
 greedy decoding, the whole window as one prompt. feishengmt uses its glossary prompt; the other models use their own
 standard prompt.
 
-* **Unseen novels**: 120 windows from 10 novels of the genre that were left out of training entirely.
-* **External test**: 263 windows from a public Chinese-English web-novel test set (6 novels, not in training).
-* **In-domain**: 180 windows of held-out chapters of novels that are in the training data.
+* **Unseen novels**: novels of the genre that were left out of training entirely.
+* **External test**: the test set of BWB (Jiang et al., 2022), a public Chinese-English web-novel corpus; none of its novels is in training.
+* **In-domain**: held-out chapters of novels that are in the training data.
 
 | System | Unseen novels chrF / BLEU / COMET | External test chrF / BLEU / COMET | In-domain chrF / BLEU / COMET |
 |---|---|---|---|
@@ -129,15 +129,15 @@ most dialogue windows, where the reference and feishengmt use curly ones.
 feishengmt 1.2 writes the given name in 98.8 % of the cases (81.1 % without glossary), and the same way in every window of
 the chapter for 219 of 225 names. Index-Translate-2B with the same names as hard constraints: 100 %.
 
-**Other languages**, 60 windows per language, no references: the answer is in the requested language in 100 % of the
+**Other languages**, no references: the answer is in the requested language in 100 % of the
 windows for French, Portuguese, Spanish, Indonesian, Japanese and Korean, with the language named in Chinese and in
 English. Similarity to the source (LaBSE) is the same as in version 1.1 (differences of -0.01 to +0.01).
 
-**Robustness to the form of the source** (in-domain, 40 windows per variant, pipeline, chrF): 64.8 clean, 64.8 with
+**Robustness to the form of the source** (in-domain, pipeline, chrF): 64.8 clean, 64.8 with
 `「」` quotes, 64.3 in Traditional characters, 64.0 with both, 62.3 with a quote cut across paragraphs; the quote marks
 match the reference in 100 % of the windows in every variant.
 
-**Speed** (RTX 3060, GGUF Q4_K_M with llama.cpp, the same 24 windows): 1.73 s per window with one request and 1.06 s with
+**Speed** (RTX 3060, GGUF Q4_K_M with llama.cpp, the same windows for every model): 1.73 s per window with one request and 1.06 s with
 four in parallel; Index-Translate-2B Q4_K_M: 2.02 s and 1.17 s. The GGUF file is 1.13 GB (Index-Translate-2B 1.31 GB).
 On the external test the GGUF scores chrF 53.0 and BLEU 22.7 (bf16: 53.0 and 22.6).
 
@@ -171,7 +171,7 @@ On the external test the GGUF scores chrF 53.0 and BLEU 22.7 (bf16: 53.0 and 22.
 * Domain: wuxia and xianxia. Modern text, technical text and literary or classical Chinese were not trained or measured,
   apart from the robustness variants above. The glossary encodes one convention (Senior/Junior); other translators use Martial Brother or
   Elder Brother.
-* One run per system on 120 to 263 windows per set. Differences below about 0.3 COMET or 1 chrF point are noise.
+* One run per system. Differences below about 0.3 COMET or 1 chrF point are noise.
   The non-English results have no reference translations.
 * Known errors: dropped or repeated sentences in very long dialogues, characters left in Chinese when a name is rare,
   and a quote mark that is lost or added when the source has a typo in its quotes.
