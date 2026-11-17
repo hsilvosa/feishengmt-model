@@ -39,7 +39,7 @@ What it learned beyond the base model:
   `「」` or Traditional characters, when a quote runs over several paragraphs, and when the input starts or ends in the
   middle of a quote.
 
-Version 1.2. It is a modified version of Hy-MT2-1.8B and is not endorsed by Tencent. A quantized GGUF version (1.1 GB) is
+Version 1.2. It is a modified version of Hy-MT2-1.8B and is not endorsed by Tencent. The development of the model, version by version, is written up in [this blog post](https://hsilvosa.com/projects/feishengmt/). A quantized GGUF version (1.1 GB) is
 at [{{GGUF_REPO}}](https://huggingface.co/{{GGUF_REPO}}) and a WebGPU (ONNX) version for the browser is at
 [{{ONNX_REPO}}](https://huggingface.co/{{ONNX_REPO}}).
 

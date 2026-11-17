@@ -29,7 +29,7 @@ tags:
 GGUF **Q4_K_M** (1.1 GB) of [{{MODEL_REPO}}](https://huggingface.co/{{MODEL_REPO}}), a fine-tune of
 [tencent/Hy-MT2-1.8B](https://huggingface.co/tencent/Hy-MT2-1.8B) for Chinese-to-English translation of wuxia and xianxia
 fiction, mainly English and adapted to answer also in French, Portuguese, Spanish, Indonesian, Japanese and Korean.
-Version 1.2; not endorsed by Tencent. Read the main model card for the training, the evaluation and the limits.
+Version 1.2; not endorsed by Tencent. Read the main model card for the training, the evaluation and the limits, or the [blog post](https://hsilvosa.com/projects/feishengmt/) for the full development.
 
 ## Quality
 
