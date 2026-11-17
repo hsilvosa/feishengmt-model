@@ -29,21 +29,21 @@ tags:
 GGUF **Q4_K_M** (1.1 GB) of [{{MODEL_REPO}}](https://huggingface.co/{{MODEL_REPO}}), a fine-tune of
 [tencent/Hy-MT2-1.8B](https://huggingface.co/tencent/Hy-MT2-1.8B) for Chinese-to-English translation of wuxia and xianxia
 fiction, mainly English and adapted to answer also in French, Portuguese, Spanish, Indonesian, Japanese and Korean.
-Version 1.1; not endorsed by Tencent. Read the main model card for the training, the evaluation and the limits.
+Version 1.2; not endorsed by Tencent. Read the main model card for the training, the evaluation and the limits.
 
 ## Quality
 
-Quantization does not change the scores: on the external test of the main card (263 windows, the whole window as one
+Quantization changes the scores little: on the external test of the main card (263 windows, the whole window as one
 prompt, greedy decoding, one run):
 
 | | bf16 (merged checkpoint, 3.6 GB) | **GGUF Q4_K_M (this file)** |
 |---|---|---|
-| chrF | 51.6 | 51.9 |
-| BLEU | 21.8 | 22.0 |
-| Same paragraphs as the source | 99.2 % | 98.9 % |
-| Chinese left in the output | 0 % | 0.8 % |
+| chrF | 53.0 | 53.0 |
+| BLEU | 22.6 | 22.7 |
+| Same paragraphs as the source | 98.9 % | 98.9 % |
+| Chinese left in the output | 0.4 % | 1.5 % |
 
-Speed on an RTX 3060 with llama.cpp (24 windows): 1.67 s per window with one request, 0.97 s with four in parallel
+Speed on an RTX 3060 with llama.cpp (24 windows): 1.73 s per window with one request, 1.06 s with four in parallel
 (Index-Translate-2B Q4_K_M on the same windows: 2.02 s and 1.17 s). The other languages were not measured on the GGUF.
 
 ## Use it

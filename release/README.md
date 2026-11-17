@@ -1,4 +1,4 @@
-# Hugging Face release checklist (v1.1)
+# Hugging Face release checklist (v1.2)
 
 Three repositories: the merged model with the adapter and the pipeline, the GGUF, and the WebGPU ONNX version.
 `scripts/hf/upload.py` is a dry run unless it gets `--yes`. v1.0 was uploaded as private repositories.
@@ -15,7 +15,7 @@ Three repositories: the merged model with the adapter and the pipeline, the GGUF
 
 ```bash
 # 1. Build the upload folders (hard links, no copy of the 3.6 GB weights when on the same volume)
-python scripts/hf/prepare_release.py --merged work/merged_model --adapter work/ft_bwb_multi \
+python scripts/hf/prepare_release.py --merged work/merged_model --adapter work/ft_bwb_dpo \
     --gguf work/feishengmt-Q4_K_M.gguf --onnx work/feishengmt-onnx --model-repo USER/NAME
 
 # 2. Review the three cards (dist/*/README.md) and the file lists
