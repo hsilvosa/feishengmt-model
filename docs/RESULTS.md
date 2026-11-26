@@ -1,7 +1,54 @@
 # Results
 
-All numbers come from a single run per configuration (greedy decoding, no sampling), so differences below roughly 1 chrF
-point on this sample are within noise. Where a bootstrap confidence interval was computed it is given.
+All numbers come from a single run per configuration (greedy decoding, no sampling), so differences below roughly 0.3 COMET or 1 chrF point are within noise. Where a bootstrap confidence interval was computed it is given.
+
+---
+
+## v1.2 Evaluation (Release Model)
+
+Evaluated across three non-overlapping sets:
+* **Unseen novels:** 10 genre novels held out from all training stages.
+* **External test:** the official test set of BWB (Jiang et al., 2022), a public Chinese-English web-novel corpus (none of its novels is in training).
+* **In-domain:** held-out chapters of training novels.
+
+### 1. Translation quality (`chrF / BLEU / COMET`)
+
+| System | Unseen novels chrF / BLEU / COMET | External BWB test chrF / BLEU / COMET | In-domain chrF / BLEU / COMET |
+|---|---|---|---|
+| **feishengmt 1.2** | **49.1** / **19.2** / 78.1 | **53.0** / **22.6** / **81.2** | **55.2** / **23.1** / **77.6** |
+| feishengmt 1.1 | 47.7 / 19.1 / 77.3 | 51.6 / 21.8 / 80.6 | 53.3 / 22.3 / 76.6 |
+| feishengmt 1.0 | 43.2 / 15.2 / 76.2 | 48.2 / 18.6 / 79.6 | 52.9 / 21.6 / 76.8 |
+| Hy-MT2-1.8B (base) | 45.9 / 15.9 / 78.0 | 49.0 / 18.7 / 81.0 | 45.9 / 13.2 / 76.5 |
+| Index-Translate-2B | 48.7 / 18.8 / **78.3** | 51.8 / 21.3 / **81.2** | 50.3 / 15.5 / 77.1 |
+
+Paired bootstrap COMET differences for **feishengmt 1.2** (95% CI):
+* vs v1.1: **+0.9** (+0.6 to +1.1) unseen, **+0.7** (+0.6 to +0.8) BWB, **+1.0** (+0.5 to +1.7) in-domain.
+* vs v1.0: **+1.9** (+1.5 to +2.3) unseen, **+1.6** (+1.3 to +2.1) BWB, **+0.8** (+0.5 to +1.1) in-domain.
+* vs `Hy-MT2-1.8B`: +0.1 (-0.2 to +0.4) unseen, **+0.3** (+0.1 to +0.4) BWB, **+1.1** (+0.8 to +1.5) in-domain.
+* vs `Index-Translate-2B`: -0.2 (-0.5 to +0.0) unseen, +0.0 (-0.1 to +0.2) BWB, **+0.5** (+0.2 to +0.8) in-domain.
+
+### 2. Output structure, names, multilingual & speed (v1.2)
+
+| System | Paragraphs as reference | Dialogue marks as reference (count) | Chinese left in output |
+|---|---|---|---|
+| **feishengmt 1.2** | **98–99%** | **99–100%** | **0.4–1.7%** |
+| feishengmt 1.1 | 97–99% | 98–100% | 0.0–0.8% |
+| feishengmt 1.0 | 99–99% | 99–99% | 0.8–2.8% |
+| Hy-MT2-1.8B (base) | 51–57% | 84–89% | 1.1–3.9% |
+| Index-Translate-2B | 79–93% | 95–97% | 1.7–4.2% |
+
+* **Name consistency (BWB test, 647 occurrences):** `98.8%` with glossary (`81.1%` without); consistent across every window in a chapter for `219/225` names.
+* **Multilingual adherence:** `100%` target-language adherence across French, Portuguese, Spanish, Indonesian, Japanese, and Korean under both Chinese and English language names.
+* **Source perturbation robustness (in-domain, chrF):** `64.8` clean, `64.8` `「」` quotes, `64.3` Traditional script, `64.0` both, `62.3` split quotes across paragraphs (`100%` quote-mark match in every variant).
+* **Older Chinese (22 Traditional passages, reference-free `wmt20-comet-qe-da`):** `-40.5` (up from `-42.7` in v1.1, behind `Index-Translate-2B` at `-36.7`).
+* **GGUF `Q4_K_M` (1.13 GB, `llama.cpp` on RTX 3060):** `1.73 s/window` (`p=1`) and `1.06 s/window` (`p=4`) vs `2.02 s` and `1.17 s` for `Index-Translate-2B Q4_K_M` (1.31 GB). On BWB: chrF `53.0`, BLEU `22.7`, COMET `81.1` (vs `bf16` `53.0` / `22.6` / `81.2`).
+* For post-v1.2 size reduction experiments (GGUF down to 951–970 MB and WebGPU ONNX down to 933–1,010 MB), see [COMPRESSION.md](COMPRESSION.md).
+
+---
+
+## Historical v0.1 Development Benchmarks
+
+The sections below record the initial v0.1 base-model comparison, data curve, terminology ablation, chapter-level experiments, and resource benchmarks on the small held-out sample (150 sentences, 20 paragraphs, 4 chapters).
 
 ## Setup
 

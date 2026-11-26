@@ -257,3 +257,25 @@ one for the v0.1 model.
   paragraph still fails after splitting it is accepted as it is: split it by sentences before accepting.
 * Batching several pieces per call in the browser worker.
 * More than one convention for school-relative terms, selectable per novel.
+
+## 16. Version 1.1: scaling to ~200 novels and out-of-domain evaluation
+
+**Problem.** External evaluation of v1.0 showed a split picture: on held-out chapters of the three original novels it led on surface metrics and form, but on complete unseen novels of the genre it trailed its own base model by ~1.6 COMET points. Three novels had taught the model their translators' habits rather than general wuxia/xianxia style.
+
+**Data and evaluation.** About 200 additional paragraph-aligned novels were filtered before training (dropping 20,335 windows for inconsistent quote marks, 4,033 for LaBSE similarity below 0.5, 3,295 for implausible length ratio, and 2,783 for leftover web navigation/translator notes). To measure generalization properly, every run from v1.1 onward is evaluated on three non-overlapping sets: **Unseen novels** (10 complete novels excluded from all training), **External test** (the public BWB test set), and **In-domain** (held-out chapters of training novels).
+
+**Training and result.** Replacing half of the 7M-token pilot budget with the expanded corpus yielded +0.9 COMET on unseen novels and +0.7 on BWB with no in-domain loss; scaling Stage 1 to ~112,000 paragraph windows (~29M tokens) plus 4,400 sentences (`lr=2e-4`, 2,750 steps, 11h 25m on one RTX 3060) followed by the Stage 2 multilingual top-up (1,018 examples, 82 steps, 15m) produced **v1.1** (+1.1 COMET on unseen novels and +0.9 on BWB over v1.0, 100% language adherence across all 6 secondary languages). Still, v1.1 remained 0.4–0.8 COMET behind Hy-MT2-1.8B and 0.5–1.1 behind Index-Translate-2B on unseen novels.
+
+## 17. Version 1.2: COMET-guided DPO preference tuning
+
+**Method.** Supervised fine-tuning never shows the model its own mistakes. On a pool of 9,869 training windows (~8,400 from chapters unused in Stage 1 and 1,500 from the earlier corpus, disjoint from all evaluation sets), v1.1 generated 8 translations per window (1 greedy + 7 sampled, ~79k generations) and scored each with `Unbabel/wmt22-comet-da`. Pairing the highest-COMET translation that **preserved the source paragraph count and quote marks** against the lowest-COMET one yielded 8,039 preference pairs (mean gap 6.2 COMET points).
+
+**Training (`scripts/train/train_dpo.py`).** One epoch over the 8,039 pairs with DPO (`beta=0.1`) plus a chosen-answer NLL regularizer (`nll_weight=0.2`, `lr=5e-6`, effective batch 16, cached reference log-probs, chunked `lm_head` checkpointing): 502 optimizer steps in 85 minutes at 4.9 GB peak VRAM.
+
+**Result.** Over v1.1, **v1.2** gained +0.9 COMET on unseen novels (`78.1`), +0.7 on BWB (`81.2`), and +1.0 in-domain (`77.6`), while chrF (unused in training) rose by +1.4 to +1.9 points (`49.1` / `53.0` / `55.2`). It now ties `Index-Translate-2B` and `Hy-MT2-1.8B` on unseen-novel and BWB COMET while leading on chrF, BLEU, paragraph match (98–99%), and quote-mark preservation (99–100%). On older Traditional-script fiction (22 passages, reference-free QE), it improved from -42.7 to -40.5, still behind `Index-Translate-2B` (-36.7).
+
+## 18. Size-reduction benchmark (GGUF `imatrix` + WebGPU ONNX)
+
+Post-v1.2 experiments ([COMPRESSION.md](COMPRESSION.md)) tested whether the 1.13 GB GGUF and 1.07 GB WebGPU ONNX exports could be shrunk without quality loss:
+* **GGUF (`imatrix` over 300 leak-free EN+multilingual samples):** `IQ4_XS` + `--token-embedding-type Q4_K` drops to **970.07 MB (-14.4%)** with identical COMET across all 3 sets (`77.95` / `81.18` / `77.60`), 60/60 multilingual adherence, -185 MB VRAM, and +17.3% CPU speed; `Q3_K_M` + `imatrix` reaches **951.02 MB (-16.1%)** with full GPU speed (`276.8 tok/s` at `p=4`). Below 900 MB (`IQ3_XS` / `IQ3_XXS` / `IQ2_M`), residual Chinese and paragraph errors increase sharply.
+* **WebGPU ONNX (real Chrome WebGPU):** Slicing `cos_cache` and `sin_cache` from 262,144 to 8,192 positions saves **65 MB** (`1,009.77 MB`, **-6.0%**) with 100.0% exact output match. Raising `block_size=128` with `algo_config=k_quant` + RoPE 8k reaches **932.81 MB (-13.2%)** with `77.81` COMET vs `77.66` baseline.
