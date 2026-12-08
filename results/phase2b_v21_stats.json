@@ -1,0 +1,21 @@
+{
+  "base": "hsilvosa/feishengmt",
+  "sft_source": "hf_checkpoint_2026-12-05T23:34:07Z",
+  "dpo_pairs": 4165,
+  "dpo_steps": 260,
+  "dpo_stats": {
+    "en_kept": 2323,
+    "rej_cjk": 469,
+    "rej_struct": 966,
+    "en_no_valid": 19,
+    "rej_nl": 260,
+    "rej_gloss_or_lang": 211,
+    "en_small_gap": 58,
+    "classical_kept": 650,
+    "classical_no_valid": 549,
+    "classical_small_gap": 1,
+    "multilang_kept": 1192,
+    "multilang_no_valid": 8
+  },
+  "train_secs": 567.9
+}

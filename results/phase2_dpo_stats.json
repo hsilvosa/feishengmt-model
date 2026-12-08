@@ -1,0 +1,15 @@
+{
+  "pairs": 5901,
+  "steps": 368,
+  "stats": {
+    "en_kept": 4766,
+    "rej_cjk": 165,
+    "en_small_gap": 196,
+    "rej_gloss_or_lang": 497,
+    "en_no_valid": 38,
+    "classical_kept": 538,
+    "classical_no_valid": 462,
+    "multilang_kept": 597,
+    "multilang_no_valid": 3
+  }
+}

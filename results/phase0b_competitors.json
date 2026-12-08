@@ -1,0 +1,514 @@
+{
+  "gpu": "NVIDIA L40S",
+  "vram_gb": 47.7,
+  "models": {
+    "index_2b": {
+      "params_M": 1881.83,
+      "arch": {
+        "layers": 24,
+        "hidden": 2048,
+        "intermediate": 6144,
+        "vocab": 248320
+      },
+      "speed": {
+        "b1_tok_s": 31.1,
+        "b8_tok_s": 131.7,
+        "b1_s_per_win": 5.848
+      },
+      "holdout": {
+        "n": 120,
+        "chrF": 48.66,
+        "BLEU": 18.79,
+        "quotes_balanced": 1.0,
+        "quotes_as_ref": 0.9667,
+        "paras_as_ref": 0.85,
+        "cjk_win_pct": 1.67,
+        "cjk_chars": 8,
+        "runaway_pct": 0.0,
+        "COMET": 78.29
+      },
+      "bwbtest": {
+        "n": 263,
+        "chrF": 51.87,
+        "BLEU": 21.31,
+        "quotes_balanced": 0.9772,
+        "quotes_as_ref": 0.6882,
+        "paras_as_ref": 0.924,
+        "cjk_win_pct": 4.56,
+        "cjk_chars": 29,
+        "runaway_pct": 0.38,
+        "COMET": 81.22
+      },
+      "own": {
+        "n": 180,
+        "chrF": 50.3,
+        "BLEU": 15.51,
+        "quotes_balanced": 1.0,
+        "quotes_as_ref": 0.95,
+        "paras_as_ref": 0.7944,
+        "cjk_win_pct": 3.33,
+        "cjk_chars": 17,
+        "runaway_pct": 0.0,
+        "COMET": 77.07
+      },
+      "ood": {
+        "n": 22,
+        "paras_as_src": 1.0,
+        "quotes_consistent": 0.1364,
+        "cjk_win_pct": 0.0,
+        "cjk_chars": 0,
+        "COMET_QE": -36.97
+      },
+      "termeval_v2": {
+        "cultivation": {
+          "n": 140,
+          "plain": {
+            "core_pct": 63.6,
+            "broad_pct": 88.6,
+            "cjk_n": 1
+          },
+          "v2_core": {
+            "core_pct": 95.0,
+            "broad_pct": 97.1,
+            "cjk_n": 1
+          }
+        },
+        "honorifics": {
+          "n": 54,
+          "plain": {
+            "core_pct": 70.4,
+            "broad_pct": 85.2,
+            "cjk_n": 1
+          },
+          "v2_core": {
+            "core_pct": 98.1,
+            "broad_pct": 100.0,
+            "cjk_n": 2
+          }
+        },
+        "time_units": {
+          "n": 24,
+          "plain": {
+            "core_pct": 41.7,
+            "broad_pct": 50.0,
+            "cjk_n": 0
+          },
+          "v2_core": {
+            "core_pct": 83.3,
+            "broad_pct": 83.3,
+            "cjk_n": 0
+          }
+        },
+        "fp_traps": {
+          "n": 24,
+          "plain": {
+            "clean_pct": 95.8,
+            "cjk_n": 0
+          },
+          "v2_core": {
+            "clean_pct": 95.8,
+            "cjk_n": 0
+          }
+        },
+        "dynamic_override": {
+          "n": 23,
+          "plain": {
+            "core_pct": 26.1,
+            "broad_pct": 26.1,
+            "cjk_n": 0
+          },
+          "v2_core": {
+            "core_pct": 26.1,
+            "broad_pct": 26.1,
+            "cjk_n": 0
+          },
+          "v2_extra": {
+            "core_pct": 82.6,
+            "broad_pct": 82.6,
+            "cjk_n": 0
+          }
+        }
+      },
+      "multilang": {
+        "fr": {
+          "zh": "5/5",
+          "en": "5/5",
+          "pct": 100,
+          "COMET_QE": 9.26
+        },
+        "pt": {
+          "zh": "5/5",
+          "en": "5/5",
+          "pct": 100,
+          "COMET_QE": 21.11
+        },
+        "es": {
+          "zh": "5/5",
+          "en": "5/5",
+          "pct": 100,
+          "COMET_QE": 19.4
+        },
+        "id": {
+          "zh": "5/5",
+          "en": "5/5",
+          "pct": 100,
+          "COMET_QE": 23.94
+        },
+        "ja": {
+          "zh": "5/5",
+          "en": "5/5",
+          "pct": 100,
+          "COMET_QE": 31.61
+        },
+        "ko": {
+          "zh": "5/5",
+          "en": "5/5",
+          "pct": 100,
+          "COMET_QE": 25.45
+        },
+        "total_pct": 100.0,
+        "COMET_QE": 21.8
+      }
+    },
+    "qwen35_2b": {
+      "params_M": 1881.83,
+      "arch": {
+        "layers": 24,
+        "hidden": 2048,
+        "intermediate": 6144,
+        "vocab": 248320
+      },
+      "speed": {
+        "b1_tok_s": 30.5,
+        "b8_tok_s": 135.1,
+        "b1_s_per_win": 5.351
+      },
+      "holdout": {
+        "n": 120,
+        "chrF": 42.89,
+        "BLEU": 12.5,
+        "quotes_balanced": 0.9917,
+        "quotes_as_ref": 0.875,
+        "paras_as_ref": 0.15,
+        "cjk_win_pct": 15.83,
+        "cjk_chars": 72,
+        "runaway_pct": 0.0,
+        "COMET": 76.2
+      },
+      "bwbtest": {
+        "n": 263,
+        "chrF": 45.94,
+        "BLEU": 15.58,
+        "quotes_balanced": 0.9734,
+        "quotes_as_ref": 0.6692,
+        "paras_as_ref": 0.1255,
+        "cjk_win_pct": 17.11,
+        "cjk_chars": 230,
+        "runaway_pct": 0.0,
+        "COMET": 79.07
+      },
+      "own": {
+        "n": 180,
+        "chrF": 44.37,
+        "BLEU": 11.41,
+        "quotes_balanced": 1.0,
+        "quotes_as_ref": 0.9056,
+        "paras_as_ref": 0.2056,
+        "cjk_win_pct": 19.44,
+        "cjk_chars": 457,
+        "runaway_pct": 0.0,
+        "COMET": 75.07
+      },
+      "ood": {
+        "n": 22,
+        "paras_as_src": 1.0,
+        "quotes_consistent": 0.3182,
+        "cjk_win_pct": 9.09,
+        "cjk_chars": 8,
+        "COMET_QE": -42.2
+      },
+      "termeval_v2": {
+        "cultivation": {
+          "n": 140,
+          "plain": {
+            "core_pct": 41.4,
+            "broad_pct": 61.4,
+            "cjk_n": 19
+          },
+          "v2_core": {
+            "core_pct": 86.4,
+            "broad_pct": 90.7,
+            "cjk_n": 9
+          }
+        },
+        "honorifics": {
+          "n": 54,
+          "plain": {
+            "core_pct": 25.9,
+            "broad_pct": 27.8,
+            "cjk_n": 5
+          },
+          "v2_core": {
+            "core_pct": 85.2,
+            "broad_pct": 87.0,
+            "cjk_n": 3
+          }
+        },
+        "time_units": {
+          "n": 24,
+          "plain": {
+            "core_pct": 37.5,
+            "broad_pct": 41.7,
+            "cjk_n": 2
+          },
+          "v2_core": {
+            "core_pct": 66.7,
+            "broad_pct": 66.7,
+            "cjk_n": 2
+          }
+        },
+        "fp_traps": {
+          "n": 24,
+          "plain": {
+            "clean_pct": 91.7,
+            "cjk_n": 3
+          },
+          "v2_core": {
+            "clean_pct": 91.7,
+            "cjk_n": 3
+          }
+        },
+        "dynamic_override": {
+          "n": 23,
+          "plain": {
+            "core_pct": 8.7,
+            "broad_pct": 8.7,
+            "cjk_n": 1
+          },
+          "v2_core": {
+            "core_pct": 8.7,
+            "broad_pct": 8.7,
+            "cjk_n": 0
+          },
+          "v2_extra": {
+            "core_pct": 82.6,
+            "broad_pct": 82.6,
+            "cjk_n": 0
+          }
+        }
+      },
+      "multilang": {
+        "fr": {
+          "zh": "4/5",
+          "en": "5/5",
+          "pct": 90,
+          "COMET_QE": -15.19
+        },
+        "pt": {
+          "zh": "5/5",
+          "en": "5/5",
+          "pct": 100,
+          "COMET_QE": 8.24
+        },
+        "es": {
+          "zh": "3/5",
+          "en": "5/5",
+          "pct": 80,
+          "COMET_QE": 1.8
+        },
+        "id": {
+          "zh": "5/5",
+          "en": "5/5",
+          "pct": 100,
+          "COMET_QE": -2.54
+        },
+        "ja": {
+          "zh": "2/5",
+          "en": "5/5",
+          "pct": 70,
+          "COMET_QE": 29.38
+        },
+        "ko": {
+          "zh": "2/5",
+          "en": "3/5",
+          "pct": 50,
+          "COMET_QE": -1.2
+        },
+        "total_pct": 81.7,
+        "COMET_QE": 3.42
+      }
+    },
+    "gemma4_e2b": {
+      "error": "Traceback (most recent call last):\n  File \"/tmp/work/run_gen.py\", line 133, in <module>\n    lm = AutoModelForCausalLM.from_pretrained(\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/venv_tr/lib/python3.12/site-packages/transformers/models/auto/auto_factory.py\", line 471, in from_pretrained\n    return model_class.from_pretrained(\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/venv_tr/lib/python3.12/site-packages/transformers/modeling_utils.py\", line 4438, in from_pretrained\n    model = cls(config, *model_args, **model_kwargs)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/venv_tr/lib/python3.12/site-packages/transformers/models/gemma4/modeling_gemma4.py\", line 2611, in __init__\n    self.model = Gemma4Model(config)\n                 ^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/venv_tr/lib/python3.12/site-packages/transformers/models/gemma4/modeling_gemma4.py\", line 2230, in __init__\n    self.audio_tower = AutoModel.from_config(config.audio_config) if config.audio_config is not None else None\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/venv_tr/lib/python3.12/site-packages/transformers/models/auto/auto_factory.py\", line 248, in from_config\n    return model_class._from_config(config, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/venv_tr/lib/python3.12/site-packages/transformers/modeling_utils.py\", line 1453, in _from_config\n    model = cls(config, **kwargs)\n            ^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/venv_tr/lib/python3.12/site-packages/transformers/models/gemma4/modeling_gemma4.py\", line 1968, in __init__\n    super().__init__(config)\n  File \"/tmp/venv_tr/lib/python3.12/site-packages/transformers/modeling_utils.py\", line 1258, in __init__\n    self.config._attn_implementation_internal = self._check_and_adjust_attn_implementation(\n                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/venv_tr/lib/python3.12/site-packages/transformers/modeling_utils.py\", line 1832, in _check_and_adjust_attn_implementation\n    applicable_attn_implementation = self.get_correct_attn_implementation(\n                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/venv_tr/lib/python3.12/site-packages/transformers/modeling_utils.py\", line 1888, in get_correct_attn_implementation\n    raise e\n  File \"/tmp/venv_tr/lib/python3.12/site-packages/transformers/modeling_utils.py\", line 1885, in get_correct_attn_implementation\n    self._sdpa_can_dispatch(is_init_check)\n  File \"/tmp/venv_tr/lib/python3.12/site-packages/transformers/modeling_utils.py\", line 1666, in _sdpa_can_dispatch\n    raise ValueError(\nValueError: Gemma4AudioModel does not support an attention implementation through torch.nn.functional.scaled_dot_product_attention yet. Please request the support for this architecture: https://github.com/huggingface/transformers/issues/28005. If you believe this error is a bug, please open an issue in Transformers GitHub repository and load your model with the argument `attn_implementation=\"eager\"` meanwhile. Example: `model = AutoModel.from_pretrained(\"openai/whisper-tiny\", attn_implementation=\"eager\")`\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/tmp/work/run_gen.py\", line 138, in <module>\n    lm = AutoModelForImageTextToText.from_pretrained(\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/venv_tr/lib/python3.12/site-packages/transformers/models/auto/auto_factory.py\", line 471, in from_pretrained\n    return model_class.from_pretrained(\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/venv_tr/lib/python3.12/site-packages/transformers/modeling_utils.py\", line 4438, in from_pretrained\n    model = cls(config, *model_args, **model_kwargs)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/venv_tr/lib/python3.12/site-packages/transformers/models/gemma4/modeling_gemma4.py\", line 2611, in __init__\n    self.model = Gemma4Model(config)\n                 ^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/venv_tr/lib/python3.12/site-packages/transformers/models/gemma4/modeling_gemma4.py\", line 2230, in __init__\n    self.audio_tower = AutoModel.from_config(config.audio_config) if config.audio_config is not None else None\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/venv_tr/lib/python3.12/site-packages/transformers/models/auto/auto_factory.py\", line 248, in from_config\n    return model_class._from_config(config, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/venv_tr/lib/python3.12/site-packages/transformers/modeling_utils.py\", line 1453, in _from_config\n    model = cls(config, **kwargs)\n            ^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/venv_tr/lib/python3.12/site-packages/transformers/models/gemma4/modeling_gemma4.py\", line 1968, in __init__\n    super().__init__(config)\n  File \"/tmp/venv_tr/lib/python3.12/site-packages/transformers/modeling_utils.py\", line 1258, in __init__\n    self.config._attn_implementation_internal = self._check_and_adjust_attn_implementation(\n                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/venv_tr/lib/python3.12/site-packages/transformers/modeling_utils.py\", line 1832, in _check_and_adjust_attn_implementation\n    applicable_attn_implementation = self.get_correct_attn_implementation(\n                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/venv_tr/lib/python3.12/site-packages/transformers/modeling_utils.py\", line 1888, in get_correct_attn_implementation\n    raise e\n  File \"/tmp/venv_tr/lib/python3.12/site-packages/transformers/modeling_utils.py\", line 1885, in get_correct_attn_implementation\n    self._sdpa_can_dispatch(is_init_check)\n  File \"/tmp/venv_tr/lib/python3.12/site-packages/transformers/modeling_utils.py\", line 1666, in _sdpa_can_dispatch\n    raise ValueError(\nValueError: Gemma4AudioModel does not support an attention implementation through torch.nn.functional.scaled_dot_product_attention yet. Please request the support for this architecture: https://github.com/huggingface/transformers/issues/28005. If you believe this error is a bug, please open an issue in Transformers GitHub repository and load your model with the argument `attn_implementation=\"eager\"` meanwhile. Example: `model = AutoModel.from_pretrained(\"openai/whisper-tiny\", attn_implementation=\"eager\")`\n"
+    },
+    "hymt3_7b_gloss": {
+      "params_M": 7504.57,
+      "arch": {
+        "layers": 32,
+        "hidden": 4096,
+        "intermediate": 14336,
+        "vocab": 128167
+      },
+      "speed": {
+        "b1_tok_s": 25.4,
+        "b8_tok_s": 103.5,
+        "b1_s_per_win": 7.333
+      },
+      "holdout": {
+        "n": 120,
+        "chrF": 47.42,
+        "BLEU": 16.4,
+        "quotes_balanced": 1.0,
+        "quotes_as_ref": 0.9667,
+        "paras_as_ref": 0.5083,
+        "cjk_win_pct": 0.0,
+        "cjk_chars": 0,
+        "runaway_pct": 0.0,
+        "COMET": 77.89
+      },
+      "bwbtest": {
+        "n": 263,
+        "chrF": 51.32,
+        "BLEU": 19.79,
+        "quotes_balanced": 0.9734,
+        "quotes_as_ref": 0.7224,
+        "paras_as_ref": 0.6426,
+        "cjk_win_pct": 0.0,
+        "cjk_chars": 0,
+        "runaway_pct": 0.0,
+        "COMET": 80.87
+      },
+      "own": {
+        "n": 180,
+        "chrF": 48.43,
+        "BLEU": 13.17,
+        "quotes_balanced": 0.9944,
+        "quotes_as_ref": 0.9611,
+        "paras_as_ref": 0.6111,
+        "cjk_win_pct": 0.0,
+        "cjk_chars": 0,
+        "runaway_pct": 0.0,
+        "COMET": 76.45
+      },
+      "ood": {
+        "n": 22,
+        "paras_as_src": 1.0,
+        "quotes_consistent": 0.2727,
+        "cjk_win_pct": 4.55,
+        "cjk_chars": 3,
+        "COMET_QE": -36.18
+      },
+      "termeval_v2": {
+        "cultivation": {
+          "n": 140,
+          "plain": {
+            "core_pct": 53.6,
+            "broad_pct": 75.7,
+            "cjk_n": 0
+          },
+          "v2_core": {
+            "core_pct": 99.3,
+            "broad_pct": 100.0,
+            "cjk_n": 0
+          }
+        },
+        "honorifics": {
+          "n": 54,
+          "plain": {
+            "core_pct": 57.4,
+            "broad_pct": 68.5,
+            "cjk_n": 0
+          },
+          "v2_core": {
+            "core_pct": 98.1,
+            "broad_pct": 100.0,
+            "cjk_n": 0
+          }
+        },
+        "time_units": {
+          "n": 24,
+          "plain": {
+            "core_pct": 33.3,
+            "broad_pct": 45.8,
+            "cjk_n": 0
+          },
+          "v2_core": {
+            "core_pct": 100.0,
+            "broad_pct": 100.0,
+            "cjk_n": 0
+          }
+        },
+        "fp_traps": {
+          "n": 24,
+          "plain": {
+            "clean_pct": 100.0,
+            "cjk_n": 0
+          },
+          "v2_core": {
+            "clean_pct": 100.0,
+            "cjk_n": 0
+          }
+        },
+        "dynamic_override": {
+          "n": 23,
+          "plain": {
+            "core_pct": 26.1,
+            "broad_pct": 26.1,
+            "cjk_n": 0
+          },
+          "v2_core": {
+            "core_pct": 26.1,
+            "broad_pct": 26.1,
+            "cjk_n": 0
+          },
+          "v2_extra": {
+            "core_pct": 100.0,
+            "broad_pct": 100.0,
+            "cjk_n": 0
+          }
+        }
+      },
+      "multilang": {
+        "fr": {
+          "zh": "5/5",
+          "en": "5/5",
+          "pct": 100,
+          "COMET_QE": 5.92
+        },
+        "pt": {
+          "zh": "5/5",
+          "en": "5/5",
+          "pct": 100,
+          "COMET_QE": 19.37
+        },
+        "es": {
+          "zh": "5/5",
+          "en": "5/5",
+          "pct": 100,
+          "COMET_QE": 17.47
+        },
+        "id": {
+          "zh": "5/5",
+          "en": "5/5",
+          "pct": 100,
+          "COMET_QE": 22.01
+        },
+        "ja": {
+          "zh": "5/5",
+          "en": "5/5",
+          "pct": 100,
+          "COMET_QE": 29.75
+        },
+        "ko": {
+          "zh": "5/5",
+          "en": "5/5",
+          "pct": 100,
+          "COMET_QE": 28.97
+        },
+        "total_pct": 100.0,
+        "COMET_QE": 20.58
+      }
+    }
+  },
+  "elapsed_secs": 2698.3
+}

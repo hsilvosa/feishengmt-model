@@ -39,16 +39,18 @@ What it learned beyond the base model:
   `「」` or Traditional characters, when a quote runs over several paragraphs, and when the input starts or ends in the
   middle of a quote.
 
-Version 1.2. It is a modified version of Hy-MT2-1.8B and is not endorsed by Tencent. The development of the model, version by version, is written up in [this blog post](https://hsilvosa.com/projects/feishengmt/). A quantized GGUF version (1.1 GB) is
+Version 1.2 (updated with **Glossary v2** in `pipeline/`). It is a modified version of Hy-MT2-1.8B and is not endorsed by Tencent. The development of the model, version by version, is written up in [this blog post](https://hsilvosa.com/projects/feishengmt/). A quantized GGUF version (1.1 GB) is
 at [{{GGUF_REPO}}](https://huggingface.co/{{GGUF_REPO}}) and a WebGPU (ONNX) version for the browser is at
 [{{ONNX_REPO}}](https://huggingface.co/{{ONNX_REPO}}).
 
 ## Use it with the included pipeline
 
 The model works best through the pipeline in the `pipeline/` folder of this repository. It cuts the text into windows of
-whole paragraphs (up to 400 characters, or one paragraph when it is longer), adds the glossary entries found in each
-window, checks that the answer has the same paragraphs and the same quote marks as the source, and translates again in
-smaller parts when it does not.
+whole paragraphs (up to 400 characters, or one paragraph when it is longer), injects matching entries from **Glossary v2**
+(175 curated wuxia/xianxia cultivation, honorific, sect, and item terms with no novel-specific names baked in,
+non-overlapping span matching, expanded time-unit rules for `时辰`/`一炷香`/`一盏茶`/`一刻钟`, convention presets
+`core`/`ri`/`martial`/`pinyin`, and optional per-novel `--glossary` overrides), checks that the answer has the same
+paragraphs and the same quote marks as the source, and translates again in smaller parts when it does not.
 
 ```python
 import sys
@@ -56,12 +58,20 @@ from huggingface_hub import snapshot_download
 
 path = snapshot_download("{{MODEL_REPO}}")
 sys.path.insert(0, f"{path}/pipeline")
+from webnovel_mt import glossary
 from webnovel_mt.translate import hf_backend
 from webnovel_mt.windows import translate_document_windows
 
 backend = hf_backend(path)                       # needs transformers>=5.6 and torch
 chinese = open("chapter.txt", encoding="utf-8").read()
-print(translate_document_windows(chinese, backend))
+extra = glossary.load_extra_glossary("novel_terms.json")  # optional per-novel overrides
+print(translate_document_windows(chinese, backend, extra_glossary=extra))
+```
+
+Or via CLI with a custom glossary / preset:
+
+```bash
+python -m webnovel_mt.translate chapter.txt -o chapter.en.txt --glossary novel_terms.tsv --glossary-preset core
 ```
 
 Without the pipeline, use this prompt. The language name goes in Chinese or in English (`英语` or `English`).
@@ -128,6 +138,20 @@ most dialogue windows, where the reference and feishengmt use curly ones.
 **Names with a glossary** (external test, 647 name occurrences; the glossary gives the reference's rendering of each name):
 feishengmt 1.2 writes the given name in 98.8 % of the cases (81.1 % without glossary), and the same way in every window of
 the chapter for 219 of 225 names. Index-Translate-2B with the same names as hard constraints: 100 %.
+
+**Glossary v2 terminology benchmark (`TermEval v2`, 265 held-out segments, GGUF `Q4_K_M`, greedy):**
+
+| Block (`n`) | Metric | Plain (no glossary) | Legacy v1 (76 entries) | **Glossary v2 (`core`, 175 entries)** | **Glossary v2 + novel `extra`** |
+|---|---|---|---|---|---|
+| Cultivation & terms (140) | Canonical hit rate | 59.3 % | 61.4 % | **98.6 %** | — |
+| Honorifics & titles (54) | Canonical hit rate | 42.6 % | 79.6 % | **90.7 %** | — |
+| Cultural time units (24) | Canonical hit rate | 37.5 % | 54.2 % | **91.7 %** | — |
+| Legacy FP traps (24) | Clean rate (uncorrupted) | **87.5 %** | 41.7 % | **87.5 %** | — |
+| Per-novel overrides (23) | Forced term adherence | 21.7 % | 47.8 % | 21.7 % | **100.0 %** |
+
+On the 80-chapter official BWB test set (79 line-aligned chapters / 2,615 segments for COMET), Glossary v2 improves genre
+translation (`56.39` chrF / `20.47` BLEU / `75.37` COMET vs `56.30` / `20.34` / `75.34` for legacy v1) with zero
+regression on modern fiction (`58.74` chrF / `26.11` BLEU / `78.94` COMET).
 
 **Other languages**, no references: the answer is in the requested language in 100 % of the
 windows for French, Portuguese, Spanish, Indonesian, Japanese and Korean, with the language named in Chinese and in

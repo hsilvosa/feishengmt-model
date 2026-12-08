@@ -11,17 +11,19 @@ import json
 import os
 import random
 import re
+import sys
 import time
 
 import pyarrow as pa
 import torch
-from peft import LoraConfig, PeftModel, get_peft_model
+from peft import LoraConfig, PeftModel, get_peft_model, set_peft_model_state_dict
+from safetensors.torch import load_file
 from torch.utils.checkpoint import checkpoint
 from transformers import AutoModelForCausalLM, AutoTokenizer
 
 from webnovel_mt import config, glossary, perturb
 
-ROOT = str(config.corpus_root())
+ROOT = os.environ.get("WUXIA_CORPUS_ROOT", "")
 MT = str(config.WORK)
 CONFIGS = {
     "hy": dict(repo="tencent/Hy-MT2-1.8B", think=None,
@@ -33,6 +35,15 @@ CONFIGS = {
 
 ap = argparse.ArgumentParser()
 ap.add_argument("--gloss", action="store_true", help="inject glossary entries (respected by the reference) in the prompt")
+ap.add_argument("--gloss_dropout", type=float, default=0.0,
+                help="fraction of core glossary prompts to drop in Stage 1 so the weights internalize genre terms")
+ap.add_argument("--novel_gloss", default="", help="JSON mapping {novel: {zh: en}} from extract_novel_glossaries.py")
+ap.add_argument("--distractor_prob", type=float, default=0.0,
+                help="probability of adding 1 unused glossary distractor entry to the prompt")
+ap.add_argument("--override_prob", type=float, default=0.0,
+                help="probability of injecting the reference's alternative rendering when it differs from core")
+ap.add_argument("--multi_gloss", action="store_true",
+                help="inject matching entries from glossary_multilang.json on --multi examples")
 ap.add_argument("--boost", action="store_true", help="add every remaining honorific segment from the train pool")
 ap.add_argument("model")
 ap.add_argument("--n_sent", type=int, default=5000)
@@ -50,6 +61,8 @@ ap.add_argument("--rank", type=int, default=16)
 ap.add_argument("--tok_budget", type=int, default=2048, help="max padded tokens per micro-batch")
 ap.add_argument("--accum", type=int, default=6)
 ap.add_argument("--out", default="")
+ap.add_argument("--ckpt_every_min", type=float, default=15, help="save a resumable checkpoint every N minutes")
+ap.add_argument("--pause_file", default="", help="if this file exists, save a checkpoint and stop (exit code 3)")
 args = ap.parse_args()
 cfg = CONFIGS[args.model]
 rng = random.Random(0)
@@ -105,6 +118,8 @@ def draw(rows, n, ok, name):
 
 
 data = []
+if args.n_sent or args.n_para or args.n_chap:
+    ROOT = str(config.corpus_root())
 if args.n_sent:
     sent_rows = read(f"{ROOT}/wuxia_selected_100000_v2/train/data-00000-of-00001.arrow")
     data += draw(sent_rows, args.n_sent,
@@ -168,18 +183,62 @@ model.print_trainable_parameters()
 causal = model.base_model.model  # the underlying *ForCausalLM
 
 
+NOVEL_GLOSS = json.load(open(args.novel_gloss, encoding="utf-8")) if args.novel_gloss else {}
+OVERRIDE_CANDS = {
+    "师兄": ["Martial Brother", "Elder Brother", "Shixiong"],
+    "师弟": ["Martial Brother", "Younger Brother", "Shidi"],
+    "师姐": ["Martial Sister", "Elder Sister", "Shijie"],
+    "师妹": ["Martial Sister", "Younger Sister", "Shimei"],
+    "金丹": ["Gold Core", "Aurous Core"],
+    "储物袋": ["bag of holding"],
+    "秘境": ["secret realm"],
+    "真元": ["primeval essence", "vital essence"],
+    "灵石": ["Spiritual Stones", "spiritual stones"],
+}
+MULTI_GLOSS = {lg: glossary.load_multilang_glossary(lg) for lg in ("fr", "pt", "es", "id", "ja", "ko")} if args.multi_gloss else {}
+
+
 def encode(r):
     kw = dict(add_generation_prompt=True, tokenize=False)
     if cfg["think"] is False:
         kw["enable_thinking"] = False
-    if "lang" in r:  # another target language: no glossary, the language named in Chinese or in English
+    if "lang" in r:  # another target language: optional multilang glossary, language named in Chinese or English
         name = rng.choice(LANG_NAMES[r["lang"]])
-        content = f"将以下文本翻译为{name}，注意只需要输出翻译后的结果，不要额外解释：\n\n{r['zh']}"
+        if args.multi_gloss and MULTI_GLOSS.get(r["lang"]):
+            mg = MULTI_GLOSS[r["lang"]]
+            ents = glossary.entries_for(r.get("zh_clean", r["zh"]), ref=r["target"], glossary=mg)
+            content = glossary.build_prompt(r["zh"], ents, target_lang=name)
+        else:
+            content = f"将以下文本翻译为{name}，注意只需要输出翻译后的结果，不要额外解释：\n\n{r['zh']}"
         en_target = r["target"]
     elif args.gloss:
         g = r.get("zh_clean", r["zh"])  # glossary terms are simplified: look them up in the clean text
-        en_target = glossary.normalize_ref(g, r["en"])
-        content = glossary.build_prompt(r["zh"], glossary.entries_for(g, ref=en_target))
+        novel = r.get("novel", "")
+        novel_map = NOVEL_GLOSS.get(novel)
+        extra = {}
+        # Optional convention overrides when the reference genuinely uses an alternative rendering
+        if args.override_prob and rng.random() < args.override_prob:
+            en_low = r["en"].lower()
+            for zh_t, alts in OVERRIDE_CANDS.items():
+                if zh_t in g:
+                    for alt in alts:
+                        if alt.lower() in en_low:
+                            extra[zh_t] = alt
+                            break
+        en_target = r["en"] if extra else glossary.normalize_ref(g, r["en"])
+        if novel_map:
+            for k, v in novel_map.items():
+                if k in g and v.lower() in en_target.lower():
+                    extra.setdefault(k, v)
+        use_core = not (args.gloss_dropout and rng.random() < args.gloss_dropout)
+        core_map = glossary.GLOSSARY if use_core else {}
+        ents = glossary.entries_for(g, ref=en_target, extra=extra or None, glossary=core_map)
+        if args.distractor_prob and rng.random() < args.distractor_prob and len(ents) < glossary.MAX_ENTRIES:
+            pool = [(k, v) for k, v in (novel_map or glossary.GLOSSARY).items() if k not in g]
+            if pool:
+                ents = list(ents) + [rng.choice(pool)]
+                rng.shuffle(ents)
+        content = glossary.build_prompt(r["zh"], ents)
     else:
         en_target = r["en"]
         content = cfg["prompt"].format(src=r["zh"])
@@ -264,11 +323,33 @@ sched = torch.optim.lr_scheduler.LambdaLR(
     opt, lambda s: min(1.0, (s + 1) / max(1, int(0.05 * n_steps))) * max(0.0, 1 - s / max(1, n_steps)))
 print(f"micro-batches: {len(all_mb)}, optimizer steps planned: {n_steps}", flush=True)
 
+ckpt = f"{args.out}_ckpt"
+start = 0
+if args.out and os.path.exists(f"{ckpt}/state.pt"):
+    st = torch.load(f"{ckpt}/state.pt", weights_only=False)
+    set_peft_model_state_dict(model, load_file(f"{ckpt}/adapter_model.safetensors"))
+    opt.load_state_dict(st["opt"])
+    sched.load_state_dict(st["sched"])
+    start = st["step"]
+    print(f"resumed from checkpoint at step {start}/{n_steps}", flush=True)
+
+
+def save_ckpt(step):
+    model.save_pretrained(ckpt)
+    torch.save({"opt": opt.state_dict(), "sched": sched.state_dict(), "step": step}, f"{ckpt}/state.tmp")
+    os.replace(f"{ckpt}/state.tmp", f"{ckpt}/state.pt")
+    print(f"checkpoint saved at step {step}", flush=True)
+
+
 model.train()
 torch.cuda.reset_peak_memory_stats()
-t0 = time.time()
+t0 = last_ckpt = time.time()
 real_tok = pad_tok = 0
-for step in range(n_steps):
+for step in range(start, n_steps):
+    if args.pause_file and os.path.exists(args.pause_file):
+        save_ckpt(step)
+        print("PAUSED (pause file found); rerun the same command to resume", flush=True)
+        sys.exit(3)
     mbs = all_mb[step * args.accum:(step + 1) * args.accum]
     n_lab = sum(sum(1 for x in enc[j][1] if x != -100) for mb in mbs for j in mb)
     tot = 0.0
@@ -287,9 +368,13 @@ for step in range(n_steps):
     if step % 5 == 0 or step == n_steps - 1:
         print(f"step {step + 1}/{n_steps} loss {tot:.3f} elapsed {el:.0f}s real {real_tok / el:.0f} tok/s "
               f"peak {torch.cuda.max_memory_allocated() / 1e9:.1f} GB", flush=True)
+    if args.out and time.time() - last_ckpt > 60 * args.ckpt_every_min and step < n_steps - 1:
+        save_ckpt(step + 1)
+        last_ckpt = time.time()
 
 el = time.time() - t0
-print(json.dumps(dict(model=args.model, steps=n_steps, seconds=round(el), real_tok_per_s=round(real_tok / el),
+print(json.dumps(dict(model=args.model, steps=n_steps, start=start, seconds=round(el),
+                      real_tok_per_s=round(real_tok / max(el, 1)),
                       peak_gb=round(torch.cuda.max_memory_allocated() / 1e9, 2))))
 if args.out:
     model.save_pretrained(args.out)

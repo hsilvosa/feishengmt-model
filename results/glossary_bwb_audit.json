@@ -1,0 +1,9708 @@
+{
+ "books": 99,
+ "segments": 3808113,
+ "terms": {
+  "前辈": {
+   "category": "honorifics",
+   "n_segments": 20597,
+   "n_books": 96,
+   "top": [
+    {
+     "en": "Senior",
+     "key": "senior",
+     "count": 13845,
+     "consistency": 0.672,
+     "dice": 0.425
+    },
+    {
+     "en": "Senior White",
+     "key": "senior white",
+     "count": 2030,
+     "consistency": 0.099,
+     "dice": 0.176
+    },
+    {
+     "en": "seniors",
+     "key": "seniors",
+     "count": 1900,
+     "consistency": 0.092,
+     "dice": 0.156
+    },
+    {
+     "en": "Shuhang",
+     "key": "shuhang",
+     "count": 2035,
+     "consistency": 0.099,
+     "dice": 0.106
+    },
+    {
+     "en": "Song Shuhang",
+     "key": "song shuhang",
+     "count": 1891,
+     "consistency": 0.092,
+     "dice": 0.104
+    }
+   ]
+  },
+  "晚辈": {
+   "category": "honorifics",
+   "n_segments": 3890,
+   "n_books": 92,
+   "top": [
+    {
+     "en": "junior",
+     "key": "junior",
+     "count": 2010,
+     "consistency": 0.517,
+     "dice": 0.143
+    },
+    {
+     "en": "Senior",
+     "key": "senior",
+     "count": 1131,
+     "consistency": 0.291,
+     "dice": 0.047
+    },
+    {
+     "en": "said",
+     "key": "said",
+     "count": 872,
+     "consistency": 0.224,
+     "dice": 0.006
+    },
+    {
+     "en": "Feng",
+     "key": "feng",
+     "count": 367,
+     "consistency": 0.094,
+     "dice": 0.005
+    },
+    {
+     "en": "Master",
+     "key": "master",
+     "count": 324,
+     "consistency": 0.083,
+     "dice": 0.005
+    }
+   ]
+  },
+  "道友": {
+   "category": "honorifics",
+   "n_segments": 5965,
+   "n_books": 65,
+   "top": [
+    {
+     "en": "Fellow Daoist",
+     "key": "fellow daoist",
+     "count": 1825,
+     "consistency": 0.306,
+     "dice": 0.441
+    },
+    {
+     "en": "Fellow",
+     "key": "fellow",
+     "count": 3471,
+     "consistency": 0.582,
+     "dice": 0.295
+    },
+    {
+     "en": "Daoist",
+     "key": "daoist",
+     "count": 2018,
+     "consistency": 0.338,
+     "dice": 0.227
+    },
+    {
+     "en": "fellow daoists",
+     "key": "fellow daoists",
+     "count": 693,
+     "consistency": 0.116,
+     "dice": 0.202
+    },
+    {
+     "en": "daoists",
+     "key": "daoists",
+     "count": 703,
+     "consistency": 0.118,
+     "dice": 0.194
+    }
+   ]
+  },
+  "道长": {
+   "category": "honorifics",
+   "n_segments": 2718,
+   "n_books": 91,
+   "top": [
+    {
+     "en": "Daoist Priest",
+     "key": "daoist priest",
+     "count": 491,
+     "consistency": 0.181,
+     "dice": 0.268
+    },
+    {
+     "en": "Priest",
+     "key": "priest",
+     "count": 760,
+     "consistency": 0.28,
+     "dice": 0.236
+    },
+    {
+     "en": "Daoist",
+     "key": "daoist",
+     "count": 608,
+     "consistency": 0.224,
+     "dice": 0.084
+    },
+    {
+     "en": "Taoist",
+     "key": "taoist",
+     "count": 245,
+     "consistency": 0.09,
+     "dice": 0.061
+    },
+    {
+     "en": "light",
+     "key": "light",
+     "count": 456,
+     "consistency": 0.168,
+     "dice": 0.009
+    }
+   ]
+  },
+  "施主": {
+   "category": "honorifics",
+   "n_segments": 1073,
+   "n_books": 39,
+   "top": [
+    {
+     "en": "Almsgiver",
+     "key": "almsgiver",
+     "count": 242,
+     "consistency": 0.226,
+     "dice": 0.363
+    },
+    {
+     "en": "Benefactor",
+     "key": "benefactor",
+     "count": 275,
+     "consistency": 0.256,
+     "dice": 0.251
+    },
+    {
+     "en": "Almsgiver Chu",
+     "key": "almsgiver chu",
+     "count": 155,
+     "consistency": 0.144,
+     "dice": 0.25
+    },
+    {
+     "en": "Donor",
+     "key": "donor",
+     "count": 126,
+     "consistency": 0.117,
+     "dice": 0.207
+    },
+    {
+     "en": "Amitabha",
+     "key": "amitabha",
+     "count": 108,
+     "consistency": 0.101,
+     "dice": 0.134
+    }
+   ]
+  },
+  "师兄": {
+   "category": "honorifics",
+   "n_segments": 21497,
+   "n_books": 96,
+   "top": [
+    {
+     "en": "Senior Brother",
+     "key": "senior brother",
+     "count": 7892,
+     "consistency": 0.367,
+     "dice": 0.514
+    },
+    {
+     "en": "Senior",
+     "key": "senior",
+     "count": 12901,
+     "consistency": 0.6,
+     "dice": 0.391
+    },
+    {
+     "en": "Brother",
+     "key": "brother",
+     "count": 14104,
+     "consistency": 0.656,
+     "dice": 0.307
+    },
+    {
+     "en": "Apprentice",
+     "key": "apprentice",
+     "count": 1746,
+     "consistency": 0.081,
+     "dice": 0.127
+    },
+    {
+     "en": "Martial",
+     "key": "martial",
+     "count": 1995,
+     "consistency": 0.093,
+     "dice": 0.034
+    }
+   ]
+  },
+  "师弟": {
+   "category": "honorifics",
+   "n_segments": 9735,
+   "n_books": 95,
+   "top": [
+    {
+     "en": "Junior Brother",
+     "key": "junior brother",
+     "count": 3912,
+     "consistency": 0.402,
+     "dice": 0.541
+    },
+    {
+     "en": "Junior",
+     "key": "junior",
+     "count": 6589,
+     "consistency": 0.677,
+     "dice": 0.387
+    },
+    {
+     "en": "Brother",
+     "key": "brother",
+     "count": 6232,
+     "consistency": 0.64,
+     "dice": 0.156
+    },
+    {
+     "en": "Senior",
+     "key": "senior",
+     "count": 986,
+     "consistency": 0.101,
+     "dice": 0.036
+    },
+    {
+     "en": "Martial",
+     "key": "martial",
+     "count": 901,
+     "consistency": 0.093,
+     "dice": 0.017
+    }
+   ]
+  },
+  "师姐": {
+   "category": "honorifics",
+   "n_segments": 8073,
+   "n_books": 86,
+   "top": [
+    {
+     "en": "Senior Sister",
+     "key": "senior sister",
+     "count": 3750,
+     "consistency": 0.465,
+     "dice": 0.598
+    },
+    {
+     "en": "Sister",
+     "key": "sister",
+     "count": 5889,
+     "consistency": 0.729,
+     "dice": 0.332
+    },
+    {
+     "en": "Senior",
+     "key": "senior",
+     "count": 5403,
+     "consistency": 0.669,
+     "dice": 0.205
+    },
+    {
+     "en": "Apprentice",
+     "key": "apprentice",
+     "count": 1048,
+     "consistency": 0.13,
+     "dice": 0.15
+    },
+    {
+     "en": "Brother",
+     "key": "brother",
+     "count": 769,
+     "consistency": 0.095,
+     "dice": 0.02
+    }
+   ]
+  },
+  "师妹": {
+   "category": "honorifics",
+   "n_segments": 5076,
+   "n_books": 83,
+   "top": [
+    {
+     "en": "Junior Sister",
+     "key": "junior sister",
+     "count": 2046,
+     "consistency": 0.403,
+     "dice": 0.542
+    },
+    {
+     "en": "Junior",
+     "key": "junior",
+     "count": 3485,
+     "consistency": 0.687,
+     "dice": 0.237
+    },
+    {
+     "en": "Sister",
+     "key": "sister",
+     "count": 3492,
+     "consistency": 0.688,
+     "dice": 0.215
+    },
+    {
+     "en": "Junior Apprentice Sister",
+     "key": "junior apprentice sister",
+     "count": 428,
+     "consistency": 0.084,
+     "dice": 0.153
+    },
+    {
+     "en": "Junior Apprentice",
+     "key": "junior apprentice",
+     "count": 460,
+     "consistency": 0.091,
+     "dice": 0.151
+    }
+   ]
+  },
+  "师叔": {
+   "category": "honorifics",
+   "n_segments": 3299,
+   "n_books": 73,
+   "top": [
+    {
+     "en": "Martial Uncle",
+     "key": "martial uncle",
+     "count": 588,
+     "consistency": 0.178,
+     "dice": 0.282
+    },
+    {
+     "en": "Uncle",
+     "key": "uncle",
+     "count": 1280,
+     "consistency": 0.388,
+     "dice": 0.166
+    },
+    {
+     "en": "Senior",
+     "key": "senior",
+     "count": 845,
+     "consistency": 0.256,
+     "dice": 0.035
+    },
+    {
+     "en": "Junior",
+     "key": "junior",
+     "count": 288,
+     "consistency": 0.087,
+     "dice": 0.021
+    },
+    {
+     "en": "Martial",
+     "key": "martial",
+     "count": 901,
+     "consistency": 0.273,
+     "dice": 0.018
+    }
+   ]
+  },
+  "师伯": {
+   "category": "honorifics",
+   "n_segments": 1007,
+   "n_books": 48,
+   "top": [
+    {
+     "en": "apprentice-uncle",
+     "key": "apprentice-uncle",
+     "count": 161,
+     "consistency": 0.16,
+     "dice": 0.262
+    },
+    {
+     "en": "Martial Uncle",
+     "key": "martial uncle",
+     "count": 133,
+     "consistency": 0.132,
+     "dice": 0.142
+    },
+    {
+     "en": "Senior Uncle",
+     "key": "senior uncle",
+     "count": 89,
+     "consistency": 0.088,
+     "dice": 0.135
+    },
+    {
+     "en": "Uncle",
+     "key": "uncle",
+     "count": 368,
+     "consistency": 0.365,
+     "dice": 0.056
+    },
+    {
+     "en": "Yan Zhaoge",
+     "key": "yan zhaoge",
+     "count": 157,
+     "consistency": 0.156,
+     "dice": 0.021
+    }
+   ]
+  },
+  "师祖": {
+   "category": "honorifics",
+   "n_segments": 937,
+   "n_books": 51,
+   "top": [
+    {
+     "en": "Grand Master",
+     "key": "grand master",
+     "count": 367,
+     "consistency": 0.392,
+     "dice": 0.419
+    },
+    {
+     "en": "Chang Li",
+     "key": "chang li",
+     "count": 96,
+     "consistency": 0.102,
+     "dice": 0.121
+    },
+    {
+     "en": "Tuo",
+     "key": "tuo",
+     "count": 84,
+     "consistency": 0.09,
+     "dice": 0.069
+    },
+    {
+     "en": "Leyang",
+     "key": "leyang",
+     "count": 138,
+     "consistency": 0.147,
+     "dice": 0.049
+    },
+    {
+     "en": "Wen Leyang",
+     "key": "wen leyang",
+     "count": 123,
+     "consistency": 0.131,
+     "dice": 0.047
+    }
+   ]
+  },
+  "师尊": {
+   "category": "honorifics",
+   "n_segments": 5625,
+   "n_books": 78,
+   "top": [
+    {
+     "en": "teacher",
+     "key": "teacher",
+     "count": 598,
+     "consistency": 0.106,
+     "dice": 0.063
+    },
+    {
+     "en": "Master",
+     "key": "master",
+     "count": 3971,
+     "consistency": 0.706,
+     "dice": 0.058
+    },
+    {
+     "en": "said",
+     "key": "said",
+     "count": 1016,
+     "consistency": 0.181,
+     "dice": 0.007
+    },
+    {
+     "en": "even",
+     "key": "even",
+     "count": 702,
+     "consistency": 0.125,
+     "dice": 0.004
+    },
+    {
+     "en": "only",
+     "key": "only",
+     "count": 500,
+     "consistency": 0.089,
+     "dice": 0.004
+    }
+   ]
+  },
+  "师父": {
+   "category": "honorifics",
+   "n_segments": 8239,
+   "n_books": 78,
+   "top": [
+    {
+     "en": "Master",
+     "key": "master",
+     "count": 6473,
+     "consistency": 0.786,
+     "dice": 0.093
+    },
+    {
+     "en": "said",
+     "key": "said",
+     "count": 1348,
+     "consistency": 0.164,
+     "dice": 0.009
+    },
+    {
+     "en": "about",
+     "key": "about",
+     "count": 739,
+     "consistency": 0.09,
+     "dice": 0.008
+    },
+    {
+     "en": "just",
+     "key": "just",
+     "count": 754,
+     "consistency": 0.092,
+     "dice": 0.006
+    },
+    {
+     "en": "only",
+     "key": "only",
+     "count": 775,
+     "consistency": 0.094,
+     "dice": 0.005
+    }
+   ]
+  },
+  "师侄": {
+   "category": "honorifics",
+   "n_segments": 597,
+   "n_books": 46,
+   "top": [
+    {
+     "en": "Martial Nephew",
+     "key": "martial nephew",
+     "count": 221,
+     "consistency": 0.37,
+     "dice": 0.522
+    },
+    {
+     "en": "Nephew",
+     "key": "nephew",
+     "count": 300,
+     "consistency": 0.503,
+     "dice": 0.293
+    },
+    {
+     "en": "Junior",
+     "key": "junior",
+     "count": 144,
+     "consistency": 0.241,
+     "dice": 0.012
+    },
+    {
+     "en": "Uncle",
+     "key": "uncle",
+     "count": 48,
+     "consistency": 0.08,
+     "dice": 0.008
+    },
+    {
+     "en": "Martial",
+     "key": "martial",
+     "count": 263,
+     "consistency": 0.441,
+     "dice": 0.006
+    }
+   ]
+  },
+  "贤侄": {
+   "category": "honorifics",
+   "n_segments": 346,
+   "n_books": 36,
+   "top": [
+    {
+     "en": "Nephew",
+     "key": "nephew",
+     "count": 185,
+     "consistency": 0.535,
+     "dice": 0.206
+    },
+    {
+     "en": "Virtuous",
+     "key": "virtuous",
+     "count": 32,
+     "consistency": 0.092,
+     "dice": 0.03
+    },
+    {
+     "en": "Junior",
+     "key": "junior",
+     "count": 39,
+     "consistency": 0.113,
+     "dice": 0.003
+    },
+    {
+     "en": "clan",
+     "key": "clan",
+     "count": 43,
+     "consistency": 0.124,
+     "dice": 0.001
+    },
+    {
+     "en": "good",
+     "key": "good",
+     "count": 32,
+     "consistency": 0.092,
+     "dice": 0.001
+    }
+   ]
+  },
+  "贤弟": {
+   "category": "honorifics",
+   "n_segments": 146,
+   "n_books": 21,
+   "top": [
+    {
+     "en": "Huo Lingxiao",
+     "key": "huo lingxiao",
+     "count": 29,
+     "consistency": 0.199,
+     "dice": 0.101
+    },
+    {
+     "en": "Lingxiao",
+     "key": "lingxiao",
+     "count": 29,
+     "consistency": 0.199,
+     "dice": 0.086
+    },
+    {
+     "en": "Wang Zai",
+     "key": "wang zai",
+     "count": 16,
+     "consistency": 0.11,
+     "dice": 0.073
+    },
+    {
+     "en": "Brother Su",
+     "key": "brother su",
+     "count": 22,
+     "consistency": 0.151,
+     "dice": 0.045
+    },
+    {
+     "en": "Zai",
+     "key": "zai",
+     "count": 16,
+     "consistency": 0.11,
+     "dice": 0.034
+    }
+   ]
+  },
+  "弟子": {
+   "category": "honorifics",
+   "n_segments": 64835,
+   "n_books": 98,
+   "top": [
+    {
+     "en": "disciples",
+     "key": "disciples",
+     "count": 34862,
+     "consistency": 0.538,
+     "dice": 0.62
+    },
+    {
+     "en": "disciple",
+     "key": "disciple",
+     "count": 21382,
+     "consistency": 0.33,
+     "dice": 0.438
+    },
+    {
+     "en": "Sect",
+     "key": "sect",
+     "count": 14263,
+     "consistency": 0.22,
+     "dice": 0.178
+    },
+    {
+     "en": "other",
+     "key": "other",
+     "count": 6254,
+     "consistency": 0.096,
+     "dice": 0.055
+    },
+    {
+     "en": "only",
+     "key": "only",
+     "count": 7173,
+     "consistency": 0.111,
+     "dice": 0.042
+    }
+   ]
+  },
+  "长老": {
+   "category": "honorifics",
+   "n_segments": 51528,
+   "n_books": 97,
+   "top": [
+    {
+     "en": "Elder",
+     "key": "elder",
+     "count": 32286,
+     "consistency": 0.627,
+     "dice": 0.565
+    },
+    {
+     "en": "elders",
+     "key": "elders",
+     "count": 13905,
+     "consistency": 0.27,
+     "dice": 0.38
+    },
+    {
+     "en": "Sect",
+     "key": "sect",
+     "count": 7364,
+     "consistency": 0.143,
+     "dice": 0.1
+    },
+    {
+     "en": "Master",
+     "key": "master",
+     "count": 4316,
+     "consistency": 0.084,
+     "dice": 0.047
+    },
+    {
+     "en": "said",
+     "key": "said",
+     "count": 6594,
+     "consistency": 0.128,
+     "dice": 0.038
+    }
+   ]
+  },
+  "太上长老": {
+   "category": "honorifics",
+   "n_segments": 2976,
+   "n_books": 60,
+   "top": [
+    {
+     "en": "Supreme Elder",
+     "key": "supreme elder",
+     "count": 638,
+     "consistency": 0.214,
+     "dice": 0.322
+    },
+    {
+     "en": "Utmost Exalted",
+     "key": "utmost exalted",
+     "count": 397,
+     "consistency": 0.133,
+     "dice": 0.223
+    },
+    {
+     "en": "Grand Elder",
+     "key": "grand elder",
+     "count": 549,
+     "consistency": 0.184,
+     "dice": 0.19
+    },
+    {
+     "en": "Exalted",
+     "key": "exalted",
+     "count": 401,
+     "consistency": 0.135,
+     "dice": 0.142
+    },
+    {
+     "en": "Utmost",
+     "key": "utmost",
+     "count": 399,
+     "consistency": 0.134,
+     "dice": 0.131
+    }
+   ]
+  },
+  "大长老": {
+   "category": "honorifics",
+   "n_segments": 6722,
+   "n_books": 79,
+   "top": [
+    {
+     "en": "Grand Elder",
+     "key": "grand elder",
+     "count": 1364,
+     "consistency": 0.203,
+     "dice": 0.286
+    },
+    {
+     "en": "Great Elder",
+     "key": "great elder",
+     "count": 1134,
+     "consistency": 0.169,
+     "dice": 0.277
+    },
+    {
+     "en": "First Elder",
+     "key": "first elder",
+     "count": 1139,
+     "consistency": 0.169,
+     "dice": 0.275
+    },
+    {
+     "en": "Elder",
+     "key": "elder",
+     "count": 4793,
+     "consistency": 0.713,
+     "dice": 0.138
+    },
+    {
+     "en": "Elder's",
+     "key": "elder's",
+     "count": 546,
+     "consistency": 0.081,
+     "dice": 0.11
+    }
+   ]
+  },
+  "掌门": {
+   "category": "honorifics",
+   "n_segments": 5307,
+   "n_books": 75,
+   "top": [
+    {
+     "en": "Sect Leader",
+     "key": "sect leader",
+     "count": 1538,
+     "consistency": 0.29,
+     "dice": 0.304
+    },
+    {
+     "en": "Sect Master",
+     "key": "sect master",
+     "count": 1202,
+     "consistency": 0.226,
+     "dice": 0.206
+    },
+    {
+     "en": "Leader",
+     "key": "leader",
+     "count": 1914,
+     "consistency": 0.361,
+     "dice": 0.129
+    },
+    {
+     "en": "Sect",
+     "key": "sect",
+     "count": 3704,
+     "consistency": 0.698,
+     "dice": 0.074
+    },
+    {
+     "en": "Master",
+     "key": "master",
+     "count": 1701,
+     "consistency": 0.321,
+     "dice": 0.025
+    }
+   ]
+  },
+  "宗主": {
+   "category": "honorifics",
+   "n_segments": 9461,
+   "n_books": 82,
+   "top": [
+    {
+     "en": "Sect Master",
+     "key": "sect master",
+     "count": 2258,
+     "consistency": 0.239,
+     "dice": 0.286
+    },
+    {
+     "en": "Sect Leader",
+     "key": "sect leader",
+     "count": 1546,
+     "consistency": 0.163,
+     "dice": 0.216
+    },
+    {
+     "en": "Sect's",
+     "key": "sect's",
+     "count": 1373,
+     "consistency": 0.145,
+     "dice": 0.127
+    },
+    {
+     "en": "Leader",
+     "key": "leader",
+     "count": 2144,
+     "consistency": 0.227,
+     "dice": 0.127
+    },
+    {
+     "en": "Sect",
+     "key": "sect",
+     "count": 5460,
+     "consistency": 0.577,
+     "dice": 0.104
+    }
+   ]
+  },
+  "少宗主": {
+   "category": "honorifics",
+   "n_segments": 221,
+   "n_books": 23,
+   "top": [
+    {
+     "en": "Young Sect",
+     "key": "young sect",
+     "count": 137,
+     "consistency": 0.62,
+     "dice": 0.627
+    },
+    {
+     "en": "Young Sect Master",
+     "key": "young sect master",
+     "count": 98,
+     "consistency": 0.443,
+     "dice": 0.527
+    },
+    {
+     "en": "Young Sect Leader",
+     "key": "young sect leader",
+     "count": 26,
+     "consistency": 0.118,
+     "dice": 0.198
+    },
+    {
+     "en": "Sect Master",
+     "key": "sect master",
+     "count": 100,
+     "consistency": 0.452,
+     "dice": 0.03
+    },
+    {
+     "en": "Young Lord",
+     "key": "young lord",
+     "count": 20,
+     "consistency": 0.09,
+     "dice": 0.017
+    }
+   ]
+  },
+  "门主": {
+   "category": "honorifics",
+   "n_segments": 2625,
+   "n_books": 68,
+   "top": [
+    {
+     "en": "headmaster",
+     "key": "headmaster",
+     "count": 406,
+     "consistency": 0.155,
+     "dice": 0.15
+    },
+    {
+     "en": "sect master",
+     "key": "sect master",
+     "count": 468,
+     "consistency": 0.178,
+     "dice": 0.104
+    },
+    {
+     "en": "Sect Leader",
+     "key": "sect leader",
+     "count": 376,
+     "consistency": 0.143,
+     "dice": 0.101
+    },
+    {
+     "en": "Leader",
+     "key": "leader",
+     "count": 511,
+     "consistency": 0.195,
+     "dice": 0.038
+    },
+    {
+     "en": "Gate",
+     "key": "gate",
+     "count": 347,
+     "consistency": 0.132,
+     "dice": 0.035
+    }
+   ]
+  },
+  "阁主": {
+   "category": "honorifics",
+   "n_segments": 2493,
+   "n_books": 51,
+   "top": [
+    {
+     "en": "Pavilion Master",
+     "key": "pavilion master",
+     "count": 748,
+     "consistency": 0.3,
+     "dice": 0.353
+    },
+    {
+     "en": "Cabinet",
+     "key": "cabinet",
+     "count": 326,
+     "consistency": 0.131,
+     "dice": 0.19
+    },
+    {
+     "en": "Master Chu",
+     "key": "master chu",
+     "count": 201,
+     "consistency": 0.081,
+     "dice": 0.124
+    },
+    {
+     "en": "Pavilion",
+     "key": "pavilion",
+     "count": 1281,
+     "consistency": 0.514,
+     "dice": 0.12
+    },
+    {
+     "en": "Hall Master",
+     "key": "hall master",
+     "count": 269,
+     "consistency": 0.108,
+     "dice": 0.1
+    }
+   ]
+  },
+  "谷主": {
+   "category": "honorifics",
+   "n_segments": 933,
+   "n_books": 29,
+   "top": [
+    {
+     "en": "Valley Master",
+     "key": "valley master",
+     "count": 491,
+     "consistency": 0.526,
+     "dice": 0.662
+    },
+    {
+     "en": "Valley's Valley",
+     "key": "valley's valley",
+     "count": 301,
+     "consistency": 0.323,
+     "dice": 0.477
+    },
+    {
+     "en": "Cloud Valley's Valley",
+     "key": "cloud valley's valley",
+     "count": 292,
+     "consistency": 0.313,
+     "dice": 0.466
+    },
+    {
+     "en": "Valley's Valley Master",
+     "key": "valley's valley master",
+     "count": 289,
+     "consistency": 0.31,
+     "dice": 0.463
+    },
+    {
+     "en": "Sunset Cloud Valley's",
+     "key": "sunset cloud valley's",
+     "count": 301,
+     "consistency": 0.323,
+     "dice": 0.462
+    }
+   ]
+  },
+  "殿主": {
+   "category": "honorifics",
+   "n_segments": 5291,
+   "n_books": 53,
+   "top": [
+    {
+     "en": "Hall Master",
+     "key": "hall master",
+     "count": 1278,
+     "consistency": 0.242,
+     "dice": 0.312
+    },
+    {
+     "en": "Palace Master",
+     "key": "palace master",
+     "count": 1271,
+     "consistency": 0.24,
+     "dice": 0.307
+    },
+    {
+     "en": "Hall's Hall",
+     "key": "hall's hall",
+     "count": 671,
+     "consistency": 0.127,
+     "dice": 0.221
+    },
+    {
+     "en": "Hall's Hall Master",
+     "key": "hall's hall master",
+     "count": 630,
+     "consistency": 0.119,
+     "dice": 0.209
+    },
+    {
+     "en": "Dark Hall's Hall",
+     "key": "dark hall's hall",
+     "count": 560,
+     "consistency": 0.106,
+     "dice": 0.19
+    }
+   ]
+  },
+  "堂主": {
+   "category": "honorifics",
+   "n_segments": 4405,
+   "n_books": 59,
+   "top": [
+    {
+     "en": "skeletal Division",
+     "key": "skeletal division",
+     "count": 793,
+     "consistency": 0.18,
+     "dice": 0.296
+    },
+    {
+     "en": "Division Leader",
+     "key": "division leader",
+     "count": 706,
+     "consistency": 0.16,
+     "dice": 0.268
+    },
+    {
+     "en": "skeletal",
+     "key": "skeletal",
+     "count": 794,
+     "consistency": 0.18,
+     "dice": 0.259
+    },
+    {
+     "en": "Hall Master",
+     "key": "hall master",
+     "count": 913,
+     "consistency": 0.207,
+     "dice": 0.25
+    },
+    {
+     "en": "skeletal Division Leader",
+     "key": "skeletal division leader",
+     "count": 646,
+     "consistency": 0.147,
+     "dice": 0.249
+    }
+   ]
+  },
+  "老祖": {
+   "category": "honorifics",
+   "n_segments": 13601,
+   "n_books": 80,
+   "top": [
+    {
+     "en": "ancestor",
+     "key": "ancestor",
+     "count": 4055,
+     "consistency": 0.298,
+     "dice": 0.317
+    },
+    {
+     "en": "Patriarch",
+     "key": "patriarch",
+     "count": 2467,
+     "consistency": 0.181,
+     "dice": 0.234
+    },
+    {
+     "en": "ancestors",
+     "key": "ancestors",
+     "count": 1315,
+     "consistency": 0.097,
+     "dice": 0.144
+    },
+    {
+     "en": "Clan",
+     "key": "clan",
+     "count": 1396,
+     "consistency": 0.103,
+     "dice": 0.033
+    },
+    {
+     "en": "old",
+     "key": "old",
+     "count": 1712,
+     "consistency": 0.126,
+     "dice": 0.028
+    }
+   ]
+  },
+  "老夫": {
+   "category": "honorifics",
+   "n_segments": 8796,
+   "n_books": 91,
+   "top": [
+    {
+     "en": "old man",
+     "key": "old man",
+     "count": 3313,
+     "consistency": 0.377,
+     "dice": 0.141
+    },
+    {
+     "en": "old",
+     "key": "old",
+     "count": 4763,
+     "consistency": 0.541,
+     "dice": 0.081
+    },
+    {
+     "en": "man",
+     "key": "man",
+     "count": 3566,
+     "consistency": 0.405,
+     "dice": 0.049
+    },
+    {
+     "en": "Master",
+     "key": "master",
+     "count": 1093,
+     "consistency": 0.124,
+     "dice": 0.016
+    },
+    {
+     "en": "don't",
+     "key": "don't",
+     "count": 818,
+     "consistency": 0.093,
+     "dice": 0.015
+    }
+   ]
+  },
+  "老朽": {
+   "category": "honorifics",
+   "n_segments": 1062,
+   "n_books": 76,
+   "top": [
+    {
+     "en": "old man",
+     "key": "old man",
+     "count": 354,
+     "consistency": 0.333,
+     "dice": 0.018
+    },
+    {
+     "en": "old",
+     "key": "old",
+     "count": 586,
+     "consistency": 0.552,
+     "dice": 0.011
+    },
+    {
+     "en": "man",
+     "key": "man",
+     "count": 406,
+     "consistency": 0.382,
+     "dice": 0.006
+    },
+    {
+     "en": "Elder",
+     "key": "elder",
+     "count": 127,
+     "consistency": 0.12,
+     "dice": 0.004
+    },
+    {
+     "en": "Young",
+     "key": "young",
+     "count": 130,
+     "consistency": 0.122,
+     "dice": 0.003
+    }
+   ]
+  },
+  "在下": {
+   "category": "honorifics",
+   "n_segments": 7016,
+   "n_books": 98,
+   "top": [
+    {
+     "en": "lower",
+     "key": "lower",
+     "count": 569,
+     "consistency": 0.081,
+     "dice": 0.057
+    },
+    {
+     "en": "am",
+     "key": "am",
+     "count": 882,
+     "consistency": 0.126,
+     "dice": 0.039
+    },
+    {
+     "en": "I'm",
+     "key": "i'm",
+     "count": 610,
+     "consistency": 0.087,
+     "dice": 0.02
+    },
+    {
+     "en": "said",
+     "key": "said",
+     "count": 1250,
+     "consistency": 0.178,
+     "dice": 0.008
+    },
+    {
+     "en": "time",
+     "key": "time",
+     "count": 567,
+     "consistency": 0.081,
+     "dice": 0.004
+    }
+   ]
+  },
+  "本座": {
+   "category": "honorifics",
+   "n_segments": 3227,
+   "n_books": 62,
+   "top": [
+    {
+     "en": "Lin Feng",
+     "key": "lin feng",
+     "count": 539,
+     "consistency": 0.167,
+     "dice": 0.068
+    },
+    {
+     "en": "Lin",
+     "key": "lin",
+     "count": 622,
+     "consistency": 0.193,
+     "dice": 0.012
+    },
+    {
+     "en": "Feng",
+     "key": "feng",
+     "count": 567,
+     "consistency": 0.176,
+     "dice": 0.008
+    },
+    {
+     "en": "don't",
+     "key": "don't",
+     "count": 327,
+     "consistency": 0.101,
+     "dice": 0.006
+    },
+    {
+     "en": "do",
+     "key": "do",
+     "count": 378,
+     "consistency": 0.117,
+     "dice": 0.005
+    }
+   ]
+  },
+  "本尊": {
+   "category": "honorifics",
+   "n_segments": 2431,
+   "n_books": 68,
+   "top": [
+    {
+     "en": "original body",
+     "key": "original body",
+     "count": 238,
+     "consistency": 0.098,
+     "dice": 0.159
+    },
+    {
+     "en": "avatar",
+     "key": "avatar",
+     "count": 255,
+     "consistency": 0.105,
+     "dice": 0.097
+    },
+    {
+     "en": "self",
+     "key": "self",
+     "count": 199,
+     "consistency": 0.082,
+     "dice": 0.077
+    },
+    {
+     "en": "original",
+     "key": "original",
+     "count": 300,
+     "consistency": 0.123,
+     "dice": 0.048
+    },
+    {
+     "en": "true",
+     "key": "true",
+     "count": 377,
+     "consistency": 0.155,
+     "dice": 0.011
+    }
+   ]
+  },
+  "阁下": {
+   "category": "honorifics",
+   "n_segments": 2378,
+   "n_books": 82,
+   "top": [
+    {
+     "en": "Excellency",
+     "key": "excellency",
+     "count": 290,
+     "consistency": 0.122,
+     "dice": 0.149
+    },
+    {
+     "en": "Sir",
+     "key": "sir",
+     "count": 334,
+     "consistency": 0.14,
+     "dice": 0.088
+    },
+    {
+     "en": "asked",
+     "key": "asked",
+     "count": 289,
+     "consistency": 0.122,
+     "dice": 0.007
+    },
+    {
+     "en": "know",
+     "key": "know",
+     "count": 212,
+     "consistency": 0.089,
+     "dice": 0.004
+    },
+    {
+     "en": "man",
+     "key": "man",
+     "count": 287,
+     "consistency": 0.121,
+     "dice": 0.004
+    }
+   ]
+  },
+  "少爷": {
+   "category": "honorifics",
+   "n_segments": 6950,
+   "n_books": 86,
+   "top": [
+    {
+     "en": "Young Master",
+     "key": "young master",
+     "count": 5256,
+     "consistency": 0.756,
+     "dice": 0.35
+    },
+    {
+     "en": "Young",
+     "key": "young",
+     "count": 5714,
+     "consistency": 0.822,
+     "dice": 0.108
+    },
+    {
+     "en": "Master",
+     "key": "master",
+     "count": 5522,
+     "consistency": 0.795,
+     "dice": 0.08
+    },
+    {
+     "en": "do",
+     "key": "do",
+     "count": 582,
+     "consistency": 0.084,
+     "dice": 0.007
+    },
+    {
+     "en": "said",
+     "key": "said",
+     "count": 1015,
+     "consistency": 0.146,
+     "dice": 0.007
+    }
+   ]
+  },
+  "公子": {
+   "category": "honorifics",
+   "n_segments": 24537,
+   "n_books": 97,
+   "top": [
+    {
+     "en": "Young Master",
+     "key": "young master",
+     "count": 9048,
+     "consistency": 0.369,
+     "dice": 0.38
+    },
+    {
+     "en": "Young",
+     "key": "young",
+     "count": 13906,
+     "consistency": 0.567,
+     "dice": 0.226
+    },
+    {
+     "en": "Young Noble",
+     "key": "young noble",
+     "count": 2446,
+     "consistency": 0.1,
+     "dice": 0.176
+    },
+    {
+     "en": "Noble",
+     "key": "noble",
+     "count": 2732,
+     "consistency": 0.111,
+     "dice": 0.162
+    },
+    {
+     "en": "Master",
+     "key": "master",
+     "count": 11633,
+     "consistency": 0.474,
+     "dice": 0.149
+    }
+   ]
+  },
+  "小姐": {
+   "category": "honorifics",
+   "n_segments": 10851,
+   "n_books": 94,
+   "top": [
+    {
+     "en": "Miss",
+     "key": "miss",
+     "count": 5277,
+     "consistency": 0.486,
+     "dice": 0.457
+    },
+    {
+     "en": "young miss",
+     "key": "young miss",
+     "count": 1707,
+     "consistency": 0.157,
+     "dice": 0.265
+    },
+    {
+     "en": "Lady",
+     "key": "lady",
+     "count": 2186,
+     "consistency": 0.201,
+     "dice": 0.138
+    },
+    {
+     "en": "young",
+     "key": "young",
+     "count": 3578,
+     "consistency": 0.33,
+     "dice": 0.065
+    },
+    {
+     "en": "Chu",
+     "key": "chu",
+     "count": 1030,
+     "consistency": 0.095,
+     "dice": 0.017
+    }
+   ]
+  },
+  "姑娘": {
+   "category": "honorifics",
+   "n_segments": 9870,
+   "n_books": 97,
+   "top": [
+    {
+     "en": "Miss",
+     "key": "miss",
+     "count": 2700,
+     "consistency": 0.274,
+     "dice": 0.244
+    },
+    {
+     "en": "lady",
+     "key": "lady",
+     "count": 1967,
+     "consistency": 0.199,
+     "dice": 0.128
+    },
+    {
+     "en": "girl",
+     "key": "girl",
+     "count": 2211,
+     "consistency": 0.224,
+     "dice": 0.108
+    },
+    {
+     "en": "little girl",
+     "key": "little girl",
+     "count": 846,
+     "consistency": 0.086,
+     "dice": 0.105
+    },
+    {
+     "en": "young",
+     "key": "young",
+     "count": 1589,
+     "consistency": 0.161,
+     "dice": 0.029
+    }
+   ]
+  },
+  "少侠": {
+   "category": "honorifics",
+   "n_segments": 889,
+   "n_books": 33,
+   "top": [
+    {
+     "en": "Young Hero",
+     "key": "young hero",
+     "count": 352,
+     "consistency": 0.396,
+     "dice": 0.523
+    },
+    {
+     "en": "Hero",
+     "key": "hero",
+     "count": 451,
+     "consistency": 0.507,
+     "dice": 0.197
+    },
+    {
+     "en": "Hero Chu",
+     "key": "hero chu",
+     "count": 87,
+     "consistency": 0.098,
+     "dice": 0.176
+    },
+    {
+     "en": "Young Hero Chu",
+     "key": "young hero chu",
+     "count": 86,
+     "consistency": 0.097,
+     "dice": 0.175
+    },
+    {
+     "en": "Hero Chu Feng",
+     "key": "hero chu feng",
+     "count": 83,
+     "consistency": 0.093,
+     "dice": 0.17
+    }
+   ]
+  },
+  "大侠": {
+   "category": "honorifics",
+   "n_segments": 259,
+   "n_books": 36,
+   "top": [
+    {
+     "en": "chivalrous",
+     "key": "chivalrous",
+     "count": 22,
+     "consistency": 0.085,
+     "dice": 0.101
+    },
+    {
+     "en": "hero",
+     "key": "hero",
+     "count": 92,
+     "consistency": 0.355,
+     "dice": 0.047
+    },
+    {
+     "en": "Swordsman",
+     "key": "swordsman",
+     "count": 35,
+     "consistency": 0.135,
+     "dice": 0.033
+    },
+    {
+     "en": "heroes",
+     "key": "heroes",
+     "count": 22,
+     "consistency": 0.085,
+     "dice": 0.019
+    },
+    {
+     "en": "Meng Qi",
+     "key": "meng qi",
+     "count": 30,
+     "consistency": 0.116,
+     "dice": 0.004
+    }
+   ]
+  },
+  "侠士": {
+   "category": "honorifics",
+   "n_segments": 57,
+   "n_books": 11,
+   "top": [
+    {
+     "en": "chivalrous warriors",
+     "key": "chivalrous warriors",
+     "count": 20,
+     "consistency": 0.351,
+     "dice": 0.519
+    },
+    {
+     "en": "old chivalrous",
+     "key": "old chivalrous",
+     "count": 17,
+     "consistency": 0.298,
+     "dice": 0.459
+    },
+    {
+     "en": "old chivalrous warriors",
+     "key": "old chivalrous warriors",
+     "count": 12,
+     "consistency": 0.211,
+     "dice": 0.348
+    },
+    {
+     "en": "chivalrous",
+     "key": "chivalrous",
+     "count": 31,
+     "consistency": 0.544,
+     "dice": 0.265
+    },
+    {
+     "en": "slaves",
+     "key": "slaves",
+     "count": 9,
+     "consistency": 0.158,
+     "dice": 0.015
+    }
+   ]
+  },
+  "仙子": {
+   "category": "honorifics",
+   "n_segments": 8719,
+   "n_books": 88,
+   "top": [
+    {
+     "en": "Fairy",
+     "key": "fairy",
+     "count": 5969,
+     "consistency": 0.685,
+     "dice": 0.56
+    },
+    {
+     "en": "Goddess",
+     "key": "goddess",
+     "count": 739,
+     "consistency": 0.085,
+     "dice": 0.116
+    },
+    {
+     "en": "Li",
+     "key": "li",
+     "count": 948,
+     "consistency": 0.109,
+     "dice": 0.011
+    },
+    {
+     "en": "like",
+     "key": "like",
+     "count": 1070,
+     "consistency": 0.123,
+     "dice": 0.008
+    },
+    {
+     "en": "said",
+     "key": "said",
+     "count": 1069,
+     "consistency": 0.123,
+     "dice": 0.007
+    }
+   ]
+  },
+  "真人": {
+   "category": "honorifics",
+   "n_segments": 8940,
+   "n_books": 81,
+   "top": [
+    {
+     "en": "Reverend",
+     "key": "reverend",
+     "count": 1334,
+     "consistency": 0.149,
+     "dice": 0.244
+    },
+    {
+     "en": "Spiritual Master",
+     "key": "spiritual master",
+     "count": 722,
+     "consistency": 0.081,
+     "dice": 0.148
+    },
+    {
+     "en": "Daoist",
+     "key": "daoist",
+     "count": 1218,
+     "consistency": 0.136,
+     "dice": 0.117
+    },
+    {
+     "en": "Master",
+     "key": "master",
+     "count": 2384,
+     "consistency": 0.267,
+     "dice": 0.034
+    },
+    {
+     "en": "Spiritual",
+     "key": "spiritual",
+     "count": 936,
+     "consistency": 0.105,
+     "dice": 0.03
+    }
+   ]
+  },
+  "散修": {
+   "category": "honorifics",
+   "n_segments": 3074,
+   "n_books": 65,
+   "top": [
+    {
+     "en": "rogue",
+     "key": "rogue",
+     "count": 805,
+     "consistency": 0.262,
+     "dice": 0.376
+    },
+    {
+     "en": "rogue cultivators",
+     "key": "rogue cultivators",
+     "count": 572,
+     "consistency": 0.186,
+     "dice": 0.308
+    },
+    {
+     "en": "loose",
+     "key": "loose",
+     "count": 527,
+     "consistency": 0.171,
+     "dice": 0.147
+    },
+    {
+     "en": "cultivators",
+     "key": "cultivators",
+     "count": 1447,
+     "consistency": 0.471,
+     "dice": 0.058
+    },
+    {
+     "en": "cultivator",
+     "key": "cultivator",
+     "count": 807,
+     "consistency": 0.263,
+     "dice": 0.044
+    }
+   ]
+  },
+  "修士": {
+   "category": "honorifics",
+   "n_segments": 44538,
+   "n_books": 66,
+   "top": [
+    {
+     "en": "cultivators",
+     "key": "cultivators",
+     "count": 23188,
+     "consistency": 0.521,
+     "dice": 0.509
+    },
+    {
+     "en": "cultivator",
+     "key": "cultivator",
+     "count": 13639,
+     "consistency": 0.306,
+     "dice": 0.35
+    },
+    {
+     "en": "Stage",
+     "key": "stage",
+     "count": 4619,
+     "consistency": 0.104,
+     "dice": 0.098
+    },
+    {
+     "en": "Realm",
+     "key": "realm",
+     "count": 4816,
+     "consistency": 0.108,
+     "dice": 0.067
+    },
+    {
+     "en": "Sect",
+     "key": "sect",
+     "count": 3833,
+     "consistency": 0.086,
+     "dice": 0.055
+    }
+   ]
+  },
+  "炼丹师": {
+   "category": "honorifics",
+   "n_segments": 2621,
+   "n_books": 50,
+   "top": [
+    {
+     "en": "apothecary",
+     "key": "apothecary",
+     "count": 615,
+     "consistency": 0.235,
+     "dice": 0.264
+    },
+    {
+     "en": "Alchemist",
+     "key": "alchemist",
+     "count": 881,
+     "consistency": 0.336,
+     "dice": 0.247
+    },
+    {
+     "en": "Alchemists",
+     "key": "alchemists",
+     "count": 478,
+     "consistency": 0.182,
+     "dice": 0.202
+    },
+    {
+     "en": "Guild",
+     "key": "guild",
+     "count": 233,
+     "consistency": 0.089,
+     "dice": 0.081
+    },
+    {
+     "en": "pill",
+     "key": "pill",
+     "count": 642,
+     "consistency": 0.245,
+     "dice": 0.05
+    }
+   ]
+  },
+  "炼器师": {
+   "category": "honorifics",
+   "n_segments": 2628,
+   "n_books": 42,
+   "top": [
+    {
+     "en": "Refiner",
+     "key": "refiner",
+     "count": 508,
+     "consistency": 0.193,
+     "dice": 0.263
+    },
+    {
+     "en": "Weapon Refiner",
+     "key": "weapon refiner",
+     "count": 281,
+     "consistency": 0.107,
+     "dice": 0.191
+    },
+    {
+     "en": "refiners",
+     "key": "refiners",
+     "count": 290,
+     "consistency": 0.11,
+     "dice": 0.172
+    },
+    {
+     "en": "craftsman",
+     "key": "craftsman",
+     "count": 233,
+     "consistency": 0.089,
+     "dice": 0.143
+    },
+    {
+     "en": "blacksmith",
+     "key": "blacksmith",
+     "count": 261,
+     "consistency": 0.099,
+     "dice": 0.137
+    }
+   ]
+  },
+  "阵法师": {
+   "category": "honorifics",
+   "n_segments": 624,
+   "n_books": 30,
+   "top": [
+    {
+     "en": "formation master",
+     "key": "formation master",
+     "count": 237,
+     "consistency": 0.38,
+     "dice": 0.414
+    },
+    {
+     "en": "array masters",
+     "key": "array masters",
+     "count": 86,
+     "consistency": 0.138,
+     "dice": 0.219
+    },
+    {
+     "en": "array master",
+     "key": "array master",
+     "count": 91,
+     "consistency": 0.146,
+     "dice": 0.203
+    },
+    {
+     "en": "star formation",
+     "key": "star formation",
+     "count": 66,
+     "consistency": 0.106,
+     "dice": 0.177
+    },
+    {
+     "en": "formation masters",
+     "key": "formation masters",
+     "count": 76,
+     "consistency": 0.122,
+     "dice": 0.177
+    }
+   ]
+  },
+  "修为": {
+   "category": "cultivation",
+   "n_segments": 54854,
+   "n_books": 98,
+   "top": [
+    {
+     "en": "cultivation",
+     "key": "cultivation",
+     "count": 37840,
+     "consistency": 0.69,
+     "dice": 0.524
+    },
+    {
+     "en": "cultivation base",
+     "key": "cultivation base",
+     "count": 5863,
+     "consistency": 0.107,
+     "dice": 0.188
+    },
+    {
+     "en": "base",
+     "key": "base",
+     "count": 6022,
+     "consistency": 0.11,
+     "dice": 0.182
+    },
+    {
+     "en": "level",
+     "key": "level",
+     "count": 10734,
+     "consistency": 0.196,
+     "dice": 0.157
+    },
+    {
+     "en": "Realm",
+     "key": "realm",
+     "count": 10633,
+     "consistency": 0.194,
+     "dice": 0.138
+    }
+   ]
+  },
+  "炼气": {
+   "category": "cultivation",
+   "n_segments": 5730,
+   "n_books": 52,
+   "top": [
+    {
+     "en": "Qi Practitioners",
+     "key": "qi practitioners",
+     "count": 1468,
+     "consistency": 0.256,
+     "dice": 0.376
+    },
+    {
+     "en": "Practitioners",
+     "key": "practitioners",
+     "count": 1514,
+     "consistency": 0.264,
+     "dice": 0.228
+    },
+    {
+     "en": "Qi Practitioner",
+     "key": "qi practitioner",
+     "count": 751,
+     "consistency": 0.131,
+     "dice": 0.217
+    },
+    {
+     "en": "Practitioner",
+     "key": "practitioner",
+     "count": 808,
+     "consistency": 0.141,
+     "dice": 0.157
+    },
+    {
+     "en": "Zhong Yue",
+     "key": "zhong yue",
+     "count": 789,
+     "consistency": 0.138,
+     "dice": 0.088
+    }
+   ]
+  },
+  "练气": {
+   "category": "cultivation",
+   "n_segments": 2771,
+   "n_books": 47,
+   "top": [
+    {
+     "en": "Qi-refining",
+     "key": "qi-refining",
+     "count": 500,
+     "consistency": 0.18,
+     "dice": 0.301
+    },
+    {
+     "en": "Qi Condensation",
+     "key": "qi condensation",
+     "count": 505,
+     "consistency": 0.182,
+     "dice": 0.26
+    },
+    {
+     "en": "Condensation",
+     "key": "condensation",
+     "count": 506,
+     "consistency": 0.183,
+     "dice": 0.179
+    },
+    {
+     "en": "Foundation Establishment",
+     "key": "foundation establishment",
+     "count": 346,
+     "consistency": 0.125,
+     "dice": 0.096
+    },
+    {
+     "en": "Establishment",
+     "key": "establishment",
+     "count": 346,
+     "consistency": 0.125,
+     "dice": 0.09
+    }
+   ]
+  },
+  "炼气期": {
+   "category": "cultivation",
+   "n_segments": 929,
+   "n_books": 13,
+   "top": [
+    {
+     "en": "Refinement Stage",
+     "key": "refinement stage",
+     "count": 145,
+     "consistency": 0.156,
+     "dice": 0.191
+    },
+    {
+     "en": "qi refining",
+     "key": "qi refining",
+     "count": 124,
+     "consistency": 0.133,
+     "dice": 0.164
+    },
+    {
+     "en": "Refinement",
+     "key": "refinement",
+     "count": 151,
+     "consistency": 0.163,
+     "dice": 0.043
+    },
+    {
+     "en": "refining",
+     "key": "refining",
+     "count": 136,
+     "consistency": 0.146,
+     "dice": 0.024
+    },
+    {
+     "en": "Li Yao",
+     "key": "li yao",
+     "count": 95,
+     "consistency": 0.102,
+     "dice": 0.015
+    }
+   ]
+  },
+  "炼气境": {
+   "category": "cultivation",
+   "n_segments": 87,
+   "n_books": 6,
+   "top": [
+    {
+     "en": "Qi Cultivation Realm",
+     "key": "qi cultivation realm",
+     "count": 65,
+     "consistency": 0.747,
+     "dice": 0.433
+    },
+    {
+     "en": "Lv Qi Cultivation",
+     "key": "lv qi cultivation",
+     "count": 29,
+     "consistency": 0.333,
+     "dice": 0.223
+    },
+    {
+     "en": "Lv Qi",
+     "key": "lv qi",
+     "count": 29,
+     "consistency": 0.333,
+     "dice": 0.223
+    },
+    {
+     "en": "Qi Cultivation",
+     "key": "qi cultivation",
+     "count": 67,
+     "consistency": 0.77,
+     "dice": 0.195
+    },
+    {
+     "en": "Cultivation Realm",
+     "key": "cultivation realm",
+     "count": 65,
+     "consistency": 0.747,
+     "dice": 0.056
+    }
+   ]
+  },
+  "筑基": {
+   "category": "cultivation",
+   "n_segments": 6664,
+   "n_books": 51,
+   "top": [
+    {
+     "en": "Foundation Establishment",
+     "key": "foundation establishment",
+     "count": 3881,
+     "consistency": 0.582,
+     "dice": 0.7
+    },
+    {
+     "en": "Establishment",
+     "key": "establishment",
+     "count": 3891,
+     "consistency": 0.584,
+     "dice": 0.67
+    },
+    {
+     "en": "Foundation",
+     "key": "foundation",
+     "count": 4742,
+     "consistency": 0.712,
+     "dice": 0.482
+    },
+    {
+     "en": "Establishment stage",
+     "key": "establishment stage",
+     "count": 1030,
+     "consistency": 0.155,
+     "dice": 0.266
+    },
+    {
+     "en": "Foundation Establishment stage",
+     "key": "foundation establishment stage",
+     "count": 1022,
+     "consistency": 0.153,
+     "dice": 0.264
+    }
+   ]
+  },
+  "筑基期": {
+   "category": "cultivation",
+   "n_segments": 1809,
+   "n_books": 19,
+   "top": [
+    {
+     "en": "Establishment stage",
+     "key": "establishment stage",
+     "count": 602,
+     "consistency": 0.333,
+     "dice": 0.417
+    },
+    {
+     "en": "Foundation Establishment stage",
+     "key": "foundation establishment stage",
+     "count": 600,
+     "consistency": 0.332,
+     "dice": 0.416
+    },
+    {
+     "en": "Foundation Establishment",
+     "key": "foundation establishment",
+     "count": 940,
+     "consistency": 0.52,
+     "dice": 0.302
+    },
+    {
+     "en": "Establishment",
+     "key": "establishment",
+     "count": 942,
+     "consistency": 0.521,
+     "dice": 0.279
+    },
+    {
+     "en": "foundational",
+     "key": "foundational",
+     "count": 298,
+     "consistency": 0.165,
+     "dice": 0.198
+    }
+   ]
+  },
+  "筑基境": {
+   "category": "cultivation",
+   "n_segments": 42,
+   "n_books": 11,
+   "top": [
+    {
+     "en": "foundational level",
+     "key": "foundational level",
+     "count": 6,
+     "consistency": 0.143,
+     "dice": 0.024
+    },
+    {
+     "en": "Foundation Establishment realm",
+     "key": "foundation establishment realm",
+     "count": 5,
+     "consistency": 0.119,
+     "dice": 0.017
+    },
+    {
+     "en": "Establishment realm",
+     "key": "establishment realm",
+     "count": 5,
+     "consistency": 0.119,
+     "dice": 0.017
+    },
+    {
+     "en": "foundational",
+     "key": "foundational",
+     "count": 8,
+     "consistency": 0.19,
+     "dice": 0.013
+    },
+    {
+     "en": "Foundation Establishment",
+     "key": "foundation establishment",
+     "count": 23,
+     "consistency": 0.548,
+     "dice": 0.01
+    }
+   ]
+  },
+  "结丹": {
+   "category": "cultivation",
+   "n_segments": 2877,
+   "n_books": 29,
+   "top": [
+    {
+     "en": "completion",
+     "key": "completion",
+     "count": 1198,
+     "consistency": 0.416,
+     "dice": 0.372
+    },
+    {
+     "en": "Core Formation",
+     "key": "core formation",
+     "count": 875,
+     "consistency": 0.304,
+     "dice": 0.342
+    },
+    {
+     "en": "completion level",
+     "key": "completion level",
+     "count": 554,
+     "consistency": 0.193,
+     "dice": 0.319
+    },
+    {
+     "en": "completion leveled",
+     "key": "completion leveled",
+     "count": 341,
+     "consistency": 0.119,
+     "dice": 0.21
+    },
+    {
+     "en": "leveled",
+     "key": "leveled",
+     "count": 366,
+     "consistency": 0.127,
+     "dice": 0.179
+    }
+   ]
+  },
+  "金丹": {
+   "category": "cultivation",
+   "n_segments": 9621,
+   "n_books": 61,
+   "top": [
+    {
+     "en": "Golden Core",
+     "key": "golden core",
+     "count": 2286,
+     "consistency": 0.238,
+     "dice": 0.375
+    },
+    {
+     "en": "Core",
+     "key": "core",
+     "count": 5978,
+     "consistency": 0.621,
+     "dice": 0.375
+    },
+    {
+     "en": "Core stage",
+     "key": "core stage",
+     "count": 1632,
+     "consistency": 0.17,
+     "dice": 0.283
+    },
+    {
+     "en": "Aurous",
+     "key": "aurous",
+     "count": 1459,
+     "consistency": 0.152,
+     "dice": 0.259
+    },
+    {
+     "en": "Aurous Core",
+     "key": "aurous core",
+     "count": 1447,
+     "consistency": 0.15,
+     "dice": 0.257
+    }
+   ]
+  },
+  "金丹期": {
+   "category": "cultivation",
+   "n_segments": 1875,
+   "n_books": 20,
+   "top": [
+    {
+     "en": "Core stage",
+     "key": "core stage",
+     "count": 1116,
+     "consistency": 0.595,
+     "dice": 0.59
+    },
+    {
+     "en": "Aurous Core stage",
+     "key": "aurous core stage",
+     "count": 712,
+     "consistency": 0.38,
+     "dice": 0.476
+    },
+    {
+     "en": "Aurous Core",
+     "key": "aurous core",
+     "count": 787,
+     "consistency": 0.42,
+     "dice": 0.451
+    },
+    {
+     "en": "Aurous",
+     "key": "aurous",
+     "count": 790,
+     "consistency": 0.421,
+     "dice": 0.45
+    },
+    {
+     "en": "Golden Core",
+     "key": "golden core",
+     "count": 560,
+     "consistency": 0.299,
+     "dice": 0.252
+    }
+   ]
+  },
+  "金丹境": {
+   "category": "cultivation",
+   "n_segments": 787,
+   "n_books": 18,
+   "top": [
+    {
+     "en": "Golden Core Realm",
+     "key": "golden core realm",
+     "count": 307,
+     "consistency": 0.39,
+     "dice": 0.352
+    },
+    {
+     "en": "Golden Elixir realm",
+     "key": "golden elixir realm",
+     "count": 156,
+     "consistency": 0.198,
+     "dice": 0.324
+    },
+    {
+     "en": "Elixir realm",
+     "key": "elixir realm",
+     "count": 156,
+     "consistency": 0.198,
+     "dice": 0.324
+    },
+    {
+     "en": "Golden Elixir",
+     "key": "golden elixir",
+     "count": 158,
+     "consistency": 0.201,
+     "dice": 0.315
+    },
+    {
+     "en": "Core Realm",
+     "key": "core realm",
+     "count": 339,
+     "consistency": 0.431,
+     "dice": 0.199
+    }
+   ]
+  },
+  "元婴": {
+   "category": "cultivation",
+   "n_segments": 7343,
+   "n_books": 33,
+   "top": [
+    {
+     "en": "Nascent Soul",
+     "key": "nascent soul",
+     "count": 4259,
+     "consistency": 0.58,
+     "dice": 0.646
+    },
+    {
+     "en": "Nascent",
+     "key": "nascent",
+     "count": 4414,
+     "consistency": 0.601,
+     "dice": 0.612
+    },
+    {
+     "en": "Nascent Soul Stage",
+     "key": "nascent soul stage",
+     "count": 1883,
+     "consistency": 0.256,
+     "dice": 0.389
+    },
+    {
+     "en": "Soul Stage",
+     "key": "soul stage",
+     "count": 1949,
+     "consistency": 0.265,
+     "dice": 0.368
+    },
+    {
+     "en": "Yuanying",
+     "key": "yuanying",
+     "count": 955,
+     "consistency": 0.13,
+     "dice": 0.225
+    }
+   ]
+  },
+  "元婴期": {
+   "category": "cultivation",
+   "n_segments": 1891,
+   "n_books": 20,
+   "top": [
+    {
+     "en": "Nascent Soul Stage",
+     "key": "nascent soul stage",
+     "count": 715,
+     "consistency": 0.378,
+     "dice": 0.338
+    },
+    {
+     "en": "Original Infant",
+     "key": "original infant",
+     "count": 365,
+     "consistency": 0.193,
+     "dice": 0.318
+    },
+    {
+     "en": "Soul Stage",
+     "key": "soul stage",
+     "count": 723,
+     "consistency": 0.382,
+     "dice": 0.281
+    },
+    {
+     "en": "Nascent Soul",
+     "key": "nascent soul",
+     "count": 1045,
+     "consistency": 0.553,
+     "dice": 0.27
+    },
+    {
+     "en": "Original Infant Stage",
+     "key": "original infant stage",
+     "count": 282,
+     "consistency": 0.149,
+     "dice": 0.256
+    }
+   ]
+  },
+  "元婴境": {
+   "category": "cultivation",
+   "n_segments": 189,
+   "n_books": 15,
+   "top": [
+    {
+     "en": "Nascent Soul realm",
+     "key": "nascent soul realm",
+     "count": 37,
+     "consistency": 0.196,
+     "dice": 0.087
+    },
+    {
+     "en": "Nascent Soul cultivators",
+     "key": "nascent soul cultivators",
+     "count": 17,
+     "consistency": 0.09,
+     "dice": 0.073
+    },
+    {
+     "en": "Nascent Divinity",
+     "key": "nascent divinity",
+     "count": 24,
+     "consistency": 0.127,
+     "dice": 0.066
+    },
+    {
+     "en": "Yuanying Stage",
+     "key": "yuanying stage",
+     "count": 17,
+     "consistency": 0.09,
+     "dice": 0.047
+    },
+    {
+     "en": "Nascent Soul",
+     "key": "nascent soul",
+     "count": 141,
+     "consistency": 0.746,
+     "dice": 0.047
+    }
+   ]
+  },
+  "化神": {
+   "category": "cultivation",
+   "n_segments": 1966,
+   "n_books": 63,
+   "top": [
+    {
+     "en": "Soul Formation",
+     "key": "soul formation",
+     "count": 404,
+     "consistency": 0.205,
+     "dice": 0.323
+    },
+    {
+     "en": "Deity Transformation",
+     "key": "deity transformation",
+     "count": 305,
+     "consistency": 0.155,
+     "dice": 0.264
+    },
+    {
+     "en": "Deity Transformation Tier",
+     "key": "deity transformation tier",
+     "count": 292,
+     "consistency": 0.149,
+     "dice": 0.257
+    },
+    {
+     "en": "Transformation Tier",
+     "key": "transformation tier",
+     "count": 292,
+     "consistency": 0.149,
+     "dice": 0.257
+    },
+    {
+     "en": "Deity Stage",
+     "key": "deity stage",
+     "count": 210,
+     "consistency": 0.107,
+     "dice": 0.186
+    }
+   ]
+  },
+  "化神期": {
+   "category": "cultivation",
+   "n_segments": 191,
+   "n_books": 9,
+   "top": [
+    {
+     "en": "Soul Formation stage",
+     "key": "soul formation stage",
+     "count": 96,
+     "consistency": 0.503,
+     "dice": 0.481
+    },
+    {
+     "en": "Soul Formation",
+     "key": "soul formation",
+     "count": 152,
+     "consistency": 0.796,
+     "dice": 0.416
+    },
+    {
+     "en": "Soul Formation cultivator",
+     "key": "soul formation cultivator",
+     "count": 26,
+     "consistency": 0.136,
+     "dice": 0.197
+    },
+    {
+     "en": "Formation stage",
+     "key": "formation stage",
+     "count": 97,
+     "consistency": 0.508,
+     "dice": 0.162
+    },
+    {
+     "en": "Soul Formation cultivators",
+     "key": "soul formation cultivators",
+     "count": 20,
+     "consistency": 0.105,
+     "dice": 0.141
+    }
+   ]
+  },
+  "化神境": {
+   "category": "cultivation",
+   "n_segments": 337,
+   "n_books": 9,
+   "top": [
+    {
+     "en": "Deity Transformation Tier",
+     "key": "deity transformation tier",
+     "count": 276,
+     "consistency": 0.819,
+     "dice": 0.864
+    },
+    {
+     "en": "Transformation Tier",
+     "key": "transformation tier",
+     "count": 276,
+     "consistency": 0.819,
+     "dice": 0.863
+    },
+    {
+     "en": "Deity Transformation",
+     "key": "deity transformation",
+     "count": 282,
+     "consistency": 0.837,
+     "dice": 0.829
+    },
+    {
+     "en": "Spiritual Infant",
+     "key": "spiritual infant",
+     "count": 56,
+     "consistency": 0.166,
+     "dice": 0.117
+    },
+    {
+     "en": "Heaven Tier",
+     "key": "heaven tier",
+     "count": 57,
+     "consistency": 0.169,
+     "dice": 0.115
+    }
+   ]
+  },
+  "合体期": {
+   "category": "cultivation",
+   "n_segments": 287,
+   "n_books": 4,
+   "top": [
+    {
+     "en": "Form Synthesis",
+     "key": "form synthesis",
+     "count": 232,
+     "consistency": 0.808,
+     "dice": 0.839
+    },
+    {
+     "en": "Synthesis Stage",
+     "key": "synthesis stage",
+     "count": 224,
+     "consistency": 0.78,
+     "dice": 0.824
+    },
+    {
+     "en": "Form Synthesis Stage",
+     "key": "form synthesis stage",
+     "count": 224,
+     "consistency": 0.78,
+     "dice": 0.824
+    },
+    {
+     "en": "Synthesis",
+     "key": "synthesis",
+     "count": 232,
+     "consistency": 0.808,
+     "dice": 0.732
+    },
+    {
+     "en": "Crossing Calamity",
+     "key": "crossing calamity",
+     "count": 45,
+     "consistency": 0.157,
+     "dice": 0.188
+    }
+   ]
+  },
+  "合体境": {
+   "category": "cultivation",
+   "n_segments": 8,
+   "n_books": 1,
+   "top": [
+    {
+     "en": "transform into each",
+     "key": "transform into each",
+     "count": 2,
+     "consistency": 0.25,
+     "dice": 0.333
+    },
+    {
+     "en": "Unity Stage",
+     "key": "unity stage",
+     "count": 7,
+     "consistency": 0.875,
+     "dice": 0.184
+    },
+    {
+     "en": "spirit and body",
+     "key": "spirit and body",
+     "count": 2,
+     "consistency": 0.25,
+     "dice": 0.138
+    },
+    {
+     "en": "Unity",
+     "key": "unity",
+     "count": 7,
+     "consistency": 0.875,
+     "dice": 0.026
+    },
+    {
+     "en": "primordial spirit",
+     "key": "primordial spirit",
+     "count": 3,
+     "consistency": 0.375,
+     "dice": 0.003
+    }
+   ]
+  },
+  "大乘期": {
+   "category": "cultivation",
+   "n_segments": 356,
+   "n_books": 7,
+   "top": [
+    {
+     "en": "Great Vehicle",
+     "key": "great vehicle",
+     "count": 193,
+     "consistency": 0.542,
+     "dice": 0.682
+    },
+    {
+     "en": "Vehicle Stage",
+     "key": "vehicle stage",
+     "count": 190,
+     "consistency": 0.534,
+     "dice": 0.676
+    },
+    {
+     "en": "Great Vehicle Stage",
+     "key": "great vehicle stage",
+     "count": 190,
+     "consistency": 0.534,
+     "dice": 0.676
+    },
+    {
+     "en": "Vehicle",
+     "key": "vehicle",
+     "count": 193,
+     "consistency": 0.542,
+     "dice": 0.287
+    },
+    {
+     "en": "Dacheng",
+     "key": "dacheng",
+     "count": 74,
+     "consistency": 0.208,
+     "dice": 0.263
+    }
+   ]
+  },
+  "大乘境": {
+   "category": "cultivation",
+   "n_segments": 19,
+   "n_books": 6,
+   "top": [
+    {
+     "en": "Mahayana Stage",
+     "key": "mahayana stage",
+     "count": 6,
+     "consistency": 0.316,
+     "dice": 0.2
+    },
+    {
+     "en": "reach Mahayana Stage",
+     "key": "reach mahayana stage",
+     "count": 2,
+     "consistency": 0.105,
+     "dice": 0.19
+    },
+    {
+     "en": "reach Mahayana",
+     "key": "reach mahayana",
+     "count": 2,
+     "consistency": 0.105,
+     "dice": 0.19
+    },
+    {
+     "en": "Yan Qijun made",
+     "key": "yan qijun made",
+     "count": 2,
+     "consistency": 0.105,
+     "dice": 0.19
+    },
+    {
+     "en": "Qijun made",
+     "key": "qijun made",
+     "count": 2,
+     "consistency": 0.105,
+     "dice": 0.19
+    }
+   ]
+  },
+  "渡劫": {
+   "category": "cultivation",
+   "n_segments": 1910,
+   "n_books": 60,
+   "top": [
+    {
+     "en": "tribulation",
+     "key": "tribulation",
+     "count": 1136,
+     "consistency": 0.595,
+     "dice": 0.212
+    },
+    {
+     "en": "Crossing Calamity",
+     "key": "crossing calamity",
+     "count": 180,
+     "consistency": 0.094,
+     "dice": 0.171
+    },
+    {
+     "en": "Calamity Stage",
+     "key": "calamity stage",
+     "count": 178,
+     "consistency": 0.093,
+     "dice": 0.169
+    },
+    {
+     "en": "Crossing Calamity Stage",
+     "key": "crossing calamity stage",
+     "count": 173,
+     "consistency": 0.091,
+     "dice": 0.165
+    },
+    {
+     "en": "Crossing",
+     "key": "crossing",
+     "count": 274,
+     "consistency": 0.143,
+     "dice": 0.14
+    }
+   ]
+  },
+  "渡劫期": {
+   "category": "cultivation",
+   "n_segments": 280,
+   "n_books": 7,
+   "top": [
+    {
+     "en": "Crossing Calamity",
+     "key": "crossing calamity",
+     "count": 180,
+     "consistency": 0.643,
+     "dice": 0.763
+    },
+    {
+     "en": "Crossing Calamity Stage",
+     "key": "crossing calamity stage",
+     "count": 173,
+     "consistency": 0.618,
+     "dice": 0.744
+    },
+    {
+     "en": "Calamity Stage",
+     "key": "calamity stage",
+     "count": 176,
+     "consistency": 0.629,
+     "dice": 0.743
+    },
+    {
+     "en": "Dujie",
+     "key": "dujie",
+     "count": 35,
+     "consistency": 0.125,
+     "dice": 0.189
+    },
+    {
+     "en": "Dujie stage",
+     "key": "dujie stage",
+     "count": 33,
+     "consistency": 0.118,
+     "dice": 0.184
+    }
+   ]
+  },
+  "飞升": {
+   "category": "cultivation",
+   "n_segments": 1862,
+   "n_books": 65,
+   "top": [
+    {
+     "en": "ascend",
+     "key": "ascend",
+     "count": 364,
+     "consistency": 0.195,
+     "dice": 0.191
+    },
+    {
+     "en": "ascended",
+     "key": "ascended",
+     "count": 409,
+     "consistency": 0.22,
+     "dice": 0.189
+    },
+    {
+     "en": "ascending",
+     "key": "ascending",
+     "count": 155,
+     "consistency": 0.083,
+     "dice": 0.098
+    },
+    {
+     "en": "Divine Realm",
+     "key": "divine realm",
+     "count": 212,
+     "consistency": 0.114,
+     "dice": 0.089
+    },
+    {
+     "en": "ascension",
+     "key": "ascension",
+     "count": 223,
+     "consistency": 0.12,
+     "dice": 0.078
+    }
+   ]
+  },
+  "后天境": {
+   "category": "cultivation",
+   "n_segments": 30,
+   "n_books": 11,
+   "top": [
+    {
+     "en": "Postnatal Realm",
+     "key": "postnatal realm",
+     "count": 8,
+     "consistency": 0.267,
+     "dice": 0.222
+    },
+    {
+     "en": "Postnatal",
+     "key": "postnatal",
+     "count": 9,
+     "consistency": 0.3,
+     "dice": 0.184
+    },
+    {
+     "en": "Acquired Stage",
+     "key": "acquired stage",
+     "count": 3,
+     "consistency": 0.1,
+     "dice": 0.176
+    },
+    {
+     "en": "Innate Stage",
+     "key": "innate stage",
+     "count": 3,
+     "consistency": 0.1,
+     "dice": 0.103
+    },
+    {
+     "en": "Houtian realm",
+     "key": "houtian realm",
+     "count": 4,
+     "consistency": 0.133,
+     "dice": 0.078
+    }
+   ]
+  },
+  "先天境": {
+   "category": "cultivation",
+   "n_segments": 714,
+   "n_books": 20,
+   "top": [
+    {
+     "en": "Xiantian Realm",
+     "key": "xiantian realm",
+     "count": 271,
+     "consistency": 0.38,
+     "dice": 0.424
+    },
+    {
+     "en": "Xiantian",
+     "key": "xiantian",
+     "count": 382,
+     "consistency": 0.535,
+     "dice": 0.291
+    },
+    {
+     "en": "Congenital Realm",
+     "key": "congenital realm",
+     "count": 97,
+     "consistency": 0.136,
+     "dice": 0.212
+    },
+    {
+     "en": "Congenital",
+     "key": "congenital",
+     "count": 97,
+     "consistency": 0.136,
+     "dice": 0.189
+    },
+    {
+     "en": "Xiantian level",
+     "key": "xiantian level",
+     "count": 65,
+     "consistency": 0.091,
+     "dice": 0.152
+    }
+   ]
+  },
+  "宗师": {
+   "category": "cultivation",
+   "n_segments": 5157,
+   "n_books": 86,
+   "top": [
+    {
+     "en": "Grandmaster",
+     "key": "grandmaster",
+     "count": 1932,
+     "consistency": 0.375,
+     "dice": 0.309
+    },
+    {
+     "en": "Martial Grandmaster",
+     "key": "martial grandmaster",
+     "count": 710,
+     "consistency": 0.138,
+     "dice": 0.241
+    },
+    {
+     "en": "Grandmasters",
+     "key": "grandmasters",
+     "count": 636,
+     "consistency": 0.123,
+     "dice": 0.186
+    },
+    {
+     "en": "Martial",
+     "key": "martial",
+     "count": 1732,
+     "consistency": 0.336,
+     "dice": 0.035
+    },
+    {
+     "en": "realm",
+     "key": "realm",
+     "count": 1166,
+     "consistency": 0.226,
+     "dice": 0.022
+    }
+   ]
+  },
+  "大宗师": {
+   "category": "cultivation",
+   "n_segments": 1408,
+   "n_books": 36,
+   "top": [
+    {
+     "en": "Martial Grandmaster",
+     "key": "martial grandmaster",
+     "count": 708,
+     "consistency": 0.503,
+     "dice": 0.659
+    },
+    {
+     "en": "Martial Grandmasters",
+     "key": "martial grandmasters",
+     "count": 267,
+     "consistency": 0.19,
+     "dice": 0.314
+    },
+    {
+     "en": "Grandmasters",
+     "key": "grandmasters",
+     "count": 378,
+     "consistency": 0.268,
+     "dice": 0.244
+    },
+    {
+     "en": "Martial Grandmaster realm",
+     "key": "martial grandmaster realm",
+     "count": 178,
+     "consistency": 0.126,
+     "dice": 0.224
+    },
+    {
+     "en": "Essence Talisman",
+     "key": "essence talisman",
+     "count": 169,
+     "consistency": 0.12,
+     "dice": 0.21
+    }
+   ]
+  },
+  "半步": {
+   "category": "cultivation",
+   "n_segments": 5604,
+   "n_books": 90,
+   "top": [
+    {
+     "en": "half-step",
+     "key": "half-step",
+     "count": 2553,
+     "consistency": 0.456,
+     "dice": 0.584
+    },
+    {
+     "en": "half a step",
+     "key": "half a step",
+     "count": 526,
+     "consistency": 0.094,
+     "dice": 0.166
+    },
+    {
+     "en": "step",
+     "key": "step",
+     "count": 1158,
+     "consistency": 0.207,
+     "dice": 0.07
+    },
+    {
+     "en": "half",
+     "key": "half",
+     "count": 1137,
+     "consistency": 0.203,
+     "dice": 0.056
+    },
+    {
+     "en": "Realm",
+     "key": "realm",
+     "count": 1947,
+     "consistency": 0.347,
+     "dice": 0.037
+    }
+   ]
+  },
+  "巅峰": {
+   "category": "cultivation",
+   "n_segments": 18199,
+   "n_books": 94,
+   "top": [
+    {
+     "en": "peak",
+     "key": "peak",
+     "count": 11168,
+     "consistency": 0.614,
+     "dice": 0.401
+    },
+    {
+     "en": "pinnacle",
+     "key": "pinnacle",
+     "count": 2054,
+     "consistency": 0.113,
+     "dice": 0.192
+    },
+    {
+     "en": "Stage",
+     "key": "stage",
+     "count": 3214,
+     "consistency": 0.177,
+     "dice": 0.095
+    },
+    {
+     "en": "Realm",
+     "key": "realm",
+     "count": 4918,
+     "consistency": 0.27,
+     "dice": 0.084
+    },
+    {
+     "en": "reached",
+     "key": "reached",
+     "count": 2086,
+     "consistency": 0.115,
+     "dice": 0.074
+    }
+   ]
+  },
+  "瓶颈": {
+   "category": "cultivation",
+   "n_segments": 1542,
+   "n_books": 87,
+   "top": [
+    {
+     "en": "bottleneck",
+     "key": "bottleneck",
+     "count": 982,
+     "consistency": 0.637,
+     "dice": 0.663
+    },
+    {
+     "en": "bottlenecks",
+     "key": "bottlenecks",
+     "count": 208,
+     "consistency": 0.135,
+     "dice": 0.228
+    },
+    {
+     "en": "through the bottleneck",
+     "key": "through the bottleneck",
+     "count": 131,
+     "consistency": 0.085,
+     "dice": 0.152
+    },
+    {
+     "en": "break through",
+     "key": "break through",
+     "count": 306,
+     "consistency": 0.198,
+     "dice": 0.057
+    },
+    {
+     "en": "breakthrough",
+     "key": "breakthrough",
+     "count": 166,
+     "consistency": 0.108,
+     "dice": 0.037
+    }
+   ]
+  },
+  "突破": {
+   "category": "cultivation",
+   "n_segments": 21927,
+   "n_books": 99,
+   "top": [
+    {
+     "en": "breakthrough",
+     "key": "breakthrough",
+     "count": 5653,
+     "consistency": 0.258,
+     "dice": 0.384
+    },
+    {
+     "en": "break through",
+     "key": "break through",
+     "count": 4420,
+     "consistency": 0.202,
+     "dice": 0.285
+    },
+    {
+     "en": "break",
+     "key": "break",
+     "count": 5110,
+     "consistency": 0.233,
+     "dice": 0.216
+    },
+    {
+     "en": "broken through",
+     "key": "broken through",
+     "count": 2274,
+     "consistency": 0.104,
+     "dice": 0.177
+    },
+    {
+     "en": "through",
+     "key": "through",
+     "count": 10369,
+     "consistency": 0.473,
+     "dice": 0.161
+    }
+   ]
+  },
+  "闭关": {
+   "category": "cultivation",
+   "n_segments": 6053,
+   "n_books": 93,
+   "top": [
+    {
+     "en": "seclusion",
+     "key": "seclusion",
+     "count": 1755,
+     "consistency": 0.29,
+     "dice": 0.375
+    },
+    {
+     "en": "closed-door",
+     "key": "closed-door",
+     "count": 748,
+     "consistency": 0.124,
+     "dice": 0.21
+    },
+    {
+     "en": "secluded",
+     "key": "secluded",
+     "count": 723,
+     "consistency": 0.119,
+     "dice": 0.173
+    },
+    {
+     "en": "training",
+     "key": "training",
+     "count": 1006,
+     "consistency": 0.166,
+     "dice": 0.098
+    },
+    {
+     "en": "closed",
+     "key": "closed",
+     "count": 757,
+     "consistency": 0.125,
+     "dice": 0.073
+    }
+   ]
+  },
+  "打坐": {
+   "category": "cultivation",
+   "n_segments": 1678,
+   "n_books": 78,
+   "top": [
+    {
+     "en": "meditating",
+     "key": "meditating",
+     "count": 340,
+     "consistency": 0.203,
+     "dice": 0.266
+    },
+    {
+     "en": "meditate",
+     "key": "meditate",
+     "count": 242,
+     "consistency": 0.144,
+     "dice": 0.207
+    },
+    {
+     "en": "meditation",
+     "key": "meditation",
+     "count": 357,
+     "consistency": 0.213,
+     "dice": 0.184
+    },
+    {
+     "en": "cross-legged",
+     "key": "cross-legged",
+     "count": 167,
+     "consistency": 0.1,
+     "dice": 0.067
+    },
+    {
+     "en": "sitting",
+     "key": "sitting",
+     "count": 215,
+     "consistency": 0.128,
+     "dice": 0.031
+    }
+   ]
+  },
+  "吐纳": {
+   "category": "cultivation",
+   "n_segments": 699,
+   "n_books": 61,
+   "top": [
+    {
+     "en": "breathing technique",
+     "key": "breathing technique",
+     "count": 81,
+     "consistency": 0.116,
+     "dice": 0.157
+    },
+    {
+     "en": "breathing",
+     "key": "breathing",
+     "count": 234,
+     "consistency": 0.335,
+     "dice": 0.07
+    },
+    {
+     "en": "cultivating",
+     "key": "cultivating",
+     "count": 77,
+     "consistency": 0.11,
+     "dice": 0.013
+    },
+    {
+     "en": "cultivate",
+     "key": "cultivate",
+     "count": 92,
+     "consistency": 0.132,
+     "dice": 0.012
+    },
+    {
+     "en": "spiritual energy",
+     "key": "spiritual energy",
+     "count": 59,
+     "consistency": 0.084,
+     "dice": 0.011
+    }
+   ]
+  },
+  "心魔": {
+   "category": "cultivation",
+   "n_segments": 1417,
+   "n_books": 76,
+   "top": [
+    {
+     "en": "heart demon",
+     "key": "heart demon",
+     "count": 197,
+     "consistency": 0.139,
+     "dice": 0.237
+    },
+    {
+     "en": "inner demon",
+     "key": "inner demon",
+     "count": 134,
+     "consistency": 0.095,
+     "dice": 0.168
+    },
+    {
+     "en": "mental",
+     "key": "mental",
+     "count": 220,
+     "consistency": 0.155,
+     "dice": 0.051
+    },
+    {
+     "en": "demons",
+     "key": "demons",
+     "count": 318,
+     "consistency": 0.224,
+     "dice": 0.049
+    },
+    {
+     "en": "inner",
+     "key": "inner",
+     "count": 266,
+     "consistency": 0.188,
+     "dice": 0.028
+    }
+   ]
+  },
+  "天劫": {
+   "category": "cultivation",
+   "n_segments": 3421,
+   "n_books": 58,
+   "top": [
+    {
+     "en": "heavenly tribulation",
+     "key": "heavenly tribulation",
+     "count": 1407,
+     "consistency": 0.411,
+     "dice": 0.524
+    },
+    {
+     "en": "tribulation",
+     "key": "tribulation",
+     "count": 1763,
+     "consistency": 0.515,
+     "dice": 0.289
+    },
+    {
+     "en": "tribulations",
+     "key": "tribulations",
+     "count": 361,
+     "consistency": 0.106,
+     "dice": 0.137
+    },
+    {
+     "en": "heavenly",
+     "key": "heavenly",
+     "count": 1835,
+     "consistency": 0.536,
+     "dice": 0.049
+    },
+    {
+     "en": "divine",
+     "key": "divine",
+     "count": 438,
+     "consistency": 0.128,
+     "dice": 0.01
+    }
+   ]
+  },
+  "雷劫": {
+   "category": "cultivation",
+   "n_segments": 2397,
+   "n_books": 56,
+   "top": [
+    {
+     "en": "Thunder Tribulation",
+     "key": "thunder tribulation",
+     "count": 639,
+     "consistency": 0.267,
+     "dice": 0.385
+    },
+    {
+     "en": "Tribulation",
+     "key": "tribulation",
+     "count": 1522,
+     "consistency": 0.635,
+     "dice": 0.272
+    },
+    {
+     "en": "Tribulations",
+     "key": "tribulations",
+     "count": 425,
+     "consistency": 0.177,
+     "dice": 0.2
+    },
+    {
+     "en": "lightning tribulation",
+     "key": "lightning tribulation",
+     "count": 225,
+     "consistency": 0.094,
+     "dice": 0.161
+    },
+    {
+     "en": "Thunder",
+     "key": "thunder",
+     "count": 1032,
+     "consistency": 0.431,
+     "dice": 0.072
+    }
+   ]
+  },
+  "走火入魔": {
+   "category": "cultivation",
+   "n_segments": 978,
+   "n_books": 84,
+   "top": [
+    {
+     "en": "deviation",
+     "key": "deviation",
+     "count": 183,
+     "consistency": 0.187,
+     "dice": 0.276
+    },
+    {
+     "en": "qi deviation",
+     "key": "qi deviation",
+     "count": 120,
+     "consistency": 0.123,
+     "dice": 0.212
+    },
+    {
+     "en": "berserk",
+     "key": "berserk",
+     "count": 161,
+     "consistency": 0.165,
+     "dice": 0.116
+    },
+    {
+     "en": "cultivation",
+     "key": "cultivation",
+     "count": 296,
+     "consistency": 0.303,
+     "dice": 0.007
+    },
+    {
+     "en": "Qi",
+     "key": "qi",
+     "count": 187,
+     "consistency": 0.191,
+     "dice": 0.003
+    }
+   ]
+  },
+  "夺舍": {
+   "category": "cultivation",
+   "n_segments": 1176,
+   "n_books": 65,
+   "top": [
+    {
+     "en": "possession",
+     "key": "possession",
+     "count": 236,
+     "consistency": 0.201,
+     "dice": 0.126
+    },
+    {
+     "en": "possess",
+     "key": "possess",
+     "count": 155,
+     "consistency": 0.132,
+     "dice": 0.032
+    },
+    {
+     "en": "possessed",
+     "key": "possessed",
+     "count": 153,
+     "consistency": 0.13,
+     "dice": 0.017
+    },
+    {
+     "en": "soul",
+     "key": "soul",
+     "count": 319,
+     "consistency": 0.271,
+     "dice": 0.011
+    },
+    {
+     "en": "body",
+     "key": "body",
+     "count": 575,
+     "consistency": 0.489,
+     "dice": 0.007
+    }
+   ]
+  },
+  "辟谷": {
+   "category": "cultivation",
+   "n_segments": 282,
+   "n_books": 39,
+   "top": [
+    {
+     "en": "Fasting",
+     "key": "fasting",
+     "count": 119,
+     "consistency": 0.422,
+     "dice": 0.507
+    },
+    {
+     "en": "fasting pills",
+     "key": "fasting pills",
+     "count": 39,
+     "consistency": 0.138,
+     "dice": 0.235
+    },
+    {
+     "en": "Fasting Aid",
+     "key": "fasting aid",
+     "count": 38,
+     "consistency": 0.135,
+     "dice": 0.232
+    },
+    {
+     "en": "Ultra Fasting Aid",
+     "key": "ultra fasting aid",
+     "count": 36,
+     "consistency": 0.128,
+     "dice": 0.222
+    },
+    {
+     "en": "Ultra Fasting",
+     "key": "ultra fasting",
+     "count": 36,
+     "consistency": 0.128,
+     "dice": 0.222
+    }
+   ]
+  },
+  "肉身": {
+   "category": "cultivation",
+   "n_segments": 12913,
+   "n_books": 93,
+   "top": [
+    {
+     "en": "physical",
+     "key": "physical",
+     "count": 2340,
+     "consistency": 0.181,
+     "dice": 0.22
+    },
+    {
+     "en": "physical body",
+     "key": "physical body",
+     "count": 1343,
+     "consistency": 0.104,
+     "dice": 0.175
+    },
+    {
+     "en": "flesh",
+     "key": "flesh",
+     "count": 1342,
+     "consistency": 0.104,
+     "dice": 0.114
+    },
+    {
+     "en": "body",
+     "key": "body",
+     "count": 8829,
+     "consistency": 0.684,
+     "dice": 0.098
+    },
+    {
+     "en": "bodies",
+     "key": "bodies",
+     "count": 1052,
+     "consistency": 0.081,
+     "dice": 0.073
+    }
+   ]
+  },
+  "元神": {
+   "category": "cultivation",
+   "n_segments": 8956,
+   "n_books": 63,
+   "top": [
+    {
+     "en": "primordial spirit",
+     "key": "primordial spirit",
+     "count": 1884,
+     "consistency": 0.21,
+     "dice": 0.342
+    },
+    {
+     "en": "Immortal Soul",
+     "key": "immortal soul",
+     "count": 1514,
+     "consistency": 0.169,
+     "dice": 0.28
+    },
+    {
+     "en": "primordial",
+     "key": "primordial",
+     "count": 2305,
+     "consistency": 0.257,
+     "dice": 0.254
+    },
+    {
+     "en": "Yuan Shen",
+     "key": "yuan shen",
+     "count": 1333,
+     "consistency": 0.149,
+     "dice": 0.253
+    },
+    {
+     "en": "Immortal Soul Stage",
+     "key": "immortal soul stage",
+     "count": 852,
+     "consistency": 0.095,
+     "dice": 0.172
+    }
+   ]
+  },
+  "神魂": {
+   "category": "cultivation",
+   "n_segments": 6110,
+   "n_books": 80,
+   "top": [
+    {
+     "en": "divine soul",
+     "key": "divine soul",
+     "count": 861,
+     "consistency": 0.141,
+     "dice": 0.241
+    },
+    {
+     "en": "soul",
+     "key": "soul",
+     "count": 3628,
+     "consistency": 0.594,
+     "dice": 0.114
+    },
+    {
+     "en": "souls",
+     "key": "souls",
+     "count": 513,
+     "consistency": 0.084,
+     "dice": 0.069
+    },
+    {
+     "en": "divine",
+     "key": "divine",
+     "count": 1335,
+     "consistency": 0.218,
+     "dice": 0.028
+    },
+    {
+     "en": "spiritual",
+     "key": "spiritual",
+     "count": 498,
+     "consistency": 0.082,
+     "dice": 0.016
+    }
+   ]
+  },
+  "神识": {
+   "category": "cultivation",
+   "n_segments": 9487,
+   "n_books": 68,
+   "top": [
+    {
+     "en": "divine sense",
+     "key": "divine sense",
+     "count": 2802,
+     "consistency": 0.295,
+     "dice": 0.411
+    },
+    {
+     "en": "sense",
+     "key": "sense",
+     "count": 4300,
+     "consistency": 0.453,
+     "dice": 0.209
+    },
+    {
+     "en": "Spiritual Consciousness",
+     "key": "spiritual consciousness",
+     "count": 1079,
+     "consistency": 0.114,
+     "dice": 0.2
+    },
+    {
+     "en": "Consciousness",
+     "key": "consciousness",
+     "count": 1744,
+     "consistency": 0.184,
+     "dice": 0.194
+    },
+    {
+     "en": "divine",
+     "key": "divine",
+     "count": 4037,
+     "consistency": 0.426,
+     "dice": 0.083
+    }
+   ]
+  },
+  "灵识": {
+   "category": "cultivation",
+   "n_segments": 1495,
+   "n_books": 39,
+   "top": [
+    {
+     "en": "holy sense",
+     "key": "holy sense",
+     "count": 325,
+     "consistency": 0.217,
+     "dice": 0.333
+    },
+    {
+     "en": "spiritual sense",
+     "key": "spiritual sense",
+     "count": 518,
+     "consistency": 0.346,
+     "dice": 0.313
+    },
+    {
+     "en": "sense",
+     "key": "sense",
+     "count": 1007,
+     "consistency": 0.674,
+     "dice": 0.061
+    },
+    {
+     "en": "divine sense",
+     "key": "divine sense",
+     "count": 131,
+     "consistency": 0.088,
+     "dice": 0.046
+    },
+    {
+     "en": "senses",
+     "key": "senses",
+     "count": 138,
+     "consistency": 0.092,
+     "dice": 0.036
+    }
+   ]
+  },
+  "念力": {
+   "category": "cultivation",
+   "n_segments": 223,
+   "n_books": 35,
+   "top": [
+    {
+     "en": "Perception Force",
+     "key": "perception force",
+     "count": 21,
+     "consistency": 0.094,
+     "dice": 0.169
+    },
+    {
+     "en": "power of faith",
+     "key": "power of faith",
+     "count": 26,
+     "consistency": 0.117,
+     "dice": 0.134
+    },
+    {
+     "en": "willpower",
+     "key": "willpower",
+     "count": 42,
+     "consistency": 0.188,
+     "dice": 0.053
+    },
+    {
+     "en": "faith",
+     "key": "faith",
+     "count": 40,
+     "consistency": 0.179,
+     "dice": 0.052
+    },
+    {
+     "en": "Perception",
+     "key": "perception",
+     "count": 24,
+     "consistency": 0.108,
+     "dice": 0.017
+    }
+   ]
+  },
+  "血脉": {
+   "category": "cultivation",
+   "n_segments": 12094,
+   "n_books": 98,
+   "top": [
+    {
+     "en": "bloodline",
+     "key": "bloodline",
+     "count": 7840,
+     "consistency": 0.648,
+     "dice": 0.694
+    },
+    {
+     "en": "blood",
+     "key": "blood",
+     "count": 2640,
+     "consistency": 0.218,
+     "dice": 0.048
+    },
+    {
+     "en": "power",
+     "key": "power",
+     "count": 1985,
+     "consistency": 0.164,
+     "dice": 0.035
+    },
+    {
+     "en": "Ancient",
+     "key": "ancient",
+     "count": 1124,
+     "consistency": 0.093,
+     "dice": 0.033
+    },
+    {
+     "en": "Dragon",
+     "key": "dragon",
+     "count": 1249,
+     "consistency": 0.103,
+     "dice": 0.029
+    }
+   ]
+  },
+  "体质": {
+   "category": "cultivation",
+   "n_segments": 3342,
+   "n_books": 91,
+   "top": [
+    {
+     "en": "constitution",
+     "key": "constitution",
+     "count": 709,
+     "consistency": 0.212,
+     "dice": 0.312
+    },
+    {
+     "en": "physique",
+     "key": "physique",
+     "count": 1083,
+     "consistency": 0.324,
+     "dice": 0.259
+    },
+    {
+     "en": "physical",
+     "key": "physical",
+     "count": 359,
+     "consistency": 0.107,
+     "dice": 0.061
+    },
+    {
+     "en": "special",
+     "key": "special",
+     "count": 286,
+     "consistency": 0.086,
+     "dice": 0.032
+    },
+    {
+     "en": "body",
+     "key": "body",
+     "count": 1161,
+     "consistency": 0.347,
+     "dice": 0.014
+    }
+   ]
+  },
+  "灵根": {
+   "category": "cultivation",
+   "n_segments": 2914,
+   "n_books": 60,
+   "top": [
+    {
+     "en": "spirit root",
+     "key": "spirit root",
+     "count": 1193,
+     "consistency": 0.409,
+     "dice": 0.553
+    },
+    {
+     "en": "root",
+     "key": "root",
+     "count": 1721,
+     "consistency": 0.591,
+     "dice": 0.457
+    },
+    {
+     "en": "Spiritual Root",
+     "key": "spiritual root",
+     "count": 505,
+     "consistency": 0.173,
+     "dice": 0.284
+    },
+    {
+     "en": "Roots",
+     "key": "roots",
+     "count": 472,
+     "consistency": 0.162,
+     "dice": 0.166
+    },
+    {
+     "en": "Spiritual",
+     "key": "spiritual",
+     "count": 816,
+     "consistency": 0.28,
+     "dice": 0.029
+    }
+   ]
+  },
+  "灵气": {
+   "category": "energy",
+   "n_segments": 15518,
+   "n_books": 96,
+   "top": [
+    {
+     "en": "Spiritual Qi",
+     "key": "spiritual qi",
+     "count": 3331,
+     "consistency": 0.215,
+     "dice": 0.343
+    },
+    {
+     "en": "spiritual energy",
+     "key": "spiritual energy",
+     "count": 3724,
+     "consistency": 0.24,
+     "dice": 0.295
+    },
+    {
+     "en": "spiritual",
+     "key": "spiritual",
+     "count": 8335,
+     "consistency": 0.537,
+     "dice": 0.239
+    },
+    {
+     "en": "energy",
+     "key": "energy",
+     "count": 6424,
+     "consistency": 0.414,
+     "dice": 0.136
+    },
+    {
+     "en": "Qi",
+     "key": "qi",
+     "count": 6759,
+     "consistency": 0.436,
+     "dice": 0.103
+    }
+   ]
+  },
+  "灵力": {
+   "category": "energy",
+   "n_segments": 4153,
+   "n_books": 79,
+   "top": [
+    {
+     "en": "spiritual power",
+     "key": "spiritual power",
+     "count": 922,
+     "consistency": 0.222,
+     "dice": 0.287
+    },
+    {
+     "en": "spiritual energy",
+     "key": "spiritual energy",
+     "count": 1240,
+     "consistency": 0.299,
+     "dice": 0.179
+    },
+    {
+     "en": "spirit energy",
+     "key": "spirit energy",
+     "count": 584,
+     "consistency": 0.141,
+     "dice": 0.139
+    },
+    {
+     "en": "spiritual",
+     "key": "spiritual",
+     "count": 2863,
+     "consistency": 0.689,
+     "dice": 0.098
+    },
+    {
+     "en": "energy",
+     "key": "energy",
+     "count": 2050,
+     "consistency": 0.494,
+     "dice": 0.049
+    }
+   ]
+  },
+  "真气": {
+   "category": "energy",
+   "n_segments": 9858,
+   "n_books": 69,
+   "top": [
+    {
+     "en": "Genuine Qi",
+     "key": "genuine qi",
+     "count": 2462,
+     "consistency": 0.25,
+     "dice": 0.389
+    },
+    {
+     "en": "Genuine",
+     "key": "genuine",
+     "count": 2488,
+     "consistency": 0.252,
+     "dice": 0.319
+    },
+    {
+     "en": "zhenqi",
+     "key": "zhenqi",
+     "count": 1080,
+     "consistency": 0.11,
+     "dice": 0.194
+    },
+    {
+     "en": "true qi",
+     "key": "true qi",
+     "count": 947,
+     "consistency": 0.096,
+     "dice": 0.156
+    },
+    {
+     "en": "Zhen Qi",
+     "key": "zhen qi",
+     "count": 840,
+     "consistency": 0.085,
+     "dice": 0.155
+    }
+   ]
+  },
+  "真元": {
+   "category": "energy",
+   "n_segments": 11453,
+   "n_books": 67,
+   "top": [
+    {
+     "en": "true essence",
+     "key": "true essence",
+     "count": 2778,
+     "consistency": 0.243,
+     "dice": 0.378
+    },
+    {
+     "en": "essence",
+     "key": "essence",
+     "count": 5567,
+     "consistency": 0.486,
+     "dice": 0.284
+    },
+    {
+     "en": "vital essence",
+     "key": "vital essence",
+     "count": 1279,
+     "consistency": 0.112,
+     "dice": 0.195
+    },
+    {
+     "en": "Zhen yuan",
+     "key": "zhen yuan",
+     "count": 1185,
+     "consistency": 0.103,
+     "dice": 0.185
+    },
+    {
+     "en": "primeval essence",
+     "key": "primeval essence",
+     "count": 1069,
+     "consistency": 0.093,
+     "dice": 0.169
+    }
+   ]
+  },
+  "仙气": {
+   "category": "energy",
+   "n_segments": 1086,
+   "n_books": 61,
+   "top": [
+    {
+     "en": "immortal Qi",
+     "key": "immortal qi",
+     "count": 309,
+     "consistency": 0.285,
+     "dice": 0.417
+    },
+    {
+     "en": "immortal energy",
+     "key": "immortal energy",
+     "count": 233,
+     "consistency": 0.215,
+     "dice": 0.261
+    },
+    {
+     "en": "celestial spiritual energy",
+     "key": "celestial spiritual energy",
+     "count": 106,
+     "consistency": 0.098,
+     "dice": 0.154
+    },
+    {
+     "en": "celestial spiritual",
+     "key": "celestial spiritual",
+     "count": 106,
+     "consistency": 0.098,
+     "dice": 0.152
+    },
+    {
+     "en": "spiritual energy",
+     "key": "spiritual energy",
+     "count": 117,
+     "consistency": 0.108,
+     "dice": 0.022
+    }
+   ]
+  },
+  "仙元": {
+   "category": "energy",
+   "n_segments": 941,
+   "n_books": 14,
+   "top": [
+    {
+     "en": "immortal essence",
+     "key": "immortal essence",
+     "count": 694,
+     "consistency": 0.738,
+     "dice": 0.798
+    },
+    {
+     "en": "immortal essence stones",
+     "key": "immortal essence stones",
+     "count": 301,
+     "consistency": 0.32,
+     "dice": 0.473
+    },
+    {
+     "en": "essence stones",
+     "key": "essence stones",
+     "count": 301,
+     "consistency": 0.32,
+     "dice": 0.456
+    },
+    {
+     "en": "green grape",
+     "key": "green grape",
+     "count": 122,
+     "consistency": 0.13,
+     "dice": 0.227
+    },
+    {
+     "en": "green grape immortal",
+     "key": "green grape immortal",
+     "count": 121,
+     "consistency": 0.129,
+     "dice": 0.226
+    }
+   ]
+  },
+  "元气": {
+   "category": "energy",
+   "n_segments": 10992,
+   "n_books": 92,
+   "top": [
+    {
+     "en": "Yuan Qi",
+     "key": "yuan qi",
+     "count": 3171,
+     "consistency": 0.288,
+     "dice": 0.424
+    },
+    {
+     "en": "vital qi",
+     "key": "vital qi",
+     "count": 1383,
+     "consistency": 0.126,
+     "dice": 0.22
+    },
+    {
+     "en": "vital",
+     "key": "vital",
+     "count": 1663,
+     "consistency": 0.151,
+     "dice": 0.184
+    },
+    {
+     "en": "origin energy",
+     "key": "origin energy",
+     "count": 1134,
+     "consistency": 0.103,
+     "dice": 0.163
+    },
+    {
+     "en": "Qi",
+     "key": "qi",
+     "count": 6309,
+     "consistency": 0.574,
+     "dice": 0.1
+    }
+   ]
+  },
+  "玄气": {
+   "category": "energy",
+   "n_segments": 2814,
+   "n_books": 21,
+   "top": [
+    {
+     "en": "profound qi",
+     "key": "profound qi",
+     "count": 766,
+     "consistency": 0.272,
+     "dice": 0.422
+    },
+    {
+     "en": "Profound Spirit Qi",
+     "key": "profound spirit qi",
+     "count": 373,
+     "consistency": 0.133,
+     "dice": 0.219
+    },
+    {
+     "en": "Profound Spirit",
+     "key": "profound spirit",
+     "count": 379,
+     "consistency": 0.135,
+     "dice": 0.217
+    },
+    {
+     "en": "Spirit Qi",
+     "key": "spirit qi",
+     "count": 513,
+     "consistency": 0.182,
+     "dice": 0.196
+    },
+    {
+     "en": "mystical Qi",
+     "key": "mystical qi",
+     "count": 301,
+     "consistency": 0.107,
+     "dice": 0.19
+    }
+   ]
+  },
+  "斗气": {
+   "category": "energy",
+   "n_segments": 574,
+   "n_books": 45,
+   "top": [
+    {
+     "en": "fighting Qi",
+     "key": "fighting qi",
+     "count": 61,
+     "consistency": 0.106,
+     "dice": 0.186
+    },
+    {
+     "en": "Dou Qi",
+     "key": "dou qi",
+     "count": 52,
+     "consistency": 0.091,
+     "dice": 0.165
+    },
+    {
+     "en": "Dou",
+     "key": "dou",
+     "count": 53,
+     "consistency": 0.092,
+     "dice": 0.081
+    },
+    {
+     "en": "Xue Ying",
+     "key": "xue ying",
+     "count": 77,
+     "consistency": 0.134,
+     "dice": 0.044
+    },
+    {
+     "en": "Xuanyuan",
+     "key": "xuanyuan",
+     "count": 109,
+     "consistency": 0.19,
+     "dice": 0.038
+    }
+   ]
+  },
+  "煞气": {
+   "category": "energy",
+   "n_segments": 2476,
+   "n_books": 88,
+   "top": [
+    {
+     "en": "baleful",
+     "key": "baleful",
+     "count": 419,
+     "consistency": 0.169,
+     "dice": 0.248
+    },
+    {
+     "en": "Evil Qi",
+     "key": "evil qi",
+     "count": 279,
+     "consistency": 0.113,
+     "dice": 0.166
+    },
+    {
+     "en": "murderous",
+     "key": "murderous",
+     "count": 348,
+     "consistency": 0.141,
+     "dice": 0.088
+    },
+    {
+     "en": "killing intent",
+     "key": "killing intent",
+     "count": 256,
+     "consistency": 0.103,
+     "dice": 0.04
+    },
+    {
+     "en": "evil",
+     "key": "evil",
+     "count": 509,
+     "consistency": 0.206,
+     "dice": 0.037
+    }
+   ]
+  },
+  "魔气": {
+   "category": "energy",
+   "n_segments": 3103,
+   "n_books": 65,
+   "top": [
+    {
+     "en": "Devil Qi",
+     "key": "devil qi",
+     "count": 918,
+     "consistency": 0.296,
+     "dice": 0.444
+    },
+    {
+     "en": "Demonic Qi",
+     "key": "demonic qi",
+     "count": 581,
+     "consistency": 0.187,
+     "dice": 0.263
+    },
+    {
+     "en": "devilish energy",
+     "key": "devilish energy",
+     "count": 252,
+     "consistency": 0.081,
+     "dice": 0.148
+    },
+    {
+     "en": "devilish",
+     "key": "devilish",
+     "count": 431,
+     "consistency": 0.139,
+     "dice": 0.143
+    },
+    {
+     "en": "Devil",
+     "key": "devil",
+     "count": 1169,
+     "consistency": 0.377,
+     "dice": 0.072
+    }
+   ]
+  },
+  "鬼气": {
+   "category": "energy",
+   "n_segments": 537,
+   "n_books": 51,
+   "top": [
+    {
+     "en": "ghost energy",
+     "key": "ghost energy",
+     "count": 138,
+     "consistency": 0.257,
+     "dice": 0.384
+    },
+    {
+     "en": "Ghost Qi",
+     "key": "ghost qi",
+     "count": 75,
+     "consistency": 0.14,
+     "dice": 0.237
+    },
+    {
+     "en": "ghostly",
+     "key": "ghostly",
+     "count": 75,
+     "consistency": 0.14,
+     "dice": 0.08
+    },
+    {
+     "en": "Spirit Qi",
+     "key": "spirit qi",
+     "count": 74,
+     "consistency": 0.138,
+     "dice": 0.05
+    },
+    {
+     "en": "Ye Shaoyang",
+     "key": "ye shaoyang",
+     "count": 68,
+     "consistency": 0.127,
+     "dice": 0.028
+    }
+   ]
+  },
+  "杀气": {
+   "category": "energy",
+   "n_segments": 5119,
+   "n_books": 91,
+   "top": [
+    {
+     "en": "murderous",
+     "key": "murderous",
+     "count": 1514,
+     "consistency": 0.296,
+     "dice": 0.288
+    },
+    {
+     "en": "killing intent",
+     "key": "killing intent",
+     "count": 2102,
+     "consistency": 0.411,
+     "dice": 0.273
+    },
+    {
+     "en": "intent",
+     "key": "intent",
+     "count": 2632,
+     "consistency": 0.514,
+     "dice": 0.172
+    },
+    {
+     "en": "murderous intent",
+     "key": "murderous intent",
+     "count": 499,
+     "consistency": 0.097,
+     "dice": 0.143
+    },
+    {
+     "en": "killing",
+     "key": "killing",
+     "count": 2514,
+     "consistency": 0.491,
+     "dice": 0.141
+    }
+   ]
+  },
+  "杀意": {
+   "category": "energy",
+   "n_segments": 5968,
+   "n_books": 95,
+   "top": [
+    {
+     "en": "killing intent",
+     "key": "killing intent",
+     "count": 3504,
+     "consistency": 0.587,
+     "dice": 0.432
+    },
+    {
+     "en": "intent",
+     "key": "intent",
+     "count": 4245,
+     "consistency": 0.711,
+     "dice": 0.271
+    },
+    {
+     "en": "killing",
+     "key": "killing",
+     "count": 3727,
+     "consistency": 0.624,
+     "dice": 0.204
+    },
+    {
+     "en": "murderous",
+     "key": "murderous",
+     "count": 856,
+     "consistency": 0.143,
+     "dice": 0.151
+    },
+    {
+     "en": "filled",
+     "key": "filled",
+     "count": 565,
+     "consistency": 0.095,
+     "dice": 0.023
+    }
+   ]
+  },
+  "剑意": {
+   "category": "energy",
+   "n_segments": 6798,
+   "n_books": 72,
+   "top": [
+    {
+     "en": "sword intent",
+     "key": "sword intent",
+     "count": 4444,
+     "consistency": 0.654,
+     "dice": 0.758
+    },
+    {
+     "en": "intent",
+     "key": "intent",
+     "count": 4547,
+     "consistency": 0.669,
+     "dice": 0.282
+    },
+    {
+     "en": "sword",
+     "key": "sword",
+     "count": 6362,
+     "consistency": 0.936,
+     "dice": 0.086
+    },
+    {
+     "en": "Ye",
+     "key": "ye",
+     "count": 1374,
+     "consistency": 0.202,
+     "dice": 0.016
+    },
+    {
+     "en": "powerful",
+     "key": "powerful",
+     "count": 547,
+     "consistency": 0.08,
+     "dice": 0.013
+    }
+   ]
+  },
+  "刀意": {
+   "category": "energy",
+   "n_segments": 997,
+   "n_books": 40,
+   "top": [
+    {
+     "en": "Saber Intent",
+     "key": "saber intent",
+     "count": 353,
+     "consistency": 0.354,
+     "dice": 0.45
+    },
+    {
+     "en": "blade intent",
+     "key": "blade intent",
+     "count": 145,
+     "consistency": 0.145,
+     "dice": 0.25
+    },
+    {
+     "en": "saber",
+     "key": "saber",
+     "count": 488,
+     "consistency": 0.489,
+     "dice": 0.06
+    },
+    {
+     "en": "intent",
+     "key": "intent",
+     "count": 550,
+     "consistency": 0.552,
+     "dice": 0.042
+    },
+    {
+     "en": "blade",
+     "key": "blade",
+     "count": 216,
+     "consistency": 0.217,
+     "dice": 0.022
+    }
+   ]
+  },
+  "剑气": {
+   "category": "energy",
+   "n_segments": 11265,
+   "n_books": 92,
+   "top": [
+    {
+     "en": "Sword Qi",
+     "key": "sword qi",
+     "count": 6844,
+     "consistency": 0.608,
+     "dice": 0.712
+    },
+    {
+     "en": "sword energy",
+     "key": "sword energy",
+     "count": 1329,
+     "consistency": 0.118,
+     "dice": 0.204
+    },
+    {
+     "en": "sword",
+     "key": "sword",
+     "count": 10339,
+     "consistency": 0.918,
+     "dice": 0.135
+    },
+    {
+     "en": "Qi",
+     "key": "qi",
+     "count": 7160,
+     "consistency": 0.636,
+     "dice": 0.113
+    },
+    {
+     "en": "energy",
+     "key": "energy",
+     "count": 1722,
+     "consistency": 0.153,
+     "dice": 0.038
+    }
+   ]
+  },
+  "威压": {
+   "category": "energy",
+   "n_segments": 6235,
+   "n_books": 88,
+   "top": [
+    {
+     "en": "pressure",
+     "key": "pressure",
+     "count": 2913,
+     "consistency": 0.467,
+     "dice": 0.266
+    },
+    {
+     "en": "oppressive might",
+     "key": "oppressive might",
+     "count": 780,
+     "consistency": 0.125,
+     "dice": 0.219
+    },
+    {
+     "en": "oppressive",
+     "key": "oppressive",
+     "count": 886,
+     "consistency": 0.142,
+     "dice": 0.212
+    },
+    {
+     "en": "might",
+     "key": "might",
+     "count": 1253,
+     "consistency": 0.201,
+     "dice": 0.036
+    },
+    {
+     "en": "aura",
+     "key": "aura",
+     "count": 830,
+     "consistency": 0.133,
+     "dice": 0.034
+    }
+   ]
+  },
+  "丹田": {
+   "category": "body",
+   "n_segments": 5488,
+   "n_books": 90,
+   "top": [
+    {
+     "en": "dantian",
+     "key": "dantian",
+     "count": 4414,
+     "consistency": 0.804,
+     "dice": 0.849
+    },
+    {
+     "en": "energy",
+     "key": "energy",
+     "count": 1052,
+     "consistency": 0.192,
+     "dice": 0.025
+    },
+    {
+     "en": "Qi",
+     "key": "qi",
+     "count": 1175,
+     "consistency": 0.214,
+     "dice": 0.019
+    },
+    {
+     "en": "within",
+     "key": "within",
+     "count": 789,
+     "consistency": 0.144,
+     "dice": 0.019
+    },
+    {
+     "en": "inside",
+     "key": "inside",
+     "count": 470,
+     "consistency": 0.086,
+     "dice": 0.016
+    }
+   ]
+  },
+  "经脉": {
+   "category": "body",
+   "n_segments": 5044,
+   "n_books": 91,
+   "top": [
+    {
+     "en": "meridians",
+     "key": "meridians",
+     "count": 3567,
+     "consistency": 0.707,
+     "dice": 0.65
+    },
+    {
+     "en": "meridian",
+     "key": "meridian",
+     "count": 421,
+     "consistency": 0.083,
+     "dice": 0.126
+    },
+    {
+     "en": "energy",
+     "key": "energy",
+     "count": 991,
+     "consistency": 0.196,
+     "dice": 0.024
+    },
+    {
+     "en": "body",
+     "key": "body",
+     "count": 1868,
+     "consistency": 0.37,
+     "dice": 0.022
+    },
+    {
+     "en": "Qi",
+     "key": "qi",
+     "count": 1259,
+     "consistency": 0.25,
+     "dice": 0.021
+    }
+   ]
+  },
+  "穴道": {
+   "category": "body",
+   "n_segments": 601,
+   "n_books": 40,
+   "top": [
+    {
+     "en": "acupoints",
+     "key": "acupoints",
+     "count": 303,
+     "consistency": 0.504,
+     "dice": 0.37
+    },
+    {
+     "en": "acupuncture points",
+     "key": "acupuncture points",
+     "count": 92,
+     "consistency": 0.153,
+     "dice": 0.204
+    },
+    {
+     "en": "acupuncture",
+     "key": "acupuncture",
+     "count": 129,
+     "consistency": 0.215,
+     "dice": 0.183
+    },
+    {
+     "en": "acupoint",
+     "key": "acupoint",
+     "count": 97,
+     "consistency": 0.161,
+     "dice": 0.165
+    },
+    {
+     "en": "zhenqi",
+     "key": "zhenqi",
+     "count": 55,
+     "consistency": 0.092,
+     "dice": 0.059
+    }
+   ]
+  },
+  "穴位": {
+   "category": "body",
+   "n_segments": 252,
+   "n_books": 59,
+   "top": [
+    {
+     "en": "acupuncture points",
+     "key": "acupuncture points",
+     "count": 59,
+     "consistency": 0.234,
+     "dice": 0.214
+    },
+    {
+     "en": "acupuncture",
+     "key": "acupuncture",
+     "count": 92,
+     "consistency": 0.365,
+     "dice": 0.173
+    },
+    {
+     "en": "acupuncture point",
+     "key": "acupuncture point",
+     "count": 22,
+     "consistency": 0.087,
+     "dice": 0.115
+    },
+    {
+     "en": "acupoints",
+     "key": "acupoints",
+     "count": 69,
+     "consistency": 0.274,
+     "dice": 0.107
+    },
+    {
+     "en": "silver needles",
+     "key": "silver needles",
+     "count": 24,
+     "consistency": 0.095,
+     "dice": 0.075
+    }
+   ]
+  },
+  "识海": {
+   "category": "body",
+   "n_segments": 2457,
+   "n_books": 55,
+   "top": [
+    {
+     "en": "sea of consciousness",
+     "key": "sea of consciousness",
+     "count": 719,
+     "consistency": 0.293,
+     "dice": 0.425
+    },
+    {
+     "en": "psyche ocean",
+     "key": "psyche ocean",
+     "count": 347,
+     "consistency": 0.141,
+     "dice": 0.241
+    },
+    {
+     "en": "Knowledge Sea",
+     "key": "knowledge sea",
+     "count": 297,
+     "consistency": 0.121,
+     "dice": 0.205
+    },
+    {
+     "en": "psyche",
+     "key": "psyche",
+     "count": 359,
+     "consistency": 0.146,
+     "dice": 0.194
+    },
+    {
+     "en": "consciousness",
+     "key": "consciousness",
+     "count": 925,
+     "consistency": 0.376,
+     "dice": 0.168
+    }
+   ]
+  },
+  "气海": {
+   "category": "body",
+   "n_segments": 1312,
+   "n_books": 48,
+   "top": [
+    {
+     "en": "Qi Sea",
+     "key": "qi sea",
+     "count": 541,
+     "consistency": 0.412,
+     "dice": 0.558
+    },
+    {
+     "en": "Sea of Qi",
+     "key": "sea of qi",
+     "count": 280,
+     "consistency": 0.213,
+     "dice": 0.347
+    },
+    {
+     "en": "Qi realm",
+     "key": "qi realm",
+     "count": 209,
+     "consistency": 0.159,
+     "dice": 0.192
+    },
+    {
+     "en": "Sea",
+     "key": "sea",
+     "count": 985,
+     "consistency": 0.751,
+     "dice": 0.047
+    },
+    {
+     "en": "Dantian",
+     "key": "dantian",
+     "count": 134,
+     "consistency": 0.102,
+     "dice": 0.043
+    }
+   ]
+  },
+  "内功": {
+   "category": "martial",
+   "n_segments": 829,
+   "n_books": 37,
+   "top": [
+    {
+     "en": "inner force",
+     "key": "inner force",
+     "count": 286,
+     "consistency": 0.345,
+     "dice": 0.376
+    },
+    {
+     "en": "inner energy cultivation",
+     "key": "inner energy cultivation",
+     "count": 108,
+     "consistency": 0.13,
+     "dice": 0.228
+    },
+    {
+     "en": "energy cultivation",
+     "key": "energy cultivation",
+     "count": 113,
+     "consistency": 0.136,
+     "dice": 0.219
+    },
+    {
+     "en": "inner energy",
+     "key": "inner energy",
+     "count": 167,
+     "consistency": 0.201,
+     "dice": 0.198
+    },
+    {
+     "en": "energy cultivation method",
+     "key": "energy cultivation method",
+     "count": 78,
+     "consistency": 0.094,
+     "dice": 0.17
+    }
+   ]
+  },
+  "内力": {
+   "category": "martial",
+   "n_segments": 2018,
+   "n_books": 53,
+   "top": [
+    {
+     "en": "inner energy",
+     "key": "inner energy",
+     "count": 587,
+     "consistency": 0.291,
+     "dice": 0.408
+    },
+    {
+     "en": "inner force",
+     "key": "inner force",
+     "count": 273,
+     "consistency": 0.135,
+     "dice": 0.202
+    },
+    {
+     "en": "internal energy",
+     "key": "internal energy",
+     "count": 246,
+     "consistency": 0.122,
+     "dice": 0.191
+    },
+    {
+     "en": "inner",
+     "key": "inner",
+     "count": 1283,
+     "consistency": 0.636,
+     "dice": 0.133
+    },
+    {
+     "en": "inner qi",
+     "key": "inner qi",
+     "count": 229,
+     "consistency": 0.113,
+     "dice": 0.127
+    }
+   ]
+  },
+  "武功": {
+   "category": "martial",
+   "n_segments": 3055,
+   "n_books": 61,
+   "top": [
+    {
+     "en": "martial arts",
+     "key": "martial arts",
+     "count": 1794,
+     "consistency": 0.587,
+     "dice": 0.177
+    },
+    {
+     "en": "arts",
+     "key": "arts",
+     "count": 1816,
+     "consistency": 0.594,
+     "dice": 0.122
+    },
+    {
+     "en": "martial art",
+     "key": "martial art",
+     "count": 283,
+     "consistency": 0.093,
+     "dice": 0.09
+    },
+    {
+     "en": "martial",
+     "key": "martial",
+     "count": 2157,
+     "consistency": 0.706,
+     "dice": 0.044
+    },
+    {
+     "en": "art",
+     "key": "art",
+     "count": 335,
+     "consistency": 0.11,
+     "dice": 0.03
+    }
+   ]
+  },
+  "武技": {
+   "category": "martial",
+   "n_segments": 6084,
+   "n_books": 58,
+   "top": [
+    {
+     "en": "martial skill",
+     "key": "martial skill",
+     "count": 1700,
+     "consistency": 0.279,
+     "dice": 0.415
+    },
+    {
+     "en": "martial skills",
+     "key": "martial skills",
+     "count": 1124,
+     "consistency": 0.185,
+     "dice": 0.295
+    },
+    {
+     "en": "Taboo Martial",
+     "key": "taboo martial",
+     "count": 642,
+     "consistency": 0.106,
+     "dice": 0.19
+    },
+    {
+     "en": "Taboo",
+     "key": "taboo",
+     "count": 757,
+     "consistency": 0.124,
+     "dice": 0.187
+    },
+    {
+     "en": "skill",
+     "key": "skill",
+     "count": 1969,
+     "consistency": 0.324,
+     "dice": 0.184
+    }
+   ]
+  },
+  "轻功": {
+   "category": "martial",
+   "n_segments": 1133,
+   "n_books": 42,
+   "top": [
+    {
+     "en": "Light-body",
+     "key": "light-body",
+     "count": 222,
+     "consistency": 0.196,
+     "dice": 0.321
+    },
+    {
+     "en": "Light-body Technique",
+     "key": "light-body technique",
+     "count": 209,
+     "consistency": 0.184,
+     "dice": 0.308
+    },
+    {
+     "en": "Lightness",
+     "key": "lightness",
+     "count": 139,
+     "consistency": 0.123,
+     "dice": 0.208
+    },
+    {
+     "en": "qinggong",
+     "key": "qinggong",
+     "count": 123,
+     "consistency": 0.109,
+     "dice": 0.191
+    },
+    {
+     "en": "Lightness Skill",
+     "key": "lightness skill",
+     "count": 105,
+     "consistency": 0.093,
+     "dice": 0.168
+    }
+   ]
+  },
+  "身法": {
+   "category": "martial",
+   "n_segments": 4643,
+   "n_books": 91,
+   "top": [
+    {
+     "en": "movement technique",
+     "key": "movement technique",
+     "count": 774,
+     "consistency": 0.167,
+     "dice": 0.272
+    },
+    {
+     "en": "movement",
+     "key": "movement",
+     "count": 1747,
+     "consistency": 0.376,
+     "dice": 0.248
+    },
+    {
+     "en": "technique",
+     "key": "technique",
+     "count": 1185,
+     "consistency": 0.255,
+     "dice": 0.048
+    },
+    {
+     "en": "skill",
+     "key": "skill",
+     "count": 395,
+     "consistency": 0.085,
+     "dice": 0.04
+    },
+    {
+     "en": "techniques",
+     "key": "techniques",
+     "count": 486,
+     "consistency": 0.105,
+     "dice": 0.038
+    }
+   ]
+  },
+  "功法": {
+   "category": "martial",
+   "n_segments": 17690,
+   "n_books": 92,
+   "top": [
+    {
+     "en": "cultivation technique",
+     "key": "cultivation technique",
+     "count": 3018,
+     "consistency": 0.171,
+     "dice": 0.279
+    },
+    {
+     "en": "technique",
+     "key": "technique",
+     "count": 6410,
+     "consistency": 0.362,
+     "dice": 0.204
+    },
+    {
+     "en": "techniques",
+     "key": "techniques",
+     "count": 3843,
+     "consistency": 0.217,
+     "dice": 0.2
+    },
+    {
+     "en": "cultivation techniques",
+     "key": "cultivation techniques",
+     "count": 1498,
+     "consistency": 0.085,
+     "dice": 0.153
+    },
+    {
+     "en": "cultivation",
+     "key": "cultivation",
+     "count": 7899,
+     "consistency": 0.447,
+     "dice": 0.147
+    }
+   ]
+  },
+  "心法": {
+   "category": "martial",
+   "n_segments": 1859,
+   "n_books": 73,
+   "top": [
+    {
+     "en": "mental cultivation",
+     "key": "mental cultivation",
+     "count": 356,
+     "consistency": 0.192,
+     "dice": 0.315
+    },
+    {
+     "en": "mental cultivation method",
+     "key": "mental cultivation method",
+     "count": 250,
+     "consistency": 0.134,
+     "dice": 0.235
+    },
+    {
+     "en": "cultivation method",
+     "key": "cultivation method",
+     "count": 453,
+     "consistency": 0.244,
+     "dice": 0.196
+    },
+    {
+     "en": "heart technique",
+     "key": "heart technique",
+     "count": 171,
+     "consistency": 0.092,
+     "dice": 0.167
+    },
+    {
+     "en": "mental",
+     "key": "mental",
+     "count": 373,
+     "consistency": 0.201,
+     "dice": 0.083
+    }
+   ]
+  },
+  "秘籍": {
+   "category": "martial",
+   "n_segments": 1614,
+   "n_books": 67,
+   "top": [
+    {
+     "en": "manuals",
+     "key": "manuals",
+     "count": 365,
+     "consistency": 0.226,
+     "dice": 0.274
+    },
+    {
+     "en": "manual",
+     "key": "manual",
+     "count": 383,
+     "consistency": 0.237,
+     "dice": 0.18
+    },
+    {
+     "en": "books",
+     "key": "books",
+     "count": 160,
+     "consistency": 0.099,
+     "dice": 0.05
+    },
+    {
+     "en": "book",
+     "key": "book",
+     "count": 153,
+     "consistency": 0.095,
+     "dice": 0.028
+    },
+    {
+     "en": "secret",
+     "key": "secret",
+     "count": 351,
+     "consistency": 0.217,
+     "dice": 0.025
+    }
+   ]
+  },
+  "神通": {
+   "category": "martial",
+   "n_segments": 15878,
+   "n_books": 89,
+   "top": [
+    {
+     "en": "divine arts",
+     "key": "divine arts",
+     "count": 1766,
+     "consistency": 0.111,
+     "dice": 0.198
+    },
+    {
+     "en": "divine ability",
+     "key": "divine ability",
+     "count": 1696,
+     "consistency": 0.107,
+     "dice": 0.191
+    },
+    {
+     "en": "ability",
+     "key": "ability",
+     "count": 2549,
+     "consistency": 0.161,
+     "dice": 0.131
+    },
+    {
+     "en": "divine",
+     "key": "divine",
+     "count": 5793,
+     "consistency": 0.365,
+     "dice": 0.111
+    },
+    {
+     "en": "arts",
+     "key": "arts",
+     "count": 2146,
+     "consistency": 0.135,
+     "dice": 0.101
+    }
+   ]
+  },
+  "仙法": {
+   "category": "martial",
+   "n_segments": 842,
+   "n_books": 43,
+   "top": [
+    {
+     "en": "Immortal Technique",
+     "key": "immortal technique",
+     "count": 259,
+     "consistency": 0.308,
+     "dice": 0.432
+    },
+    {
+     "en": "Immortal Techniques",
+     "key": "immortal techniques",
+     "count": 108,
+     "consistency": 0.128,
+     "dice": 0.222
+    },
+    {
+     "en": "Heavenly Immortal's",
+     "key": "heavenly immortal's",
+     "count": 68,
+     "consistency": 0.081,
+     "dice": 0.144
+    },
+    {
+     "en": "Decree",
+     "key": "decree",
+     "count": 70,
+     "consistency": 0.083,
+     "dice": 0.048
+    },
+    {
+     "en": "Immortal's",
+     "key": "immortal's",
+     "count": 74,
+     "consistency": 0.088,
+     "dice": 0.042
+    }
+   ]
+  },
+  "法术": {
+   "category": "martial",
+   "n_segments": 5180,
+   "n_books": 66,
+   "top": [
+    {
+     "en": "spells",
+     "key": "spells",
+     "count": 1339,
+     "consistency": 0.258,
+     "dice": 0.284
+    },
+    {
+     "en": "spell",
+     "key": "spell",
+     "count": 1682,
+     "consistency": 0.325,
+     "dice": 0.215
+    },
+    {
+     "en": "magic",
+     "key": "magic",
+     "count": 566,
+     "consistency": 0.109,
+     "dice": 0.06
+    },
+    {
+     "en": "magical",
+     "key": "magical",
+     "count": 430,
+     "consistency": 0.083,
+     "dice": 0.051
+    },
+    {
+     "en": "techniques",
+     "key": "techniques",
+     "count": 539,
+     "consistency": 0.104,
+     "dice": 0.042
+    }
+   ]
+  },
+  "术法": {
+   "category": "martial",
+   "n_segments": 1666,
+   "n_books": 49,
+   "top": [
+    {
+     "en": "spells",
+     "key": "spells",
+     "count": 162,
+     "consistency": 0.097,
+     "dice": 0.055
+    },
+    {
+     "en": "Wei Suo",
+     "key": "wei suo",
+     "count": 201,
+     "consistency": 0.121,
+     "dice": 0.05
+    },
+    {
+     "en": "Suo",
+     "key": "suo",
+     "count": 201,
+     "consistency": 0.121,
+     "dice": 0.047
+    },
+    {
+     "en": "techniques",
+     "key": "techniques",
+     "count": 446,
+     "consistency": 0.268,
+     "dice": 0.04
+    },
+    {
+     "en": "spell",
+     "key": "spell",
+     "count": 202,
+     "consistency": 0.121,
+     "dice": 0.033
+    }
+   ]
+  },
+  "杀招": {
+   "category": "martial",
+   "n_segments": 3011,
+   "n_books": 87,
+   "top": [
+    {
+     "en": "killer move",
+     "key": "killer move",
+     "count": 1156,
+     "consistency": 0.384,
+     "dice": 0.529
+    },
+    {
+     "en": "killer",
+     "key": "killer",
+     "count": 1444,
+     "consistency": 0.48,
+     "dice": 0.422
+    },
+    {
+     "en": "immortal killer",
+     "key": "immortal killer",
+     "count": 371,
+     "consistency": 0.123,
+     "dice": 0.218
+    },
+    {
+     "en": "killer moves",
+     "key": "killer moves",
+     "count": 304,
+     "consistency": 0.101,
+     "dice": 0.18
+    },
+    {
+     "en": "immortal killer move",
+     "key": "immortal killer move",
+     "count": 290,
+     "consistency": 0.096,
+     "dice": 0.175
+    }
+   ]
+  },
+  "绝招": {
+   "category": "martial",
+   "n_segments": 764,
+   "n_books": 67,
+   "top": [
+    {
+     "en": "ultimate move",
+     "key": "ultimate move",
+     "count": 62,
+     "consistency": 0.081,
+     "dice": 0.131
+    },
+    {
+     "en": "ace",
+     "key": "ace",
+     "count": 65,
+     "consistency": 0.085,
+     "dice": 0.091
+    },
+    {
+     "en": "ultimate",
+     "key": "ultimate",
+     "count": 160,
+     "consistency": 0.209,
+     "dice": 0.059
+    },
+    {
+     "en": "moves",
+     "key": "moves",
+     "count": 84,
+     "consistency": 0.11,
+     "dice": 0.02
+    },
+    {
+     "en": "skill",
+     "key": "skill",
+     "count": 94,
+     "consistency": 0.123,
+     "dice": 0.012
+    }
+   ]
+  },
+  "招式": {
+   "category": "martial",
+   "n_segments": 3321,
+   "n_books": 92,
+   "top": [
+    {
+     "en": "moves",
+     "key": "moves",
+     "count": 721,
+     "consistency": 0.217,
+     "dice": 0.131
+    },
+    {
+     "en": "techniques",
+     "key": "techniques",
+     "count": 464,
+     "consistency": 0.14,
+     "dice": 0.039
+    },
+    {
+     "en": "move",
+     "key": "move",
+     "count": 605,
+     "consistency": 0.182,
+     "dice": 0.028
+    },
+    {
+     "en": "technique",
+     "key": "technique",
+     "count": 505,
+     "consistency": 0.152,
+     "dice": 0.021
+    },
+    {
+     "en": "attack",
+     "key": "attack",
+     "count": 375,
+     "consistency": 0.113,
+     "dice": 0.014
+    }
+   ]
+  },
+  "剑诀": {
+   "category": "martial",
+   "n_segments": 2021,
+   "n_books": 64,
+   "top": [
+    {
+     "en": "Sword Art",
+     "key": "sword art",
+     "count": 375,
+     "consistency": 0.186,
+     "dice": 0.189
+    },
+    {
+     "en": "Sword Technique",
+     "key": "sword technique",
+     "count": 360,
+     "consistency": 0.178,
+     "dice": 0.114
+    },
+    {
+     "en": "Art",
+     "key": "art",
+     "count": 478,
+     "consistency": 0.237,
+     "dice": 0.044
+    },
+    {
+     "en": "sword",
+     "key": "sword",
+     "count": 1734,
+     "consistency": 0.858,
+     "dice": 0.024
+    },
+    {
+     "en": "technique",
+     "key": "technique",
+     "count": 535,
+     "consistency": 0.265,
+     "dice": 0.023
+    }
+   ]
+  },
+  "灵石": {
+   "category": "items",
+   "n_segments": 10940,
+   "n_books": 67,
+   "top": [
+    {
+     "en": "stones",
+     "key": "stones",
+     "count": 7923,
+     "consistency": 0.724,
+     "dice": 0.542
+    },
+    {
+     "en": "spirit stones",
+     "key": "spirit stones",
+     "count": 4178,
+     "consistency": 0.382,
+     "dice": 0.513
+    },
+    {
+     "en": "Spiritual Stones",
+     "key": "spiritual stones",
+     "count": 2739,
+     "consistency": 0.25,
+     "dice": 0.391
+    },
+    {
+     "en": "spirit stone",
+     "key": "spirit stone",
+     "count": 1188,
+     "consistency": 0.109,
+     "dice": 0.192
+    },
+    {
+     "en": "Spiritual",
+     "key": "spiritual",
+     "count": 3501,
+     "consistency": 0.32,
+     "dice": 0.107
+    }
+   ]
+  },
+  "下品灵石": {
+   "category": "items",
+   "n_segments": 1259,
+   "n_books": 21,
+   "top": [
+    {
+     "en": "Low Quality Spiritual",
+     "key": "low quality spiritual",
+     "count": 279,
+     "consistency": 0.222,
+     "dice": 0.355
+    },
+    {
+     "en": "Quality Spiritual",
+     "key": "quality spiritual",
+     "count": 282,
+     "consistency": 0.224,
+     "dice": 0.336
+    },
+    {
+     "en": "Low Quality",
+     "key": "low quality",
+     "count": 301,
+     "consistency": 0.239,
+     "dice": 0.334
+    },
+    {
+     "en": "Quality Spiritual Stones",
+     "key": "quality spiritual stones",
+     "count": 262,
+     "consistency": 0.208,
+     "dice": 0.33
+    },
+    {
+     "en": "Spiritual Stones",
+     "key": "spiritual stones",
+     "count": 651,
+     "consistency": 0.517,
+     "dice": 0.301
+    }
+   ]
+  },
+  "中品灵石": {
+   "category": "items",
+   "n_segments": 781,
+   "n_books": 19,
+   "top": [
+    {
+     "en": "middle-tier spirit",
+     "key": "middle-tier spirit",
+     "count": 170,
+     "consistency": 0.218,
+     "dice": 0.338
+    },
+    {
+     "en": "middle-tier",
+     "key": "middle-tier",
+     "count": 170,
+     "consistency": 0.218,
+     "dice": 0.317
+    },
+    {
+     "en": "Medium Spiritual",
+     "key": "medium spiritual",
+     "count": 148,
+     "consistency": 0.19,
+     "dice": 0.315
+    },
+    {
+     "en": "Medium Spiritual Stones",
+     "key": "medium spiritual stones",
+     "count": 147,
+     "consistency": 0.188,
+     "dice": 0.314
+    },
+    {
+     "en": "middle-tier spirit stones",
+     "key": "middle-tier spirit stones",
+     "count": 125,
+     "consistency": 0.16,
+     "dice": 0.265
+    }
+   ]
+  },
+  "上品灵石": {
+   "category": "items",
+   "n_segments": 674,
+   "n_books": 20,
+   "top": [
+    {
+     "en": "high-tier spirit",
+     "key": "high-tier spirit",
+     "count": 154,
+     "consistency": 0.228,
+     "dice": 0.344
+    },
+    {
+     "en": "Upper Spiritual Stones",
+     "key": "upper spiritual stones",
+     "count": 90,
+     "consistency": 0.134,
+     "dice": 0.235
+    },
+    {
+     "en": "Upper Spiritual",
+     "key": "upper spiritual",
+     "count": 90,
+     "consistency": 0.134,
+     "dice": 0.233
+    },
+    {
+     "en": "high-tier spirit stones",
+     "key": "high-tier spirit stones",
+     "count": 90,
+     "consistency": 0.134,
+     "dice": 0.224
+    },
+    {
+     "en": "high-tier",
+     "key": "high-tier",
+     "count": 154,
+     "consistency": 0.228,
+     "dice": 0.212
+    }
+   ]
+  },
+  "极品灵石": {
+   "category": "items",
+   "n_segments": 338,
+   "n_books": 13,
+   "top": [
+    {
+     "en": "quality Spirit",
+     "key": "quality spirit",
+     "count": 86,
+     "consistency": 0.254,
+     "dice": 0.348
+    },
+    {
+     "en": "quality Spirit Stones",
+     "key": "quality spirit stones",
+     "count": 70,
+     "consistency": 0.207,
+     "dice": 0.329
+    },
+    {
+     "en": "best-grade Spirit",
+     "key": "best-grade spirit",
+     "count": 58,
+     "consistency": 0.172,
+     "dice": 0.285
+    },
+    {
+     "en": "best-grade",
+     "key": "best-grade",
+     "count": 58,
+     "consistency": 0.172,
+     "dice": 0.284
+    },
+    {
+     "en": "best-grade Spirit Stones",
+     "key": "best-grade spirit stones",
+     "count": 56,
+     "consistency": 0.166,
+     "dice": 0.277
+    }
+   ]
+  },
+  "元石": {
+   "category": "items",
+   "n_segments": 2938,
+   "n_books": 24,
+   "top": [
+    {
+     "en": "primeval stones",
+     "key": "primeval stones",
+     "count": 762,
+     "consistency": 0.259,
+     "dice": 0.402
+    },
+    {
+     "en": "primeval",
+     "key": "primeval",
+     "count": 852,
+     "consistency": 0.29,
+     "dice": 0.266
+    },
+    {
+     "en": "stones",
+     "key": "stones",
+     "count": 2432,
+     "consistency": 0.828,
+     "dice": 0.229
+    },
+    {
+     "en": "vitality stones",
+     "key": "vitality stones",
+     "count": 337,
+     "consistency": 0.115,
+     "dice": 0.204
+    },
+    {
+     "en": "essence stones",
+     "key": "essence stones",
+     "count": 325,
+     "consistency": 0.111,
+     "dice": 0.196
+    }
+   ]
+  },
+  "仙石": {
+   "category": "items",
+   "n_segments": 622,
+   "n_books": 18,
+   "top": [
+    {
+     "en": "Immortal Stone",
+     "key": "immortal stone",
+     "count": 221,
+     "consistency": 0.355,
+     "dice": 0.519
+    },
+    {
+     "en": "immortal stones",
+     "key": "immortal stones",
+     "count": 198,
+     "consistency": 0.318,
+     "dice": 0.469
+    },
+    {
+     "en": "Flying Immortal stone",
+     "key": "flying immortal stone",
+     "count": 59,
+     "consistency": 0.095,
+     "dice": 0.173
+    },
+    {
+     "en": "Flying Immortal",
+     "key": "flying immortal",
+     "count": 63,
+     "consistency": 0.101,
+     "dice": 0.17
+    },
+    {
+     "en": "energy stones",
+     "key": "energy stones",
+     "count": 61,
+     "consistency": 0.098,
+     "dice": 0.111
+    }
+   ]
+  },
+  "储物袋": {
+   "category": "items",
+   "n_segments": 2097,
+   "n_books": 34,
+   "top": [
+    {
+     "en": "storage bag",
+     "key": "storage bag",
+     "count": 559,
+     "consistency": 0.267,
+     "dice": 0.392
+    },
+    {
+     "en": "bag of holding",
+     "key": "bag of holding",
+     "count": 514,
+     "consistency": 0.245,
+     "dice": 0.377
+    },
+    {
+     "en": "bag",
+     "key": "bag",
+     "count": 1162,
+     "consistency": 0.554,
+     "dice": 0.328
+    },
+    {
+     "en": "storage",
+     "key": "storage",
+     "count": 1181,
+     "consistency": 0.563,
+     "dice": 0.284
+    },
+    {
+     "en": "storage pouch",
+     "key": "storage pouch",
+     "count": 329,
+     "consistency": 0.157,
+     "dice": 0.262
+    }
+   ]
+  },
+  "储物戒": {
+   "category": "items",
+   "n_segments": 1892,
+   "n_books": 37,
+   "top": [
+    {
+     "en": "storage ring",
+     "key": "storage ring",
+     "count": 1251,
+     "consistency": 0.661,
+     "dice": 0.635
+    },
+    {
+     "en": "storage",
+     "key": "storage",
+     "count": 1632,
+     "consistency": 0.863,
+     "dice": 0.403
+    },
+    {
+     "en": "storage rings",
+     "key": "storage rings",
+     "count": 398,
+     "consistency": 0.21,
+     "dice": 0.328
+    },
+    {
+     "en": "rings",
+     "key": "rings",
+     "count": 444,
+     "consistency": 0.235,
+     "dice": 0.203
+    },
+    {
+     "en": "ring",
+     "key": "ring",
+     "count": 1417,
+     "consistency": 0.749,
+     "dice": 0.179
+    }
+   ]
+  },
+  "空间戒指": {
+   "category": "items",
+   "n_segments": 1659,
+   "n_books": 32,
+   "top": [
+    {
+     "en": "interspatial ring",
+     "key": "interspatial ring",
+     "count": 651,
+     "consistency": 0.392,
+     "dice": 0.538
+    },
+    {
+     "en": "interspatial",
+     "key": "interspatial",
+     "count": 714,
+     "consistency": 0.43,
+     "dice": 0.511
+    },
+    {
+     "en": "spatial ring",
+     "key": "spatial ring",
+     "count": 420,
+     "consistency": 0.253,
+     "dice": 0.276
+    },
+    {
+     "en": "ring",
+     "key": "ring",
+     "count": 1307,
+     "consistency": 0.788,
+     "dice": 0.168
+    },
+    {
+     "en": "Space Ring",
+     "key": "space ring",
+     "count": 176,
+     "consistency": 0.106,
+     "dice": 0.161
+    }
+   ]
+  },
+  "纳戒": {
+   "category": "items",
+   "n_segments": 614,
+   "n_books": 4,
+   "top": [
+    {
+     "en": "Spatial Ring",
+     "key": "spatial ring",
+     "count": 352,
+     "consistency": 0.573,
+     "dice": 0.353
+    },
+    {
+     "en": "mustardseed",
+     "key": "mustardseed",
+     "count": 65,
+     "consistency": 0.106,
+     "dice": 0.191
+    },
+    {
+     "en": "mustardseed ring",
+     "key": "mustardseed ring",
+     "count": 64,
+     "consistency": 0.104,
+     "dice": 0.189
+    },
+    {
+     "en": "Spatial Rings",
+     "key": "spatial rings",
+     "count": 52,
+     "consistency": 0.085,
+     "dice": 0.125
+    },
+    {
+     "en": "Ownership",
+     "key": "ownership",
+     "count": 51,
+     "consistency": 0.083,
+     "dice": 0.104
+    }
+   ]
+  },
+  "乾坤袋": {
+   "category": "items",
+   "n_segments": 822,
+   "n_books": 16,
+   "top": [
+    {
+     "en": "Cosmos Sack",
+     "key": "cosmos sack",
+     "count": 430,
+     "consistency": 0.523,
+     "dice": 0.663
+    },
+    {
+     "en": "Sack",
+     "key": "sack",
+     "count": 436,
+     "consistency": 0.53,
+     "dice": 0.427
+    },
+    {
+     "en": "Cosmos",
+     "key": "cosmos",
+     "count": 524,
+     "consistency": 0.637,
+     "dice": 0.374
+    },
+    {
+     "en": "earth pouch",
+     "key": "earth pouch",
+     "count": 106,
+     "consistency": 0.129,
+     "dice": 0.227
+    },
+    {
+     "en": "Universe Bag",
+     "key": "universe bag",
+     "count": 68,
+     "consistency": 0.083,
+     "dice": 0.152
+    }
+   ]
+  },
+  "法宝": {
+   "category": "items",
+   "n_segments": 12880,
+   "n_books": 81,
+   "top": [
+    {
+     "en": "magic",
+     "key": "magic",
+     "count": 3270,
+     "consistency": 0.254,
+     "dice": 0.246
+    },
+    {
+     "en": "magic treasure",
+     "key": "magic treasure",
+     "count": 1803,
+     "consistency": 0.14,
+     "dice": 0.241
+    },
+    {
+     "en": "magical",
+     "key": "magical",
+     "count": 2511,
+     "consistency": 0.195,
+     "dice": 0.205
+    },
+    {
+     "en": "treasure",
+     "key": "treasure",
+     "count": 4168,
+     "consistency": 0.324,
+     "dice": 0.19
+    },
+    {
+     "en": "treasures",
+     "key": "treasures",
+     "count": 2677,
+     "consistency": 0.208,
+     "dice": 0.166
+    }
+   ]
+  },
+  "法器": {
+   "category": "items",
+   "n_segments": 6981,
+   "n_books": 67,
+   "top": [
+    {
+     "en": "Celestial Device",
+     "key": "celestial device",
+     "count": 748,
+     "consistency": 0.107,
+     "dice": 0.192
+    },
+    {
+     "en": "Device",
+     "key": "device",
+     "count": 797,
+     "consistency": 0.114,
+     "dice": 0.175
+    },
+    {
+     "en": "artifacts",
+     "key": "artifacts",
+     "count": 1069,
+     "consistency": 0.153,
+     "dice": 0.172
+    },
+    {
+     "en": "Pure Yang Celestial",
+     "key": "pure yang celestial",
+     "count": 634,
+     "consistency": 0.091,
+     "dice": 0.165
+    },
+    {
+     "en": "Yang Celestial",
+     "key": "yang celestial",
+     "count": 634,
+     "consistency": 0.091,
+     "dice": 0.165
+    }
+   ]
+  },
+  "灵器": {
+   "category": "items",
+   "n_segments": 4682,
+   "n_books": 48,
+   "top": [
+    {
+     "en": "spirit weapon",
+     "key": "spirit weapon",
+     "count": 541,
+     "consistency": 0.116,
+     "dice": 0.194
+    },
+    {
+     "en": "spirit artifact",
+     "key": "spirit artifact",
+     "count": 533,
+     "consistency": 0.114,
+     "dice": 0.194
+    },
+    {
+     "en": "Spirit Tool",
+     "key": "spirit tool",
+     "count": 454,
+     "consistency": 0.097,
+     "dice": 0.175
+    },
+    {
+     "en": "Tool",
+     "key": "tool",
+     "count": 529,
+     "consistency": 0.113,
+     "dice": 0.145
+    },
+    {
+     "en": "artifact",
+     "key": "artifact",
+     "count": 746,
+     "consistency": 0.159,
+     "dice": 0.099
+    }
+   ]
+  },
+  "宝器": {
+   "category": "items",
+   "n_segments": 2024,
+   "n_books": 38,
+   "top": [
+    {
+     "en": "Genuine Martial",
+     "key": "genuine martial",
+     "count": 251,
+     "consistency": 0.124,
+     "dice": 0.213
+    },
+    {
+     "en": "Life Treasure",
+     "key": "life treasure",
+     "count": 215,
+     "consistency": 0.106,
+     "dice": 0.186
+    },
+    {
+     "en": "Genuine Martial Arms",
+     "key": "genuine martial arms",
+     "count": 186,
+     "consistency": 0.092,
+     "dice": 0.165
+    },
+    {
+     "en": "Martial Arms",
+     "key": "martial arms",
+     "count": 186,
+     "consistency": 0.092,
+     "dice": 0.165
+    },
+    {
+     "en": "Genuine",
+     "key": "genuine",
+     "count": 261,
+     "consistency": 0.129,
+     "dice": 0.067
+    }
+   ]
+  },
+  "圣器": {
+   "category": "items",
+   "n_segments": 1843,
+   "n_books": 28,
+   "top": [
+    {
+     "en": "saint artifact",
+     "key": "saint artifact",
+     "count": 417,
+     "consistency": 0.226,
+     "dice": 0.362
+    },
+    {
+     "en": "Saint Weapon",
+     "key": "saint weapon",
+     "count": 329,
+     "consistency": 0.179,
+     "dice": 0.294
+    },
+    {
+     "en": "top grade saint",
+     "key": "top grade saint",
+     "count": 179,
+     "consistency": 0.097,
+     "dice": 0.176
+    },
+    {
+     "en": "grade saint",
+     "key": "grade saint",
+     "count": 183,
+     "consistency": 0.099,
+     "dice": 0.174
+    },
+    {
+     "en": "Saint Weapons",
+     "key": "saint weapons",
+     "count": 171,
+     "consistency": 0.093,
+     "dice": 0.168
+    }
+   ]
+  },
+  "仙器": {
+   "category": "items",
+   "n_segments": 3067,
+   "n_books": 32,
+   "top": [
+    {
+     "en": "Fairy Weapon",
+     "key": "fairy weapon",
+     "count": 1039,
+     "consistency": 0.339,
+     "dice": 0.498
+    },
+    {
+     "en": "Immortal Artifact",
+     "key": "immortal artifact",
+     "count": 404,
+     "consistency": 0.132,
+     "dice": 0.227
+    },
+    {
+     "en": "Supreme Fairy",
+     "key": "supreme fairy",
+     "count": 378,
+     "consistency": 0.123,
+     "dice": 0.218
+    },
+    {
+     "en": "Supreme Fairy Weapon",
+     "key": "supreme fairy weapon",
+     "count": 350,
+     "consistency": 0.114,
+     "dice": 0.204
+    },
+    {
+     "en": "fairy weapons",
+     "key": "fairy weapons",
+     "count": 304,
+     "consistency": 0.099,
+     "dice": 0.18
+    }
+   ]
+  },
+  "神器": {
+   "category": "items",
+   "n_segments": 2142,
+   "n_books": 69,
+   "top": [
+    {
+     "en": "divine artifact",
+     "key": "divine artifact",
+     "count": 598,
+     "consistency": 0.279,
+     "dice": 0.414
+    },
+    {
+     "en": "Divine Artifacts",
+     "key": "divine artifacts",
+     "count": 303,
+     "consistency": 0.141,
+     "dice": 0.241
+    },
+    {
+     "en": "Heavenly Divine",
+     "key": "heavenly divine",
+     "count": 194,
+     "consistency": 0.091,
+     "dice": 0.134
+    },
+    {
+     "en": "artifact",
+     "key": "artifact",
+     "count": 678,
+     "consistency": 0.317,
+     "dice": 0.109
+    },
+    {
+     "en": "divine weapon",
+     "key": "divine weapon",
+     "count": 205,
+     "consistency": 0.096,
+     "dice": 0.097
+    }
+   ]
+  },
+  "本命法宝": {
+   "category": "items",
+   "n_segments": 166,
+   "n_books": 24,
+   "top": [
+    {
+     "en": "Source Magic",
+     "key": "source magic",
+     "count": 20,
+     "consistency": 0.12,
+     "dice": 0.2
+    },
+    {
+     "en": "Life Source Magic",
+     "key": "life source magic",
+     "count": 20,
+     "consistency": 0.12,
+     "dice": 0.2
+    },
+    {
+     "en": "Life Source",
+     "key": "life source",
+     "count": 21,
+     "consistency": 0.127,
+     "dice": 0.141
+    },
+    {
+     "en": "magic weapons",
+     "key": "magic weapons",
+     "count": 23,
+     "consistency": 0.139,
+     "dice": 0.088
+    },
+    {
+     "en": "natal",
+     "key": "natal",
+     "count": 23,
+     "consistency": 0.139,
+     "dice": 0.084
+    }
+   ]
+  },
+  "飞剑": {
+   "category": "items",
+   "n_segments": 7334,
+   "n_books": 75,
+   "top": [
+    {
+     "en": "flying sword",
+     "key": "flying sword",
+     "count": 3845,
+     "consistency": 0.524,
+     "dice": 0.636
+    },
+    {
+     "en": "flying swords",
+     "key": "flying swords",
+     "count": 1967,
+     "consistency": 0.268,
+     "dice": 0.397
+    },
+    {
+     "en": "flying",
+     "key": "flying",
+     "count": 5885,
+     "consistency": 0.802,
+     "dice": 0.293
+    },
+    {
+     "en": "swords",
+     "key": "swords",
+     "count": 2270,
+     "consistency": 0.31,
+     "dice": 0.188
+    },
+    {
+     "en": "sword",
+     "key": "sword",
+     "count": 4929,
+     "consistency": 0.672,
+     "dice": 0.066
+    }
+   ]
+  },
+  "玉简": {
+   "category": "items",
+   "n_segments": 3786,
+   "n_books": 53,
+   "top": [
+    {
+     "en": "jade slip",
+     "key": "jade slip",
+     "count": 1461,
+     "consistency": 0.386,
+     "dice": 0.523
+    },
+    {
+     "en": "slip",
+     "key": "slip",
+     "count": 1490,
+     "consistency": 0.394,
+     "dice": 0.421
+    },
+    {
+     "en": "jade slips",
+     "key": "jade slips",
+     "count": 426,
+     "consistency": 0.113,
+     "dice": 0.198
+    },
+    {
+     "en": "slips",
+     "key": "slips",
+     "count": 442,
+     "consistency": 0.117,
+     "dice": 0.197
+    },
+    {
+     "en": "jade",
+     "key": "jade",
+     "count": 3258,
+     "consistency": 0.861,
+     "dice": 0.168
+    }
+   ]
+  },
+  "玉佩": {
+   "category": "items",
+   "n_segments": 1460,
+   "n_books": 69,
+   "top": [
+    {
+     "en": "jade pendant",
+     "key": "jade pendant",
+     "count": 732,
+     "consistency": 0.501,
+     "dice": 0.591
+    },
+    {
+     "en": "pendant",
+     "key": "pendant",
+     "count": 831,
+     "consistency": 0.569,
+     "dice": 0.567
+    },
+    {
+     "en": "jade",
+     "key": "jade",
+     "count": 1233,
+     "consistency": 0.845,
+     "dice": 0.068
+    },
+    {
+     "en": "took",
+     "key": "took",
+     "count": 149,
+     "consistency": 0.102,
+     "dice": 0.004
+    },
+    {
+     "en": "After",
+     "key": "after",
+     "count": 136,
+     "consistency": 0.093,
+     "dice": 0.001
+    }
+   ]
+  },
+  "传音符": {
+   "category": "items",
+   "n_segments": 252,
+   "n_books": 18,
+   "top": [
+    {
+     "en": "sound transmitting",
+     "key": "sound transmitting",
+     "count": 99,
+     "consistency": 0.393,
+     "dice": 0.54
+    },
+    {
+     "en": "transmitting talisman",
+     "key": "transmitting talisman",
+     "count": 84,
+     "consistency": 0.333,
+     "dice": 0.49
+    },
+    {
+     "en": "sound transmitting talisman",
+     "key": "sound transmitting talisman",
+     "count": 81,
+     "consistency": 0.321,
+     "dice": 0.476
+    },
+    {
+     "en": "transmission talisman",
+     "key": "transmission talisman",
+     "count": 38,
+     "consistency": 0.151,
+     "dice": 0.229
+    },
+    {
+     "en": "transmitting",
+     "key": "transmitting",
+     "count": 106,
+     "consistency": 0.421,
+     "dice": 0.215
+    }
+   ]
+  },
+  "符箓": {
+   "category": "items",
+   "n_segments": 2600,
+   "n_books": 48,
+   "top": [
+    {
+     "en": "talismans",
+     "key": "talismans",
+     "count": 712,
+     "consistency": 0.274,
+     "dice": 0.227
+    },
+    {
+     "en": "charms",
+     "key": "charms",
+     "count": 332,
+     "consistency": 0.128,
+     "dice": 0.188
+    },
+    {
+     "en": "talisman",
+     "key": "talisman",
+     "count": 865,
+     "consistency": 0.333,
+     "dice": 0.137
+    },
+    {
+     "en": "charm",
+     "key": "charm",
+     "count": 300,
+     "consistency": 0.115,
+     "dice": 0.092
+    },
+    {
+     "en": "magic",
+     "key": "magic",
+     "count": 331,
+     "consistency": 0.127,
+     "dice": 0.041
+    }
+   ]
+  },
+  "符篆": {
+   "category": "items",
+   "n_segments": 686,
+   "n_books": 20,
+   "top": [
+    {
+     "en": "talisman seal",
+     "key": "talisman seal",
+     "count": 61,
+     "consistency": 0.089,
+     "dice": 0.154
+    },
+    {
+     "en": "talismans",
+     "key": "talismans",
+     "count": 153,
+     "consistency": 0.223,
+     "dice": 0.07
+    },
+    {
+     "en": "talisman",
+     "key": "talisman",
+     "count": 248,
+     "consistency": 0.362,
+     "dice": 0.046
+    },
+    {
+     "en": "charm",
+     "key": "charm",
+     "count": 60,
+     "consistency": 0.087,
+     "dice": 0.026
+    },
+    {
+     "en": "seal",
+     "key": "seal",
+     "count": 91,
+     "consistency": 0.133,
+     "dice": 0.012
+    }
+   ]
+  },
+  "丹药": {
+   "category": "items",
+   "n_segments": 16718,
+   "n_books": 94,
+   "top": [
+    {
+     "en": "pills",
+     "key": "pills",
+     "count": 6772,
+     "consistency": 0.405,
+     "dice": 0.428
+    },
+    {
+     "en": "pill",
+     "key": "pill",
+     "count": 6338,
+     "consistency": 0.379,
+     "dice": 0.318
+    },
+    {
+     "en": "medicinal",
+     "key": "medicinal",
+     "count": 4406,
+     "consistency": 0.264,
+     "dice": 0.31
+    },
+    {
+     "en": "medicinal pills",
+     "key": "medicinal pills",
+     "count": 1957,
+     "consistency": 0.117,
+     "dice": 0.207
+    },
+    {
+     "en": "medicinal pill",
+     "key": "medicinal pill",
+     "count": 1510,
+     "consistency": 0.09,
+     "dice": 0.164
+    }
+   ]
+  },
+  "灵药": {
+   "category": "items",
+   "n_segments": 4696,
+   "n_books": 76,
+   "top": [
+    {
+     "en": "medicines",
+     "key": "medicines",
+     "count": 1036,
+     "consistency": 0.221,
+     "dice": 0.268
+    },
+    {
+     "en": "spiritual medicine",
+     "key": "spiritual medicine",
+     "count": 502,
+     "consistency": 0.107,
+     "dice": 0.189
+    },
+    {
+     "en": "herbs",
+     "key": "herbs",
+     "count": 1094,
+     "consistency": 0.233,
+     "dice": 0.185
+    },
+    {
+     "en": "spirit medicine",
+     "key": "spirit medicine",
+     "count": 487,
+     "consistency": 0.104,
+     "dice": 0.185
+    },
+    {
+     "en": "spirit medicines",
+     "key": "spirit medicines",
+     "count": 470,
+     "consistency": 0.1,
+     "dice": 0.179
+    }
+   ]
+  },
+  "灵草": {
+   "category": "items",
+   "n_segments": 1973,
+   "n_books": 67,
+   "top": [
+    {
+     "en": "Spirit Grass",
+     "key": "spirit grass",
+     "count": 337,
+     "consistency": 0.171,
+     "dice": 0.286
+    },
+    {
+     "en": "Grasses",
+     "key": "grasses",
+     "count": 400,
+     "consistency": 0.203,
+     "dice": 0.283
+    },
+    {
+     "en": "Spiritual Grasses",
+     "key": "spiritual grasses",
+     "count": 204,
+     "consistency": 0.103,
+     "dice": 0.185
+    },
+    {
+     "en": "Spirit Grasses",
+     "key": "spirit grasses",
+     "count": 177,
+     "consistency": 0.09,
+     "dice": 0.163
+    },
+    {
+     "en": "spirit herbs",
+     "key": "spirit herbs",
+     "count": 194,
+     "consistency": 0.098,
+     "dice": 0.14
+    }
+   ]
+  },
+  "仙丹": {
+   "category": "items",
+   "n_segments": 797,
+   "n_books": 57,
+   "top": [
+    {
+     "en": "immortal pill",
+     "key": "immortal pill",
+     "count": 140,
+     "consistency": 0.176,
+     "dice": 0.29
+    },
+    {
+     "en": "immortal pills",
+     "key": "immortal pills",
+     "count": 105,
+     "consistency": 0.132,
+     "dice": 0.225
+    },
+    {
+     "en": "Elixir",
+     "key": "elixir",
+     "count": 139,
+     "consistency": 0.174,
+     "dice": 0.051
+    },
+    {
+     "en": "pills",
+     "key": "pills",
+     "count": 226,
+     "consistency": 0.284,
+     "dice": 0.029
+    },
+    {
+     "en": "Pill",
+     "key": "pill",
+     "count": 320,
+     "consistency": 0.402,
+     "dice": 0.027
+    }
+   ]
+  },
+  "丹方": {
+   "category": "items",
+   "n_segments": 1353,
+   "n_books": 65,
+   "top": [
+    {
+     "en": "pill formula",
+     "key": "pill formula",
+     "count": 319,
+     "consistency": 0.236,
+     "dice": 0.369
+    },
+    {
+     "en": "formula",
+     "key": "formula",
+     "count": 427,
+     "consistency": 0.316,
+     "dice": 0.262
+    },
+    {
+     "en": "recipe",
+     "key": "recipe",
+     "count": 285,
+     "consistency": 0.211,
+     "dice": 0.21
+    },
+    {
+     "en": "recipes",
+     "key": "recipes",
+     "count": 164,
+     "consistency": 0.121,
+     "dice": 0.168
+    },
+    {
+     "en": "formulas",
+     "key": "formulas",
+     "count": 115,
+     "consistency": 0.085,
+     "dice": 0.132
+    }
+   ]
+  },
+  "炼丹": {
+   "category": "items",
+   "n_segments": 7967,
+   "n_books": 84,
+   "top": [
+    {
+     "en": "alchemy",
+     "key": "alchemy",
+     "count": 1773,
+     "consistency": 0.223,
+     "dice": 0.243
+    },
+    {
+     "en": "Alchemist",
+     "key": "alchemist",
+     "count": 1132,
+     "consistency": 0.142,
+     "dice": 0.181
+    },
+    {
+     "en": "apothecary",
+     "key": "apothecary",
+     "count": 780,
+     "consistency": 0.098,
+     "dice": 0.156
+    },
+    {
+     "en": "pill",
+     "key": "pill",
+     "count": 2247,
+     "consistency": 0.282,
+     "dice": 0.144
+    },
+    {
+     "en": "pills",
+     "key": "pills",
+     "count": 1501,
+     "consistency": 0.188,
+     "dice": 0.131
+    }
+   ]
+  },
+  "丹炉": {
+   "category": "items",
+   "n_segments": 2497,
+   "n_books": 67,
+   "top": [
+    {
+     "en": "pill furnace",
+     "key": "pill furnace",
+     "count": 733,
+     "consistency": 0.294,
+     "dice": 0.444
+    },
+    {
+     "en": "furnace",
+     "key": "furnace",
+     "count": 1391,
+     "consistency": 0.557,
+     "dice": 0.36
+    },
+    {
+     "en": "furnaces",
+     "key": "furnaces",
+     "count": 276,
+     "consistency": 0.111,
+     "dice": 0.18
+    },
+    {
+     "en": "pill furnaces",
+     "key": "pill furnaces",
+     "count": 210,
+     "consistency": 0.084,
+     "dice": 0.153
+    },
+    {
+     "en": "cauldron",
+     "key": "cauldron",
+     "count": 607,
+     "consistency": 0.243,
+     "dice": 0.123
+    }
+   ]
+  },
+  "药鼎": {
+   "category": "items",
+   "n_segments": 542,
+   "n_books": 27,
+   "top": [
+    {
+     "en": "medicinal cauldron",
+     "key": "medicinal cauldron",
+     "count": 80,
+     "consistency": 0.148,
+     "dice": 0.254
+    },
+    {
+     "en": "medicine cauldron",
+     "key": "medicine cauldron",
+     "count": 51,
+     "consistency": 0.094,
+     "dice": 0.169
+    },
+    {
+     "en": "cauldron",
+     "key": "cauldron",
+     "count": 438,
+     "consistency": 0.808,
+     "dice": 0.111
+    },
+    {
+     "en": "cauldrons",
+     "key": "cauldrons",
+     "count": 47,
+     "consistency": 0.087,
+     "dice": 0.084
+    },
+    {
+     "en": "Ye Yu Xi",
+     "key": "ye yu xi",
+     "count": 78,
+     "consistency": 0.144,
+     "dice": 0.03
+    }
+   ]
+  },
+  "炉鼎": {
+   "category": "items",
+   "n_segments": 731,
+   "n_books": 40,
+   "top": [
+    {
+     "en": "crystal reactor",
+     "key": "crystal reactor",
+     "count": 64,
+     "consistency": 0.088,
+     "dice": 0.144
+    },
+    {
+     "en": "reactor",
+     "key": "reactor",
+     "count": 64,
+     "consistency": 0.088,
+     "dice": 0.138
+    },
+    {
+     "en": "furnace",
+     "key": "furnace",
+     "count": 153,
+     "consistency": 0.209,
+     "dice": 0.051
+    },
+    {
+     "en": "cauldron",
+     "key": "cauldron",
+     "count": 186,
+     "consistency": 0.254,
+     "dice": 0.046
+    },
+    {
+     "en": "crystal",
+     "key": "crystal",
+     "count": 94,
+     "consistency": 0.129,
+     "dice": 0.009
+    }
+   ]
+  },
+  "阵法": {
+   "category": "items",
+   "n_segments": 21528,
+   "n_books": 92,
+   "top": [
+    {
+     "en": "formation",
+     "key": "formation",
+     "count": 12888,
+     "consistency": 0.599,
+     "dice": 0.399
+    },
+    {
+     "en": "array",
+     "key": "array",
+     "count": 6041,
+     "consistency": 0.281,
+     "dice": 0.297
+    },
+    {
+     "en": "formations",
+     "key": "formations",
+     "count": 3527,
+     "consistency": 0.164,
+     "dice": 0.252
+    },
+    {
+     "en": "array formation",
+     "key": "array formation",
+     "count": 2077,
+     "consistency": 0.096,
+     "dice": 0.17
+    },
+    {
+     "en": "spirit formation",
+     "key": "spirit formation",
+     "count": 1928,
+     "consistency": 0.09,
+     "dice": 0.153
+    }
+   ]
+  },
+  "大阵": {
+   "category": "items",
+   "n_segments": 10726,
+   "n_books": 92,
+   "top": [
+    {
+     "en": "grand formation",
+     "key": "grand formation",
+     "count": 1619,
+     "consistency": 0.151,
+     "dice": 0.257
+    },
+    {
+     "en": "formation",
+     "key": "formation",
+     "count": 6282,
+     "consistency": 0.586,
+     "dice": 0.234
+    },
+    {
+     "en": "array",
+     "key": "array",
+     "count": 3421,
+     "consistency": 0.319,
+     "dice": 0.229
+    },
+    {
+     "en": "grand",
+     "key": "grand",
+     "count": 2772,
+     "consistency": 0.258,
+     "dice": 0.141
+    },
+    {
+     "en": "great",
+     "key": "great",
+     "count": 1529,
+     "consistency": 0.143,
+     "dice": 0.024
+    }
+   ]
+  },
+  "禁制": {
+   "category": "items",
+   "n_segments": 5651,
+   "n_books": 76,
+   "top": [
+    {
+     "en": "restrictions",
+     "key": "restrictions",
+     "count": 1208,
+     "consistency": 0.214,
+     "dice": 0.305
+    },
+    {
+     "en": "restriction",
+     "key": "restriction",
+     "count": 970,
+     "consistency": 0.172,
+     "dice": 0.255
+    },
+    {
+     "en": "restrictive",
+     "key": "restrictive",
+     "count": 720,
+     "consistency": 0.127,
+     "dice": 0.216
+    },
+    {
+     "en": "spells",
+     "key": "spells",
+     "count": 473,
+     "consistency": 0.084,
+     "dice": 0.096
+    },
+    {
+     "en": "spell",
+     "key": "spell",
+     "count": 606,
+     "consistency": 0.107,
+     "dice": 0.075
+    }
+   ]
+  },
+  "聚灵阵": {
+   "category": "items",
+   "n_segments": 497,
+   "n_books": 38,
+   "top": [
+    {
+     "en": "Spirit Convergence",
+     "key": "spirit convergence",
+     "count": 130,
+     "consistency": 0.262,
+     "dice": 0.408
+    },
+    {
+     "en": "Spirit Convergence Array",
+     "key": "spirit convergence array",
+     "count": 122,
+     "consistency": 0.245,
+     "dice": 0.39
+    },
+    {
+     "en": "Convergence Array",
+     "key": "convergence array",
+     "count": 122,
+     "consistency": 0.245,
+     "dice": 0.388
+    },
+    {
+     "en": "Spirit Gathering",
+     "key": "spirit gathering",
+     "count": 162,
+     "consistency": 0.326,
+     "dice": 0.366
+    },
+    {
+     "en": "Spirit Gathering Formation",
+     "key": "spirit gathering formation",
+     "count": 108,
+     "consistency": 0.217,
+     "dice": 0.334
+    }
+   ]
+  },
+  "传送阵": {
+   "category": "items",
+   "n_segments": 2463,
+   "n_books": 58,
+   "top": [
+    {
+     "en": "teleportation",
+     "key": "teleportation",
+     "count": 1030,
+     "consistency": 0.418,
+     "dice": 0.336
+    },
+    {
+     "en": "transmission array",
+     "key": "transmission array",
+     "count": 278,
+     "consistency": 0.113,
+     "dice": 0.197
+    },
+    {
+     "en": "teleportation array",
+     "key": "teleportation array",
+     "count": 306,
+     "consistency": 0.124,
+     "dice": 0.196
+    },
+    {
+     "en": "teleportation formation",
+     "key": "teleportation formation",
+     "count": 261,
+     "consistency": 0.106,
+     "dice": 0.168
+    },
+    {
+     "en": "portal",
+     "key": "portal",
+     "count": 261,
+     "consistency": 0.106,
+     "dice": 0.141
+    }
+   ]
+  },
+  "江湖": {
+   "category": "world",
+   "n_segments": 3607,
+   "n_books": 77,
+   "top": [
+    {
+     "en": "Jianghu",
+     "key": "jianghu",
+     "count": 1566,
+     "consistency": 0.434,
+     "dice": 0.577
+    },
+    {
+     "en": "martial world",
+     "key": "martial world",
+     "count": 479,
+     "consistency": 0.133,
+     "dice": 0.203
+    },
+    {
+     "en": "martial arts",
+     "key": "martial arts",
+     "count": 316,
+     "consistency": 0.088,
+     "dice": 0.03
+    },
+    {
+     "en": "arts",
+     "key": "arts",
+     "count": 332,
+     "consistency": 0.092,
+     "dice": 0.022
+    },
+    {
+     "en": "martial",
+     "key": "martial",
+     "count": 1038,
+     "consistency": 0.288,
+     "dice": 0.021
+    }
+   ]
+  },
+  "武林": {
+   "category": "world",
+   "n_segments": 993,
+   "n_books": 39,
+   "top": [
+    {
+     "en": "martial arts world",
+     "key": "martial arts world",
+     "count": 312,
+     "consistency": 0.314,
+     "dice": 0.352
+    },
+    {
+     "en": "arts world",
+     "key": "arts world",
+     "count": 312,
+     "consistency": 0.314,
+     "dice": 0.351
+    },
+    {
+     "en": "martial arts",
+     "key": "martial arts",
+     "count": 598,
+     "consistency": 0.602,
+     "dice": 0.066
+    },
+    {
+     "en": "arts",
+     "key": "arts",
+     "count": 599,
+     "consistency": 0.603,
+     "dice": 0.043
+    },
+    {
+     "en": "Public",
+     "key": "public",
+     "count": 89,
+     "consistency": 0.09,
+     "dice": 0.026
+    }
+   ]
+  },
+  "宗门": {
+   "category": "world",
+   "n_segments": 17908,
+   "n_books": 85,
+   "top": [
+    {
+     "en": "sects",
+     "key": "sects",
+     "count": 5066,
+     "consistency": 0.283,
+     "dice": 0.295
+    },
+    {
+     "en": "sect",
+     "key": "sect",
+     "count": 8809,
+     "consistency": 0.492,
+     "dice": 0.156
+    },
+    {
+     "en": "disciples",
+     "key": "disciples",
+     "count": 2463,
+     "consistency": 0.138,
+     "dice": 0.075
+    },
+    {
+     "en": "great",
+     "key": "great",
+     "count": 2048,
+     "consistency": 0.114,
+     "dice": 0.03
+    },
+    {
+     "en": "martial",
+     "key": "martial",
+     "count": 1485,
+     "consistency": 0.083,
+     "dice": 0.026
+    }
+   ]
+  },
+  "门派": {
+   "category": "world",
+   "n_segments": 6954,
+   "n_books": 94,
+   "top": [
+    {
+     "en": "sects",
+     "key": "sects",
+     "count": 2363,
+     "consistency": 0.34,
+     "dice": 0.202
+    },
+    {
+     "en": "sect",
+     "key": "sect",
+     "count": 3448,
+     "consistency": 0.496,
+     "dice": 0.067
+    },
+    {
+     "en": "disciples",
+     "key": "disciples",
+     "count": 846,
+     "consistency": 0.122,
+     "dice": 0.031
+    },
+    {
+     "en": "many",
+     "key": "many",
+     "count": 791,
+     "consistency": 0.114,
+     "dice": 0.013
+    },
+    {
+     "en": "cultivation",
+     "key": "cultivation",
+     "count": 607,
+     "consistency": 0.087,
+     "dice": 0.013
+    }
+   ]
+  },
+  "外门": {
+   "category": "world",
+   "n_segments": 3733,
+   "n_books": 75,
+   "top": [
+    {
+     "en": "outer",
+     "key": "outer",
+     "count": 2948,
+     "consistency": 0.79,
+     "dice": 0.467
+    },
+    {
+     "en": "outer sect",
+     "key": "outer sect",
+     "count": 891,
+     "consistency": 0.239,
+     "dice": 0.331
+    },
+    {
+     "en": "outer court",
+     "key": "outer court",
+     "count": 799,
+     "consistency": 0.214,
+     "dice": 0.33
+    },
+    {
+     "en": "outer disciples",
+     "key": "outer disciples",
+     "count": 396,
+     "consistency": 0.106,
+     "dice": 0.185
+    },
+    {
+     "en": "Outer Sect disciples",
+     "key": "outer sect disciples",
+     "count": 381,
+     "consistency": 0.102,
+     "dice": 0.178
+    }
+   ]
+  },
+  "内门": {
+   "category": "world",
+   "n_segments": 4153,
+   "n_books": 69,
+   "top": [
+    {
+     "en": "inner",
+     "key": "inner",
+     "count": 3273,
+     "consistency": 0.788,
+     "dice": 0.305
+    },
+    {
+     "en": "inner sect",
+     "key": "inner sect",
+     "count": 915,
+     "consistency": 0.22,
+     "dice": 0.3
+    },
+    {
+     "en": "inner court",
+     "key": "inner court",
+     "count": 741,
+     "consistency": 0.178,
+     "dice": 0.292
+    },
+    {
+     "en": "inner disciples",
+     "key": "inner disciples",
+     "count": 566,
+     "consistency": 0.136,
+     "dice": 0.23
+    },
+    {
+     "en": "inner disciple",
+     "key": "inner disciple",
+     "count": 373,
+     "consistency": 0.09,
+     "dice": 0.158
+    }
+   ]
+  },
+  "核心弟子": {
+   "category": "world",
+   "n_segments": 1354,
+   "n_books": 51,
+   "top": [
+    {
+     "en": "core disciples",
+     "key": "core disciples",
+     "count": 671,
+     "consistency": 0.496,
+     "dice": 0.534
+    },
+    {
+     "en": "core disciple",
+     "key": "core disciple",
+     "count": 494,
+     "consistency": 0.365,
+     "dice": 0.448
+    },
+    {
+     "en": "core",
+     "key": "core",
+     "count": 1186,
+     "consistency": 0.876,
+     "dice": 0.1
+    },
+    {
+     "en": "disciple",
+     "key": "disciple",
+     "count": 584,
+     "consistency": 0.431,
+     "dice": 0.034
+    },
+    {
+     "en": "disciples",
+     "key": "disciples",
+     "count": 791,
+     "consistency": 0.584,
+     "dice": 0.032
+    }
+   ]
+  },
+  "亲传弟子": {
+   "category": "world",
+   "n_segments": 1585,
+   "n_books": 68,
+   "top": [
+    {
+     "en": "direct disciple",
+     "key": "direct disciple",
+     "count": 503,
+     "consistency": 0.317,
+     "dice": 0.385
+    },
+    {
+     "en": "personal disciple",
+     "key": "personal disciple",
+     "count": 286,
+     "consistency": 0.18,
+     "dice": 0.271
+    },
+    {
+     "en": "direct disciples",
+     "key": "direct disciples",
+     "count": 278,
+     "consistency": 0.175,
+     "dice": 0.257
+    },
+    {
+     "en": "direct",
+     "key": "direct",
+     "count": 780,
+     "consistency": 0.492,
+     "dice": 0.225
+    },
+    {
+     "en": "Emperor's direct",
+     "key": "emperor's direct",
+     "count": 159,
+     "consistency": 0.1,
+     "dice": 0.181
+    }
+   ]
+  },
+  "记名弟子": {
+   "category": "world",
+   "n_segments": 351,
+   "n_books": 41,
+   "top": [
+    {
+     "en": "honorary",
+     "key": "honorary",
+     "count": 77,
+     "consistency": 0.219,
+     "dice": 0.256
+    },
+    {
+     "en": "in-name",
+     "key": "in-name",
+     "count": 53,
+     "consistency": 0.151,
+     "dice": 0.252
+    },
+    {
+     "en": "in-name disciple",
+     "key": "in-name disciple",
+     "count": 44,
+     "consistency": 0.125,
+     "dice": 0.218
+    },
+    {
+     "en": "honorary disciple",
+     "key": "honorary disciple",
+     "count": 41,
+     "consistency": 0.117,
+     "dice": 0.208
+    },
+    {
+     "en": "honorary disciples",
+     "key": "honorary disciples",
+     "count": 37,
+     "consistency": 0.105,
+     "dice": 0.189
+    }
+   ]
+  },
+  "正道": {
+   "category": "world",
+   "n_segments": 1475,
+   "n_books": 81,
+   "top": [
+    {
+     "en": "righteous path",
+     "key": "righteous path",
+     "count": 276,
+     "consistency": 0.187,
+     "dice": 0.301
+    },
+    {
+     "en": "righteous",
+     "key": "righteous",
+     "count": 559,
+     "consistency": 0.379,
+     "dice": 0.3
+    },
+    {
+     "en": "orthodox",
+     "key": "orthodox",
+     "count": 272,
+     "consistency": 0.184,
+     "dice": 0.252
+    },
+    {
+     "en": "path",
+     "key": "path",
+     "count": 451,
+     "consistency": 0.306,
+     "dice": 0.034
+    },
+    {
+     "en": "sects",
+     "key": "sects",
+     "count": 207,
+     "consistency": 0.14,
+     "dice": 0.023
+    }
+   ]
+  },
+  "魔道": {
+   "category": "world",
+   "n_segments": 2910,
+   "n_books": 64,
+   "top": [
+    {
+     "en": "demonic path",
+     "key": "demonic path",
+     "count": 455,
+     "consistency": 0.156,
+     "dice": 0.261
+    },
+    {
+     "en": "devil path",
+     "key": "devil path",
+     "count": 246,
+     "consistency": 0.085,
+     "dice": 0.15
+    },
+    {
+     "en": "demonic",
+     "key": "demonic",
+     "count": 1163,
+     "consistency": 0.4,
+     "dice": 0.073
+    },
+    {
+     "en": "path",
+     "key": "path",
+     "count": 827,
+     "consistency": 0.284,
+     "dice": 0.059
+    },
+    {
+     "en": "devil",
+     "key": "devil",
+     "count": 756,
+     "consistency": 0.26,
+     "dice": 0.047
+    }
+   ]
+  },
+  "邪道": {
+   "category": "world",
+   "n_segments": 1079,
+   "n_books": 66,
+   "top": [
+    {
+     "en": "Evil Warriors",
+     "key": "evil warriors",
+     "count": 164,
+     "consistency": 0.152,
+     "dice": 0.262
+    },
+    {
+     "en": "unorthodox",
+     "key": "unorthodox",
+     "count": 95,
+     "consistency": 0.088,
+     "dice": 0.135
+    },
+    {
+     "en": "evil",
+     "key": "evil",
+     "count": 595,
+     "consistency": 0.551,
+     "dice": 0.046
+    },
+    {
+     "en": "Warriors",
+     "key": "warriors",
+     "count": 178,
+     "consistency": 0.165,
+     "dice": 0.031
+    },
+    {
+     "en": "Zhang Ruochen",
+     "key": "zhang ruochen",
+     "count": 118,
+     "consistency": 0.109,
+     "dice": 0.012
+    }
+   ]
+  },
+  "魔修": {
+   "category": "world",
+   "n_segments": 1098,
+   "n_books": 44,
+   "top": [
+    {
+     "en": "devil cultivators",
+     "key": "devil cultivators",
+     "count": 252,
+     "consistency": 0.23,
+     "dice": 0.346
+    },
+    {
+     "en": "Devil Cultivator",
+     "key": "devil cultivator",
+     "count": 316,
+     "consistency": 0.288,
+     "dice": 0.308
+    },
+    {
+     "en": "Devil",
+     "key": "devil",
+     "count": 697,
+     "consistency": 0.635,
+     "dice": 0.046
+    },
+    {
+     "en": "Cultivator",
+     "key": "cultivator",
+     "count": 437,
+     "consistency": 0.398,
+     "dice": 0.025
+    },
+    {
+     "en": "cultivators",
+     "key": "cultivators",
+     "count": 401,
+     "consistency": 0.365,
+     "dice": 0.017
+    }
+   ]
+  },
+  "妖修": {
+   "category": "world",
+   "n_segments": 436,
+   "n_books": 30,
+   "top": [
+    {
+     "en": "Yao cultivators",
+     "key": "yao cultivators",
+     "count": 90,
+     "consistency": 0.206,
+     "dice": 0.329
+    },
+    {
+     "en": "demon cultivators",
+     "key": "demon cultivators",
+     "count": 81,
+     "consistency": 0.186,
+     "dice": 0.291
+    },
+    {
+     "en": "Yao",
+     "key": "yao",
+     "count": 136,
+     "consistency": 0.312,
+     "dice": 0.011
+    },
+    {
+     "en": "cultivators",
+     "key": "cultivators",
+     "count": 209,
+     "consistency": 0.479,
+     "dice": 0.009
+    },
+    {
+     "en": "demons",
+     "key": "demons",
+     "count": 46,
+     "consistency": 0.106,
+     "dice": 0.008
+    }
+   ]
+  },
+  "剑修": {
+   "category": "world",
+   "n_segments": 1444,
+   "n_books": 62,
+   "top": [
+    {
+     "en": "sword cultivator",
+     "key": "sword cultivator",
+     "count": 335,
+     "consistency": 0.232,
+     "dice": 0.357
+    },
+    {
+     "en": "sword cultivators",
+     "key": "sword cultivators",
+     "count": 209,
+     "consistency": 0.145,
+     "dice": 0.241
+    },
+    {
+     "en": "Sword Sect",
+     "key": "sword sect",
+     "count": 131,
+     "consistency": 0.091,
+     "dice": 0.031
+    },
+    {
+     "en": "cultivator",
+     "key": "cultivator",
+     "count": 388,
+     "consistency": 0.269,
+     "dice": 0.022
+    },
+    {
+     "en": "sword",
+     "key": "sword",
+     "count": 1173,
+     "consistency": 0.812,
+     "dice": 0.016
+    }
+   ]
+  },
+  "体修": {
+   "category": "world",
+   "n_segments": 789,
+   "n_books": 66,
+   "top": [
+    {
+     "en": "body refinement cultivation",
+     "key": "body refinement cultivation",
+     "count": 108,
+     "consistency": 0.137,
+     "dice": 0.226
+    },
+    {
+     "en": "refinement cultivation",
+     "key": "refinement cultivation",
+     "count": 109,
+     "consistency": 0.138,
+     "dice": 0.22
+    },
+    {
+     "en": "body refinement",
+     "key": "body refinement",
+     "count": 179,
+     "consistency": 0.227,
+     "dice": 0.192
+    },
+    {
+     "en": "refinement",
+     "key": "refinement",
+     "count": 181,
+     "consistency": 0.229,
+     "dice": 0.053
+    },
+    {
+     "en": "cultivator",
+     "key": "cultivator",
+     "count": 107,
+     "consistency": 0.136,
+     "dice": 0.006
+    }
+   ]
+  },
+  "鬼修": {
+   "category": "world",
+   "n_segments": 367,
+   "n_books": 24,
+   "top": [
+    {
+     "en": "ghost cultivator",
+     "key": "ghost cultivator",
+     "count": 85,
+     "consistency": 0.232,
+     "dice": 0.346
+    },
+    {
+     "en": "ghost cultivators",
+     "key": "ghost cultivators",
+     "count": 93,
+     "consistency": 0.253,
+     "dice": 0.338
+    },
+    {
+     "en": "spectral Cultivators",
+     "key": "spectral cultivators",
+     "count": 59,
+     "consistency": 0.161,
+     "dice": 0.258
+    },
+    {
+     "en": "spectral",
+     "key": "spectral",
+     "count": 94,
+     "consistency": 0.256,
+     "dice": 0.223
+    },
+    {
+     "en": "spectral Cultivator",
+     "key": "spectral cultivator",
+     "count": 33,
+     "consistency": 0.09,
+     "dice": 0.156
+    }
+   ]
+  },
+  "秘境": {
+   "category": "world",
+   "n_segments": 7505,
+   "n_books": 71,
+   "top": [
+    {
+     "en": "mystic realm",
+     "key": "mystic realm",
+     "count": 1813,
+     "consistency": 0.242,
+     "dice": 0.384
+    },
+    {
+     "en": "secret realm",
+     "key": "secret realm",
+     "count": 1385,
+     "consistency": 0.185,
+     "dice": 0.298
+    },
+    {
+     "en": "mystic",
+     "key": "mystic",
+     "count": 2376,
+     "consistency": 0.317,
+     "dice": 0.266
+    },
+    {
+     "en": "secret",
+     "key": "secret",
+     "count": 2750,
+     "consistency": 0.366,
+     "dice": 0.162
+    },
+    {
+     "en": "realms",
+     "key": "realms",
+     "count": 789,
+     "consistency": 0.105,
+     "dice": 0.089
+    }
+   ]
+  },
+  "福地": {
+   "category": "world",
+   "n_segments": 2685,
+   "n_books": 62,
+   "top": [
+    {
+     "en": "blessed land",
+     "key": "blessed land",
+     "count": 1713,
+     "consistency": 0.638,
+     "dice": 0.74
+    },
+    {
+     "en": "blessed",
+     "key": "blessed",
+     "count": 2105,
+     "consistency": 0.784,
+     "dice": 0.66
+    },
+    {
+     "en": "Immortal blessed",
+     "key": "immortal blessed",
+     "count": 512,
+     "consistency": 0.191,
+     "dice": 0.316
+    },
+    {
+     "en": "Hu Immortal blessed",
+     "key": "hu immortal blessed",
+     "count": 495,
+     "consistency": 0.184,
+     "dice": 0.307
+    },
+    {
+     "en": "Immortal blessed land",
+     "key": "immortal blessed land",
+     "count": 492,
+     "consistency": 0.183,
+     "dice": 0.306
+    }
+   ]
+  },
+  "洞天": {
+   "category": "world",
+   "n_segments": 2575,
+   "n_books": 68,
+   "top": [
+    {
+     "en": "heavenly passage",
+     "key": "heavenly passage",
+     "count": 463,
+     "consistency": 0.18,
+     "dice": 0.3
+    },
+    {
+     "en": "heavenly passages",
+     "key": "heavenly passages",
+     "count": 313,
+     "consistency": 0.122,
+     "dice": 0.216
+    },
+    {
+     "en": "passages",
+     "key": "passages",
+     "count": 316,
+     "consistency": 0.123,
+     "dice": 0.194
+    },
+    {
+     "en": "passage",
+     "key": "passage",
+     "count": 479,
+     "consistency": 0.186,
+     "dice": 0.154
+    },
+    {
+     "en": "Paradise",
+     "key": "paradise",
+     "count": 248,
+     "consistency": 0.096,
+     "dice": 0.132
+    }
+   ]
+  },
+  "洞府": {
+   "category": "world",
+   "n_segments": 6824,
+   "n_books": 73,
+   "top": [
+    {
+     "en": "cave",
+     "key": "cave",
+     "count": 4301,
+     "consistency": 0.63,
+     "dice": 0.357
+    },
+    {
+     "en": "abode",
+     "key": "abode",
+     "count": 968,
+     "consistency": 0.142,
+     "dice": 0.22
+    },
+    {
+     "en": "immortal's cave",
+     "key": "immortal's cave",
+     "count": 639,
+     "consistency": 0.094,
+     "dice": 0.169
+    },
+    {
+     "en": "immortal's",
+     "key": "immortal's",
+     "count": 752,
+     "consistency": 0.11,
+     "dice": 0.158
+    },
+    {
+     "en": "inside",
+     "key": "inside",
+     "count": 578,
+     "consistency": 0.085,
+     "dice": 0.02
+    }
+   ]
+  },
+  "禁地": {
+   "category": "world",
+   "n_segments": 2963,
+   "n_books": 88,
+   "top": [
+    {
+     "en": "forbidden",
+     "key": "forbidden",
+     "count": 1661,
+     "consistency": 0.561,
+     "dice": 0.429
+    },
+    {
+     "en": "forbidden area",
+     "key": "forbidden area",
+     "count": 564,
+     "consistency": 0.19,
+     "dice": 0.301
+    },
+    {
+     "en": "forbidden land",
+     "key": "forbidden land",
+     "count": 257,
+     "consistency": 0.087,
+     "dice": 0.149
+    },
+    {
+     "en": "grounds",
+     "key": "grounds",
+     "count": 243,
+     "consistency": 0.082,
+     "dice": 0.076
+    },
+    {
+     "en": "area",
+     "key": "area",
+     "count": 826,
+     "consistency": 0.279,
+     "dice": 0.053
+    }
+   ]
+  },
+  "藏经阁": {
+   "category": "world",
+   "n_segments": 349,
+   "n_books": 28,
+   "top": [
+    {
+     "en": "Depository",
+     "key": "depository",
+     "count": 109,
+     "consistency": 0.312,
+     "dice": 0.411
+    },
+    {
+     "en": "Depository of Buddhist",
+     "key": "depository of buddhist",
+     "count": 43,
+     "consistency": 0.123,
+     "dice": 0.215
+    },
+    {
+     "en": "Scripture Pavilion",
+     "key": "scripture pavilion",
+     "count": 45,
+     "consistency": 0.129,
+     "dice": 0.206
+    },
+    {
+     "en": "Buddhist Scriptures",
+     "key": "buddhist scriptures",
+     "count": 32,
+     "consistency": 0.092,
+     "dice": 0.123
+    },
+    {
+     "en": "Scriptures",
+     "key": "scriptures",
+     "count": 73,
+     "consistency": 0.209,
+     "dice": 0.085
+    }
+   ]
+  },
+  "炼丹房": {
+   "category": "world",
+   "n_segments": 206,
+   "n_books": 27,
+   "top": [
+    {
+     "en": "refining room",
+     "key": "refining room",
+     "count": 54,
+     "consistency": 0.262,
+     "dice": 0.361
+    },
+    {
+     "en": "refinement room",
+     "key": "refinement room",
+     "count": 46,
+     "consistency": 0.223,
+     "dice": 0.319
+    },
+    {
+     "en": "pill refinement room",
+     "key": "pill refinement room",
+     "count": 34,
+     "consistency": 0.165,
+     "dice": 0.273
+    },
+    {
+     "en": "pill refining room",
+     "key": "pill refining room",
+     "count": 25,
+     "consistency": 0.121,
+     "dice": 0.202
+    },
+    {
+     "en": "pill refinement",
+     "key": "pill refinement",
+     "count": 43,
+     "consistency": 0.209,
+     "dice": 0.183
+    }
+   ]
+  },
+  "妖兽": {
+   "category": "creatures",
+   "n_segments": 15402,
+   "n_books": 73,
+   "top": [
+    {
+     "en": "demonic beasts",
+     "key": "demonic beasts",
+     "count": 3732,
+     "consistency": 0.242,
+     "dice": 0.377
+    },
+    {
+     "en": "beasts",
+     "key": "beasts",
+     "count": 7381,
+     "consistency": 0.479,
+     "dice": 0.348
+    },
+    {
+     "en": "demonic",
+     "key": "demonic",
+     "count": 6460,
+     "consistency": 0.419,
+     "dice": 0.291
+    },
+    {
+     "en": "demonic beast",
+     "key": "demonic beast",
+     "count": 2546,
+     "consistency": 0.165,
+     "dice": 0.27
+    },
+    {
+     "en": "beast",
+     "key": "beast",
+     "count": 5671,
+     "consistency": 0.368,
+     "dice": 0.201
+    }
+   ]
+  },
+  "灵兽": {
+   "category": "creatures",
+   "n_segments": 3894,
+   "n_books": 72,
+   "top": [
+    {
+     "en": "spirit beast",
+     "key": "spirit beast",
+     "count": 1423,
+     "consistency": 0.365,
+     "dice": 0.478
+    },
+    {
+     "en": "spirit beasts",
+     "key": "spirit beasts",
+     "count": 1153,
+     "consistency": 0.296,
+     "dice": 0.414
+    },
+    {
+     "en": "beasts",
+     "key": "beasts",
+     "count": 1548,
+     "consistency": 0.398,
+     "dice": 0.1
+    },
+    {
+     "en": "beast",
+     "key": "beast",
+     "count": 2048,
+     "consistency": 0.526,
+     "dice": 0.091
+    },
+    {
+     "en": "spirit",
+     "key": "spirit",
+     "count": 2647,
+     "consistency": 0.68,
+     "dice": 0.043
+    }
+   ]
+  },
+  "凶兽": {
+   "category": "creatures",
+   "n_segments": 5332,
+   "n_books": 80,
+   "top": [
+    {
+     "en": "fierce beasts",
+     "key": "fierce beasts",
+     "count": 642,
+     "consistency": 0.12,
+     "dice": 0.208
+    },
+    {
+     "en": "fierce beast",
+     "key": "fierce beast",
+     "count": 541,
+     "consistency": 0.101,
+     "dice": 0.178
+    },
+    {
+     "en": "ferocious beasts",
+     "key": "ferocious beasts",
+     "count": 537,
+     "consistency": 0.101,
+     "dice": 0.17
+    },
+    {
+     "en": "vicious",
+     "key": "vicious",
+     "count": 941,
+     "consistency": 0.176,
+     "dice": 0.159
+    },
+    {
+     "en": "beasts",
+     "key": "beasts",
+     "count": 2552,
+     "consistency": 0.479,
+     "dice": 0.158
+    }
+   ]
+  },
+  "魔兽": {
+   "category": "creatures",
+   "n_segments": 2345,
+   "n_books": 44,
+   "top": [
+    {
+     "en": "magical beast",
+     "key": "magical beast",
+     "count": 435,
+     "consistency": 0.186,
+     "dice": 0.31
+    },
+    {
+     "en": "magical beasts",
+     "key": "magical beasts",
+     "count": 414,
+     "consistency": 0.177,
+     "dice": 0.297
+    },
+    {
+     "en": "beast crystal",
+     "key": "beast crystal",
+     "count": 220,
+     "consistency": 0.094,
+     "dice": 0.165
+    },
+    {
+     "en": "magical",
+     "key": "magical",
+     "count": 822,
+     "consistency": 0.351,
+     "dice": 0.118
+    },
+    {
+     "en": "demon beast",
+     "key": "demon beast",
+     "count": 237,
+     "consistency": 0.101,
+     "dice": 0.113
+    }
+   ]
+  },
+  "神兽": {
+   "category": "creatures",
+   "n_segments": 2905,
+   "n_books": 66,
+   "top": [
+    {
+     "en": "divine beast",
+     "key": "divine beast",
+     "count": 917,
+     "consistency": 0.316,
+     "dice": 0.442
+    },
+    {
+     "en": "God Beast",
+     "key": "god beast",
+     "count": 518,
+     "consistency": 0.178,
+     "dice": 0.298
+    },
+    {
+     "en": "divine beasts",
+     "key": "divine beasts",
+     "count": 423,
+     "consistency": 0.146,
+     "dice": 0.233
+    },
+    {
+     "en": "Beast",
+     "key": "beast",
+     "count": 1862,
+     "consistency": 0.641,
+     "dice": 0.085
+    },
+    {
+     "en": "godly",
+     "key": "godly",
+     "count": 243,
+     "consistency": 0.084,
+     "dice": 0.064
+    }
+   ]
+  },
+  "妖丹": {
+   "category": "creatures",
+   "n_segments": 1243,
+   "n_books": 33,
+   "top": [
+    {
+     "en": "demonic pill",
+     "key": "demonic pill",
+     "count": 216,
+     "consistency": 0.174,
+     "dice": 0.282
+    },
+    {
+     "en": "Yao Core",
+     "key": "yao core",
+     "count": 132,
+     "consistency": 0.106,
+     "dice": 0.191
+    },
+    {
+     "en": "Yao Cores",
+     "key": "yao cores",
+     "count": 121,
+     "consistency": 0.097,
+     "dice": 0.176
+    },
+    {
+     "en": "Cores",
+     "key": "cores",
+     "count": 212,
+     "consistency": 0.171,
+     "dice": 0.136
+    },
+    {
+     "en": "Core",
+     "key": "core",
+     "count": 400,
+     "consistency": 0.322,
+     "dice": 0.034
+    }
+   ]
+  },
+  "魔核": {
+   "category": "creatures",
+   "n_segments": 93,
+   "n_books": 6,
+   "top": [
+    {
+     "en": "beast cores",
+     "key": "beast cores",
+     "count": 21,
+     "consistency": 0.226,
+     "dice": 0.146
+    },
+    {
+     "en": "demon core",
+     "key": "demon core",
+     "count": 15,
+     "consistency": 0.161,
+     "dice": 0.106
+    },
+    {
+     "en": "beast core",
+     "key": "beast core",
+     "count": 17,
+     "consistency": 0.183,
+     "dice": 0.103
+    },
+    {
+     "en": "cores",
+     "key": "cores",
+     "count": 33,
+     "consistency": 0.355,
+     "dice": 0.034
+    },
+    {
+     "en": "core",
+     "key": "core",
+     "count": 45,
+     "consistency": 0.484,
+     "dice": 0.004
+    }
+   ]
+  },
+  "兽核": {
+   "category": "creatures",
+   "n_segments": 80,
+   "n_books": 5,
+   "top": [
+    {
+     "en": "Beast Core",
+     "key": "beast core",
+     "count": 35,
+     "consistency": 0.438,
+     "dice": 0.221
+    },
+    {
+     "en": "Beast Cores",
+     "key": "beast cores",
+     "count": 27,
+     "consistency": 0.338,
+     "dice": 0.196
+    },
+    {
+     "en": "medium-grade Spiritual",
+     "key": "medium-grade spiritual",
+     "count": 8,
+     "consistency": 0.1,
+     "dice": 0.118
+    },
+    {
+     "en": "medium-grade",
+     "key": "medium-grade",
+     "count": 8,
+     "consistency": 0.1,
+     "dice": 0.044
+    },
+    {
+     "en": "Cores",
+     "key": "cores",
+     "count": 30,
+     "consistency": 0.375,
+     "dice": 0.031
+    }
+   ]
+  },
+  "蛊师": {
+   "category": "gu",
+   "n_segments": 4397,
+   "n_books": 4,
+   "top": [
+    {
+     "en": "Gu Masters",
+     "key": "gu masters",
+     "count": 2083,
+     "consistency": 0.474,
+     "dice": 0.617
+    },
+    {
+     "en": "Gu Master",
+     "key": "gu master",
+     "count": 1788,
+     "consistency": 0.407,
+     "dice": 0.552
+    },
+    {
+     "en": "Masters",
+     "key": "masters",
+     "count": 2091,
+     "consistency": 0.476,
+     "dice": 0.179
+    },
+    {
+     "en": "Gu",
+     "key": "gu",
+     "count": 4144,
+     "consistency": 0.942,
+     "dice": 0.172
+    },
+    {
+     "en": "rank",
+     "key": "rank",
+     "count": 898,
+     "consistency": 0.204,
+     "dice": 0.066
+    }
+   ]
+  },
+  "蛊仙": {
+   "category": "gu",
+   "n_segments": 2868,
+   "n_books": 1,
+   "top": [
+    {
+     "en": "Gu Immortals",
+     "key": "gu immortals",
+     "count": 1442,
+     "consistency": 0.503,
+     "dice": 0.644
+    },
+    {
+     "en": "Gu Immortal",
+     "key": "gu immortal",
+     "count": 1243,
+     "consistency": 0.433,
+     "dice": 0.572
+    },
+    {
+     "en": "path Gu",
+     "key": "path gu",
+     "count": 415,
+     "consistency": 0.145,
+     "dice": 0.213
+    },
+    {
+     "en": "Immortals",
+     "key": "immortals",
+     "count": 1466,
+     "consistency": 0.511,
+     "dice": 0.202
+    },
+    {
+     "en": "blessed land",
+     "key": "blessed land",
+     "count": 290,
+     "consistency": 0.101,
+     "dice": 0.121
+    }
+   ]
+  },
+  "蛊虫": {
+   "category": "gu",
+   "n_segments": 2910,
+   "n_books": 23,
+   "top": [
+    {
+     "en": "Gu worms",
+     "key": "gu worms",
+     "count": 1388,
+     "consistency": 0.477,
+     "dice": 0.614
+    },
+    {
+     "en": "worms",
+     "key": "worms",
+     "count": 1393,
+     "consistency": 0.479,
+     "dice": 0.548
+    },
+    {
+     "en": "Gu worm",
+     "key": "gu worm",
+     "count": 568,
+     "consistency": 0.195,
+     "dice": 0.319
+    },
+    {
+     "en": "worm",
+     "key": "worm",
+     "count": 602,
+     "consistency": 0.207,
+     "dice": 0.253
+    },
+    {
+     "en": "Gu",
+     "key": "gu",
+     "count": 2724,
+     "consistency": 0.936,
+     "dice": 0.116
+    }
+   ]
+  },
+  "拱手": {
+   "category": "gestures",
+   "n_segments": 3538,
+   "n_books": 94,
+   "top": [
+    {
+     "en": "cupped",
+     "key": "cupped",
+     "count": 1580,
+     "consistency": 0.447,
+     "dice": 0.429
+    },
+    {
+     "en": "cupped his hands",
+     "key": "cupped his hands",
+     "count": 775,
+     "consistency": 0.219,
+     "dice": 0.335
+    },
+    {
+     "en": "cupped his fists",
+     "key": "cupped his fists",
+     "count": 324,
+     "consistency": 0.092,
+     "dice": 0.135
+    },
+    {
+     "en": "clasped",
+     "key": "clasped",
+     "count": 362,
+     "consistency": 0.102,
+     "dice": 0.11
+    },
+    {
+     "en": "fists",
+     "key": "fists",
+     "count": 679,
+     "consistency": 0.192,
+     "dice": 0.103
+    }
+   ]
+  },
+  "抱拳": {
+   "category": "gestures",
+   "n_segments": 4561,
+   "n_books": 77,
+   "top": [
+    {
+     "en": "cupped",
+     "key": "cupped",
+     "count": 1476,
+     "consistency": 0.324,
+     "dice": 0.352
+    },
+    {
+     "en": "clasped",
+     "key": "clasped",
+     "count": 1117,
+     "consistency": 0.245,
+     "dice": 0.294
+    },
+    {
+     "en": "cupped his fists",
+     "key": "cupped his fists",
+     "count": 769,
+     "consistency": 0.169,
+     "dice": 0.264
+    },
+    {
+     "en": "fists",
+     "key": "fists",
+     "count": 1453,
+     "consistency": 0.319,
+     "dice": 0.204
+    },
+    {
+     "en": "salute",
+     "key": "salute",
+     "count": 448,
+     "consistency": 0.098,
+     "dice": 0.162
+    }
+   ]
+  },
+  "作揖": {
+   "category": "gestures",
+   "n_segments": 171,
+   "n_books": 43,
+   "top": [
+    {
+     "en": "began to kowtow",
+     "key": "began to kowtow",
+     "count": 14,
+     "consistency": 0.082,
+     "dice": 0.12
+    },
+    {
+     "en": "kowtow",
+     "key": "kowtow",
+     "count": 17,
+     "consistency": 0.099,
+     "dice": 0.04
+    },
+    {
+     "en": "cupped his fists",
+     "key": "cupped his fists",
+     "count": 15,
+     "consistency": 0.088,
+     "dice": 0.021
+    },
+    {
+     "en": "bowed",
+     "key": "bowed",
+     "count": 65,
+     "consistency": 0.38,
+     "dice": 0.017
+    },
+    {
+     "en": "cupped",
+     "key": "cupped",
+     "count": 25,
+     "consistency": 0.146,
+     "dice": 0.012
+    }
+   ]
+  },
+  "行礼": {
+   "category": "gestures",
+   "n_segments": 2547,
+   "n_books": 89,
+   "top": [
+    {
+     "en": "bowed",
+     "key": "bowed",
+     "count": 968,
+     "consistency": 0.38,
+     "dice": 0.193
+    },
+    {
+     "en": "saluted",
+     "key": "saluted",
+     "count": 218,
+     "consistency": 0.086,
+     "dice": 0.123
+    },
+    {
+     "en": "respectfully",
+     "key": "respectfully",
+     "count": 334,
+     "consistency": 0.131,
+     "dice": 0.098
+    },
+    {
+     "en": "greeted",
+     "key": "greeted",
+     "count": 240,
+     "consistency": 0.094,
+     "dice": 0.075
+    },
+    {
+     "en": "bow",
+     "key": "bow",
+     "count": 212,
+     "consistency": 0.083,
+     "dice": 0.049
+    }
+   ]
+  },
+  "磕头": {
+   "category": "gestures",
+   "n_segments": 941,
+   "n_books": 84,
+   "top": [
+    {
+     "en": "kowtow",
+     "key": "kowtow",
+     "count": 329,
+     "consistency": 0.35,
+     "dice": 0.405
+    },
+    {
+     "en": "kowtowing",
+     "key": "kowtowing",
+     "count": 163,
+     "consistency": 0.173,
+     "dice": 0.259
+    },
+    {
+     "en": "kowtowed",
+     "key": "kowtowed",
+     "count": 173,
+     "consistency": 0.184,
+     "dice": 0.231
+    },
+    {
+     "en": "kneel",
+     "key": "kneel",
+     "count": 145,
+     "consistency": 0.154,
+     "dice": 0.082
+    },
+    {
+     "en": "kneeled",
+     "key": "kneeled",
+     "count": 83,
+     "consistency": 0.088,
+     "dice": 0.069
+    }
+   ]
+  },
+  "传音": {
+   "category": "gestures",
+   "n_segments": 6709,
+   "n_books": 79,
+   "top": [
+    {
+     "en": "transmission",
+     "key": "transmission",
+     "count": 2415,
+     "consistency": 0.36,
+     "dice": 0.448
+    },
+    {
+     "en": "voice transmission",
+     "key": "voice transmission",
+     "count": 1399,
+     "consistency": 0.209,
+     "dice": 0.324
+    },
+    {
+     "en": "sound transmission",
+     "key": "sound transmission",
+     "count": 874,
+     "consistency": 0.13,
+     "dice": 0.227
+    },
+    {
+     "en": "transmitted",
+     "key": "transmitted",
+     "count": 918,
+     "consistency": 0.137,
+     "dice": 0.198
+    },
+    {
+     "en": "message",
+     "key": "message",
+     "count": 598,
+     "consistency": 0.089,
+     "dice": 0.101
+    }
+   ]
+  },
+  "滴血认主": {
+   "category": "gestures",
+   "n_segments": 142,
+   "n_books": 18,
+   "top": [
+    {
+     "en": "Blood Ownership Claim",
+     "key": "blood ownership claim",
+     "count": 18,
+     "consistency": 0.127,
+     "dice": 0.203
+    },
+    {
+     "en": "Blood Ownership",
+     "key": "blood ownership",
+     "count": 18,
+     "consistency": 0.127,
+     "dice": 0.201
+    },
+    {
+     "en": "Ownership Claim",
+     "key": "ownership claim",
+     "count": 18,
+     "consistency": 0.127,
+     "dice": 0.197
+    },
+    {
+     "en": "Blood Contract",
+     "key": "blood contract",
+     "count": 25,
+     "consistency": 0.176,
+     "dice": 0.172
+    },
+    {
+     "en": "Ownership",
+     "key": "ownership",
+     "count": 35,
+     "consistency": 0.246,
+     "dice": 0.138
+    }
+   ]
+  },
+  "一炷香": {
+   "category": "units",
+   "n_segments": 1169,
+   "n_books": 58,
+   "top": [
+    {
+     "en": "incense stick",
+     "key": "incense stick",
+     "count": 394,
+     "consistency": 0.337,
+     "dice": 0.386
+    },
+    {
+     "en": "stick to burn",
+     "key": "stick to burn",
+     "count": 205,
+     "consistency": 0.175,
+     "dice": 0.273
+    },
+    {
+     "en": "incense",
+     "key": "incense",
+     "count": 603,
+     "consistency": 0.516,
+     "dice": 0.222
+    },
+    {
+     "en": "stick",
+     "key": "stick",
+     "count": 502,
+     "consistency": 0.429,
+     "dice": 0.187
+    },
+    {
+     "en": "worth of time",
+     "key": "worth of time",
+     "count": 131,
+     "consistency": 0.112,
+     "dice": 0.157
+    }
+   ]
+  },
+  "半炷香": {
+   "category": "units",
+   "n_segments": 70,
+   "n_books": 18,
+   "top": [
+    {
+     "en": "half an incense",
+     "key": "half an incense",
+     "count": 33,
+     "consistency": 0.471,
+     "dice": 0.206
+    },
+    {
+     "en": "incense worth",
+     "key": "incense worth",
+     "count": 13,
+     "consistency": 0.186,
+     "dice": 0.177
+    },
+    {
+     "en": "incense stick worth",
+     "key": "incense stick worth",
+     "count": 9,
+     "consistency": 0.129,
+     "dice": 0.125
+    },
+    {
+     "en": "stick worth",
+     "key": "stick worth",
+     "count": 9,
+     "consistency": 0.129,
+     "dice": 0.118
+    },
+    {
+     "en": "worth of time",
+     "key": "worth of time",
+     "count": 25,
+     "consistency": 0.357,
+     "dice": 0.087
+    }
+   ]
+  },
+  "一盏茶": {
+   "category": "units",
+   "n_segments": 532,
+   "n_books": 47,
+   "top": [
+    {
+     "en": "cup of tea",
+     "key": "cup of tea",
+     "count": 116,
+     "consistency": 0.218,
+     "dice": 0.167
+    },
+    {
+     "en": "pot of tea",
+     "key": "pot of tea",
+     "count": 56,
+     "consistency": 0.105,
+     "dice": 0.155
+    },
+    {
+     "en": "time it took",
+     "key": "time it took",
+     "count": 52,
+     "consistency": 0.098,
+     "dice": 0.09
+    },
+    {
+     "en": "ten minutes",
+     "key": "ten minutes",
+     "count": 68,
+     "consistency": 0.128,
+     "dice": 0.09
+    },
+    {
+     "en": "cup",
+     "key": "cup",
+     "count": 147,
+     "consistency": 0.276,
+     "dice": 0.057
+    }
+   ]
+  },
+  "一刻钟": {
+   "category": "units",
+   "n_segments": 1371,
+   "n_books": 63,
+   "top": [
+    {
+     "en": "fifteen minutes",
+     "key": "fifteen minutes",
+     "count": 447,
+     "consistency": 0.326,
+     "dice": 0.423
+    },
+    {
+     "en": "quarter",
+     "key": "quarter",
+     "count": 353,
+     "consistency": 0.257,
+     "dice": 0.291
+    },
+    {
+     "en": "minutes",
+     "key": "minutes",
+     "count": 746,
+     "consistency": 0.544,
+     "dice": 0.2
+    },
+    {
+     "en": "fifteen",
+     "key": "fifteen",
+     "count": 454,
+     "consistency": 0.331,
+     "dice": 0.184
+    },
+    {
+     "en": "hour",
+     "key": "hour",
+     "count": 379,
+     "consistency": 0.276,
+     "dice": 0.089
+    }
+   ]
+  },
+  "天材地宝": {
+   "category": "idiom",
+   "n_segments": 1728,
+   "n_books": 70,
+   "top": [
+    {
+     "en": "heavenly materials",
+     "key": "heavenly materials",
+     "count": 263,
+     "consistency": 0.152,
+     "dice": 0.224
+    },
+    {
+     "en": "Earthly Treasures",
+     "key": "earthly treasures",
+     "count": 177,
+     "consistency": 0.102,
+     "dice": 0.167
+    },
+    {
+     "en": "Earthly",
+     "key": "earthly",
+     "count": 193,
+     "consistency": 0.112,
+     "dice": 0.074
+    },
+    {
+     "en": "materials",
+     "key": "materials",
+     "count": 384,
+     "consistency": 0.222,
+     "dice": 0.074
+    },
+    {
+     "en": "treasures",
+     "key": "treasures",
+     "count": 734,
+     "consistency": 0.425,
+     "dice": 0.069
+    }
+   ]
+  },
+  "灵丹妙药": {
+   "category": "idiom",
+   "n_segments": 349,
+   "n_books": 67,
+   "top": [
+    {
+     "en": "spirit pills",
+     "key": "spirit pills",
+     "count": 52,
+     "consistency": 0.149,
+     "dice": 0.096
+    },
+    {
+     "en": "miraculous",
+     "key": "miraculous",
+     "count": 55,
+     "consistency": 0.158,
+     "dice": 0.037
+    },
+    {
+     "en": "pellets",
+     "key": "pellets",
+     "count": 31,
+     "consistency": 0.089,
+     "dice": 0.037
+    },
+    {
+     "en": "elixirs",
+     "key": "elixirs",
+     "count": 40,
+     "consistency": 0.115,
+     "dice": 0.03
+    },
+    {
+     "en": "medicines",
+     "key": "medicines",
+     "count": 50,
+     "consistency": 0.143,
+     "dice": 0.029
+    }
+   ]
+  },
+  "奇遇": {
+   "category": "idiom",
+   "n_segments": 1276,
+   "n_books": 83,
+   "top": [
+    {
+     "en": "fortuitous",
+     "key": "fortuitous",
+     "count": 344,
+     "consistency": 0.27,
+     "dice": 0.338
+    },
+    {
+     "en": "encounters",
+     "key": "encounters",
+     "count": 267,
+     "consistency": 0.209,
+     "dice": 0.253
+    },
+    {
+     "en": "fortuitous encounter",
+     "key": "fortuitous encounter",
+     "count": 184,
+     "consistency": 0.144,
+     "dice": 0.226
+    },
+    {
+     "en": "fortuitous encounters",
+     "key": "fortuitous encounters",
+     "count": 110,
+     "consistency": 0.086,
+     "dice": 0.149
+    },
+    {
+     "en": "encounter",
+     "key": "encounter",
+     "count": 358,
+     "consistency": 0.281,
+     "dice": 0.118
+    }
+   ]
+  }
+ }
+}

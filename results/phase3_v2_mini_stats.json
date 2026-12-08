@@ -1,0 +1,112 @@
+{
+  "prune_report": {
+    "baseline_32L_ce48": 1.07406,
+    "target_layers": 24,
+    "target_intermediate": 4608,
+    "params_M": 1178.68,
+    "kept_layers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      25,
+      26,
+      28,
+      29,
+      30,
+      31
+    ],
+    "dropped_history": [
+      {
+        "round": 1,
+        "dropped_layer": 13,
+        "ce_48": 1.12098
+      },
+      {
+        "round": 2,
+        "dropped_layer": 23,
+        "ce_48": 1.18674
+      },
+      {
+        "round": 3,
+        "dropped_layer": 27,
+        "ce_48": 1.28436
+      },
+      {
+        "round": 4,
+        "dropped_layer": 14,
+        "ce_48": 1.39686
+      },
+      {
+        "round": 5,
+        "dropped_layer": 5,
+        "ce_48": 1.52963
+      },
+      {
+        "round": 6,
+        "dropped_layer": 24,
+        "ce_48": 1.70176
+      },
+      {
+        "round": 7,
+        "dropped_layer": 15,
+        "ce_48": 1.9075
+      },
+      {
+        "round": 8,
+        "dropped_layer": 16,
+        "ce_48": 2.16268
+      }
+    ],
+    "smoke_out": "Xiao Yan sighed, took a deep breath.",
+    "secs": 56.9
+  },
+  "kd_counts": {
+    "scale_train_gold": 107437,
+    "sentences_gold": 4403,
+    "term_preset_2x": 2064,
+    "term_time_3x": 1440,
+    "term_sparse_core": 1500,
+    "classical_oracle": 6000,
+    "multilang_oracle_2x": 24000
+  },
+  "dpo_pairs": 5139,
+  "dpo_steps": 321,
+  "dpo_stats": {
+    "en_kept": 3388,
+    "en_chosen_onpolicy": 1697,
+    "rej_gloss_or_lang": 289,
+    "en_small_gap": 177,
+    "rej_cjk": 404,
+    "rej_struct": 881,
+    "en_chosen_v22": 1099,
+    "rej_nl": 259,
+    "en_chosen_index2b": 592,
+    "en_no_valid": 35,
+    "classical_kept": 552,
+    "classical_chosen_onpolicy": 257,
+    "classical_chosen_index2b": 102,
+    "classical_chosen_v22": 193,
+    "classical_no_valid": 448,
+    "multilang_kept": 1199,
+    "multilang_chosen_v22": 484,
+    "multilang_chosen_index2b": 544,
+    "multilang_chosen_onpolicy": 171,
+    "multilang_no_valid": 1
+  },
+  "train_secs": 566.3
+}

@@ -43,8 +43,10 @@ console.log(out[0].generated_text.at(-1).content);
 
 Send whole paragraphs, in windows of up to about 400 characters, and keep the quote marks of the source: the model writes
 the quotes of the English text by itself. The language name in the prompt is `English` or `英语`; for the others use
-`法语`, `葡萄牙语`, `西班牙语`, `印尼语`, `日语` or `韩语`. The window planner, the checks of the answer and the glossary are
-part of the Python pipeline of the main repository, not of this one.
+`法语`, `葡萄牙语`, `西班牙语`, `印尼语`, `日语` or `韩语`. The window planner, the checks of the answer and **Glossary v2**
+(175 curated genre terms, non-overlapping span matching, and cultural time-unit rules) live in the Python `pipeline/` of
+the main repository (and in the browser frontend) and work directly on top of these `v1.2` ONNX weights without
+re-exporting the model.
 
 The weights are the ones of the GGUF version, quantized in a different way, so the quality is close to it but was not
 measured separately. It needs a browser with WebGPU.

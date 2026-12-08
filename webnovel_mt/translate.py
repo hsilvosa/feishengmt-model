@@ -18,7 +18,7 @@ from concurrent.futures import ThreadPoolExecutor
 from webnovel_mt import docmt, glossary, windows
 
 
-def translate_document(text, translate_prompts, size=250, use_glossary=True):
+def translate_document(text, translate_prompts, size=250, use_glossary=True, extra_glossary=None, glossary_map=None):
     """Translate `text` line by line (blank lines and paragraph breaks are kept).
 
     translate_prompts: callable taking a list of user prompts and returning a list of translations.
@@ -27,7 +27,8 @@ def translate_document(text, translate_prompts, size=250, use_glossary=True):
     plans = [docmt.pieces(line, size) if line.strip() else [] for line in lines]
     srcs = [p[0] for plan in plans for p in plan]
     if use_glossary:
-        prompts = [glossary.build_prompt(s, glossary.entries_for(s)) for s in srcs]
+        prompts = [glossary.build_prompt(s, glossary.entries_for(s, extra=extra_glossary, glossary=glossary_map))
+                   for s in srcs]
     else:
         prompts = [glossary.PLAIN.format(src=s) for s in srcs]
     outs = iter(translate_prompts(prompts))
@@ -97,9 +98,14 @@ def main(argv=None):
     ap.add_argument("--window", type=int, default=None,
                     help="maximum characters per window (default 400) or per piece (default 250)")
     ap.add_argument("--no-glossary", action="store_true", help="do not inject glossary entries")
+    ap.add_argument("--glossary", help="optional novel/user glossary file (.json, .tsv, or .csv)")
+    ap.add_argument("--glossary-preset", choices=["core", "ri", "martial", "pinyin", "legacy_v1"], default="core",
+                    help="built-in terminology convention preset (default: core)")
     args = ap.parse_args(argv)
 
     text = sys.stdin.read() if args.input == "-" else open(args.input, encoding="utf-8").read()
+    extra_glossary = glossary.load_extra_glossary(args.glossary) if args.glossary else None
+    glossary_map = glossary.load_glossary(args.glossary_preset)
     if args.backend == "hf":
         if not args.model:
             ap.error("--model is required for the hf backend")
@@ -107,10 +113,13 @@ def main(argv=None):
     else:
         backend = llama_server_backend(args.url, args.workers)
     if args.pipeline == "windows":
-        result = windows.translate_document_windows(text, backend, cap=args.window or 400,
-                                                    use_glossary=not args.no_glossary)
+        result = windows.translate_document_windows(
+            text, backend, cap=args.window or 400, use_glossary=not args.no_glossary,
+            extra_glossary=extra_glossary, glossary_map=glossary_map)
     else:
-        result = translate_document(text, backend, size=args.window or 250, use_glossary=not args.no_glossary)
+        result = translate_document(
+            text, backend, size=args.window or 250, use_glossary=not args.no_glossary,
+            extra_glossary=extra_glossary, glossary_map=glossary_map)
     if args.output:
         with open(args.output, "w", encoding="utf-8") as f:
             f.write(result + "\n")

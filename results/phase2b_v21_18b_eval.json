@@ -1,0 +1,175 @@
+{
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "vram_gb": 85.0,
+  "models": {
+    "v21_18b_gloss": {
+      "params_M": 1791.08,
+      "arch": {
+        "layers": 32,
+        "hidden": 2048,
+        "intermediate": 6144,
+        "vocab": 120818
+      },
+      "speed": {
+        "b1_tok_s": 37.5,
+        "b8_tok_s": 69.2,
+        "b1_s_per_win": 5.138
+      },
+      "holdout": {
+        "n": 120,
+        "chrF": 47.83,
+        "BLEU": 16.66,
+        "quotes_balanced": 1.0,
+        "quotes_as_ref": 1.0,
+        "paras_as_ref": 0.9833,
+        "cjk_win_pct": 0.83,
+        "cjk_chars": 1,
+        "runaway_pct": 0.0,
+        "COMET": 77.77
+      },
+      "bwbtest": {
+        "n": 263,
+        "chrF": 51.77,
+        "BLEU": 20.09,
+        "quotes_balanced": 0.9087,
+        "quotes_as_ref": 0.6958,
+        "paras_as_ref": 0.9924,
+        "cjk_win_pct": 0.0,
+        "cjk_chars": 0,
+        "runaway_pct": 0.38,
+        "COMET": 81.12
+      },
+      "own": {
+        "n": 180,
+        "chrF": 53.04,
+        "BLEU": 18.68,
+        "quotes_balanced": 1.0,
+        "quotes_as_ref": 0.9944,
+        "paras_as_ref": 1.0,
+        "cjk_win_pct": 1.11,
+        "cjk_chars": 18,
+        "runaway_pct": 0.0,
+        "COMET": 77.23
+      },
+      "ood": {
+        "n": 22,
+        "paras_as_src": 1.0,
+        "quotes_consistent": 0.2273,
+        "cjk_win_pct": 0.0,
+        "cjk_chars": 0,
+        "COMET_QE": -37.57
+      },
+      "termeval_v2": {
+        "cultivation": {
+          "n": 140,
+          "plain": {
+            "core_pct": 85.0,
+            "broad_pct": 87.9,
+            "cjk_n": 0
+          },
+          "v2_core": {
+            "core_pct": 99.3,
+            "broad_pct": 99.3,
+            "cjk_n": 0
+          }
+        },
+        "honorifics": {
+          "n": 54,
+          "plain": {
+            "core_pct": 81.5,
+            "broad_pct": 87.0,
+            "cjk_n": 0
+          },
+          "v2_core": {
+            "core_pct": 94.4,
+            "broad_pct": 98.1,
+            "cjk_n": 0
+          }
+        },
+        "time_units": {
+          "n": 24,
+          "plain": {
+            "core_pct": 50.0,
+            "broad_pct": 58.3,
+            "cjk_n": 0
+          },
+          "v2_core": {
+            "core_pct": 91.7,
+            "broad_pct": 91.7,
+            "cjk_n": 0
+          }
+        },
+        "fp_traps": {
+          "n": 24,
+          "plain": {
+            "clean_pct": 91.7,
+            "cjk_n": 0
+          },
+          "v2_core": {
+            "clean_pct": 91.7,
+            "cjk_n": 0
+          }
+        },
+        "dynamic_override": {
+          "n": 23,
+          "plain": {
+            "core_pct": 17.4,
+            "broad_pct": 17.4,
+            "cjk_n": 0
+          },
+          "v2_core": {
+            "core_pct": 21.7,
+            "broad_pct": 21.7,
+            "cjk_n": 0
+          },
+          "v2_extra": {
+            "core_pct": 100.0,
+            "broad_pct": 100.0,
+            "cjk_n": 0
+          }
+        }
+      },
+      "multilang": {
+        "fr": {
+          "zh": "5/5",
+          "en": "5/5",
+          "pct": 100,
+          "COMET_QE": 9.14
+        },
+        "pt": {
+          "zh": "5/5",
+          "en": "5/5",
+          "pct": 100,
+          "COMET_QE": 16.26
+        },
+        "es": {
+          "zh": "5/5",
+          "en": "5/5",
+          "pct": 100,
+          "COMET_QE": 12.1
+        },
+        "id": {
+          "zh": "4/5",
+          "en": "5/5",
+          "pct": 90,
+          "COMET_QE": 20.28
+        },
+        "ja": {
+          "zh": "5/5",
+          "en": "5/5",
+          "pct": 100,
+          "COMET_QE": 28.57
+        },
+        "ko": {
+          "zh": "5/5",
+          "en": "5/5",
+          "pct": 100,
+          "COMET_QE": 29.69
+        },
+        "total_pct": 98.3,
+        "COMET_QE": 19.34
+      }
+    }
+  },
+  "elapsed_secs": 1432.8
+}

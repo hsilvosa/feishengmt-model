@@ -42,7 +42,7 @@ from transformers import AutoModel, AutoTokenizer
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "eval"))
 import eval_blocks as eb
 
-from webnovel_mt import config
+from webnovel_mt import config, glossary
 
 DetectorFactory.seed = 0
 LANGS = {
@@ -67,7 +67,12 @@ STYLES = {
 }
 
 
-def prompt(zh_name, src, style="plain"):
+def prompt(zh_name, src, style="plain", lang=None, use_glossary=False):
+    if use_glossary and lang and style == "plain":
+        mg = glossary.load_multilang_glossary(lang)
+        ents = glossary.entries_for(src, glossary=mg)
+        if ents:
+            return glossary.build_prompt(src, ents, target_lang=zh_name)
     return STYLES[style].format(L=zh_name, src=src)
 
 
@@ -159,7 +164,7 @@ def make_runner(tok, lm, batch=12):
     return run
 
 
-def load_tools(adapter):
+def load_tools(adapter, batch=12):
     """The translating model and LaBSE; returns run(prompts, sample) and embed(texts)."""
     tok, lm = eb.load_model("tencent/Hy-MT2-1.8B", adapter or None)
     ltok = AutoTokenizer.from_pretrained("setu4993/LaBSE")
@@ -173,7 +178,7 @@ def load_tools(adapter):
                 vecs.append(torch.nn.functional.normalize(labse(**enc).pooler_output, dim=-1).float().cpu())
         return torch.cat(vecs)
 
-    return make_runner(tok, lm), embed
+    return make_runner(tok, lm, batch=batch), embed
 
 
 def save(out_dir, cand, accepted, summary):
@@ -195,7 +200,8 @@ def pilot(args, run, embed, out_dir):
         for attempt in range(args.retries + 1):
             if not left:
                 break
-            outs = run([prompt(zh_name, wins[i]["zh"], args.prompt_style) for i in left], sample=attempt > 0)
+            outs = run([prompt(zh_name, wins[i]["zh"], args.prompt_style, lang=lang, use_glossary=args.use_glossary)
+                        for i in left], sample=attempt > 0)
             vec = embed(outs)
             still = []
             for k, i in enumerate(left):
@@ -274,7 +280,8 @@ def collect(args, run, embed, out_dir):
                         want -= 1
             if not batch:
                 break
-            outs = run([prompt(zh_name, w["zh_clean"], args.prompt_style) for _, w in batch])
+            outs = run([prompt(zh_name, w["zh_clean"], args.prompt_style, lang=lang, use_glossary=args.use_glossary)
+                        for _, w in batch])
             ov, zv = embed(outs), embed([w["zh_clean"] for _, w in batch])
             for k, ((n, w), text) in enumerate(zip(batch, outs, strict=True)):
                 sim = float(zv[k] @ ov[k])
@@ -302,14 +309,17 @@ def main():
                     help="collect mode: stop drawing windows of a novel after this many times its quota "
                     "(a language the model almost never writes for that novel is left short, not endless)")
     ap.add_argument("--prompt-style", choices=list(STYLES), default="plain")
+    ap.add_argument("--use-glossary", action="store_true",
+                    help="inject matching entries from glossary_multilang.json into Stage 2 prompts")
     ap.add_argument("--adapter", default="ft_final")
     ap.add_argument("--out", required=True)
     ap.add_argument("--langs", default=",".join(LANGS))
+    ap.add_argument("--batch", type=int, default=12)
     ap.add_argument("--seed", type=int, default=0)
     args = ap.parse_args()
     out_dir = Path(args.out)
     out_dir.mkdir(parents=True, exist_ok=True)
-    run, embed = load_tools(args.adapter)
+    run, embed = load_tools(args.adapter, batch=args.batch)
     (collect if args.target_per_lang else pilot)(args, run, embed, out_dir)
     print("done", flush=True)
 

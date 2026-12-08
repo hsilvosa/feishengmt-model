@@ -17,6 +17,7 @@ sample.json
 eval_chapters.json
 out_*.json
 term_eval.json
+term_eval_v2.json
 term3_*.json
 quote_windows*
 

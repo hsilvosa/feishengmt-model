@@ -1,0 +1,103 @@
+{
+  "ml_raw": {
+    "total": 12000,
+    "cached": true
+  },
+  "ml_filter": {
+    "kept": 8682,
+    "cached": true
+  },
+  "polish_v23": {
+    "model_dir": "/vol/models/v23_18b_final",
+    "samples": 40208,
+    "steps": 460,
+    "counts": {
+      "scale_en": 18000,
+      "sentences_gold": 2000,
+      "term_preset": 1032,
+      "term_time_3x": 1494,
+      "classical_oracle": 3000,
+      "multilang_oracle": 6000,
+      "ml_extra_sent": 4416,
+      "ml_extra_win": 4266
+    },
+    "secs": 691.9
+  },
+  "v23_gate": {
+    "passed": false,
+    "checks": {
+      "holdout>=78.25": false,
+      "bwb>=81.25": false,
+      "own>=77.55": false,
+      "ood>=-36.5": false,
+      "ml_pct>=100": true,
+      "ml_qe>19.85": false
+    }
+  },
+  "teacher_used_for_kd": "/vol/models/v22_18b_final",
+  "kd_epoch2": {
+    "model_dir": "/vol/models/v2_mini_kd_e2",
+    "samples": 111819,
+    "steps": 1276,
+    "counts": {
+      "scale_en": 55000,
+      "sentences_gold": 4397,
+      "term_preset": 2064,
+      "term_time_3x": 1494,
+      "term_sparse": 1500,
+      "classical_oracle": 6000,
+      "multilang_oracle": 24000,
+      "ml_extra_sent": 8832,
+      "ml_extra_win": 8532
+    },
+    "secs": 1818.7
+  },
+  "dpo_r2_gen": {
+    "prompts": 3600,
+    "secs": 215.2
+  },
+  "dpo_r2_score": {
+    "scored_rows": 3600,
+    "secs": 280.9
+  },
+  "dpo_r2_train": {
+    "model_dir": "/vol/models/v2_mini_r2_final",
+    "dpo_pairs": 3246,
+    "dpo_steps": 203,
+    "dpo_stats": {
+      "en_kept": 1715,
+      "en_chosen_on_policy": 914,
+      "rej_gloss_or_lang": 225,
+      "en_small_gap": 68,
+      "en_chosen_index2b": 273,
+      "en_chosen_v22": 528,
+      "rej_struct": 748,
+      "rej_cjk": 342,
+      "rej_nl": 263,
+      "en_no_valid": 17,
+      "classical_kept": 332,
+      "classical_chosen_on_policy": 176,
+      "classical_chosen_v22": 107,
+      "classical_chosen_index2b": 49,
+      "classical_no_valid": 268,
+      "multilang_kept": 1199,
+      "multilang_chosen_v22": 459,
+      "multilang_chosen_index2b": 505,
+      "multilang_chosen_on_policy": 235,
+      "multilang_no_valid": 1
+    },
+    "train_secs": 375.8
+  },
+  "mini_r2_gate": {
+    "passed": false,
+    "checks": {
+      "holdout>=78.00": true,
+      "bwb>=80.90": true,
+      "own>=77.20": true,
+      "ood>=-36.50": false,
+      "ml_pct>=100": true,
+      "ml_qe>=17.50": false
+    }
+  },
+  "total_secs": 4682.1
+}

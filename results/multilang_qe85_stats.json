@@ -1,0 +1,43 @@
+{
+  "total_in": 13609,
+  "total_kept": 11569,
+  "elapsed_secs": 787.6,
+  "per_lang": {
+    "es": {
+      "total": 2133,
+      "kept": 1813,
+      "qe_before": -18.35,
+      "qe_after": -13.22
+    },
+    "fr": {
+      "total": 2262,
+      "kept": 1923,
+      "qe_before": -27.2,
+      "qe_after": -22.22
+    },
+    "id": {
+      "total": 2316,
+      "kept": 1969,
+      "qe_before": -14.75,
+      "qe_after": -9.96
+    },
+    "ja": {
+      "total": 2293,
+      "kept": 1949,
+      "qe_before": 5.53,
+      "qe_after": 10.33
+    },
+    "ko": {
+      "total": 2343,
+      "kept": 1992,
+      "qe_before": -1.9,
+      "qe_after": 2.8
+    },
+    "pt": {
+      "total": 2262,
+      "kept": 1923,
+      "qe_before": -14.55,
+      "qe_after": -9.79
+    }
+  }
+}

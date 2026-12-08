@@ -65,11 +65,36 @@ def write_checksums(folder: Path):
     (folder / "SHA256SUMS").write_text("\n".join(lines) + "\n", encoding="utf-8", newline="\n")
 
 
+def refresh_existing(out: Path, model_repo: str, gguf_repo: str, onnx_repo: str, gguf_file: str):
+    """Update pipeline/, README.md, LICENSE, NOTICE, and SHA256SUMS in existing dist/ folders without touching weights."""
+    values = {"MODEL_REPO": model_repo, "GGUF_REPO": gguf_repo, "MODEL_NAME": model_repo.split("/")[-1],
+              "GGUF_NAME": gguf_repo.split("/")[-1], "GGUF_FILE": gguf_file, "ONNX_REPO": onnx_repo,
+              "ONNX_NAME": onnx_repo.split("/")[-1]}
+    cards = [("model", "release/MODEL_CARD.md", True),
+             ("gguf", "release/MODEL_CARD_GGUF.md", True),
+             ("onnx", "release/MODEL_CARD_ONNX.md", False)]
+    for name, card_rel, has_pipeline in cards:
+        folder = out / name
+        if not folder.exists():
+            continue
+        if has_pipeline:
+            copy_pipeline(folder)
+        (folder / "README.md").write_text(fill((REPO / card_rel).read_text(encoding="utf-8"), values),
+                                          encoding="utf-8", newline="\n")
+        shutil.copy2(REPO / "LICENSE", folder / "LICENSE")
+        shutil.copy2(REPO / "NOTICE", folder / "NOTICE")
+        write_checksums(folder)
+        total = sum(p.stat().st_size for p in folder.rglob("*") if p.is_file())
+        print(f"refreshed {name}: {folder} ({total / 1e9:.2f} GB, {sum(1 for p in folder.rglob('*') if p.is_file())} files)")
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--merged", required=True, type=Path, help="merged HF checkpoint directory")
-    ap.add_argument("--adapter", required=True, type=Path, help="LoRA adapter directory")
-    ap.add_argument("--gguf", required=True, type=Path, help="Q4_K_M GGUF file")
+    ap.add_argument("--merged", type=Path, help="merged HF checkpoint directory")
+    ap.add_argument("--adapter", type=Path, help="LoRA adapter directory")
+    ap.add_argument("--gguf", type=Path, help="Q4_K_M GGUF file")
+    ap.add_argument("--refresh", action="store_true",
+                    help="update pipeline/, model cards, LICENSE/NOTICE, and SHA256SUMS in-place under --out")
     ap.add_argument("--model-repo", default=DEFAULT_MODEL_REPO)
     ap.add_argument("--gguf-repo", default=None, help="default: <model-repo>-GGUF")
     ap.add_argument("--onnx", type=Path, default=None, help="ONNX model folder (transformers.js layout)")
@@ -79,6 +104,11 @@ def main():
     gguf_repo = args.gguf_repo or args.model_repo + "-GGUF"
     onnx_repo = args.onnx_repo or args.model_repo + "-ONNX"
     gguf_file = "feishengmt-Q4_K_M.gguf"
+    if args.refresh:
+        refresh_existing(args.out, args.model_repo, gguf_repo, onnx_repo, gguf_file)
+        return
+    if not (args.merged and args.adapter and args.gguf):
+        ap.error("--merged, --adapter, and --gguf are required unless --refresh is set")
     values = {"MODEL_REPO": args.model_repo, "GGUF_REPO": gguf_repo, "MODEL_NAME": args.model_repo.split("/")[-1],
               "GGUF_NAME": gguf_repo.split("/")[-1], "GGUF_FILE": gguf_file, "ONNX_REPO": onnx_repo,
               "ONNX_NAME": onnx_repo.split("/")[-1]}

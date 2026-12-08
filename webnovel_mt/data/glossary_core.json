@@ -1,310 +1,183 @@
 [
- {
-  "zh": "前辈",
-  "en": "Senior",
-  "status": "ok",
-  "n_train": 140,
-  "corpus": "senior (114); my (19); is (43)"
- },
- {
-  "zh": "晚辈",
-  "en": "Junior",
-  "status": "ok",
-  "n_train": 44,
-  "corpus": "junior (23); senior (14); martial (6)"
- },
- {
-  "zh": "道友",
-  "en": "Fellow Daoist",
-  "status": "ok",
-  "n_train": 25,
-  "corpus": "fellow daoist (19); fellow daoist bai (8); daoist bai (8)"
- },
- {
-  "zh": "师兄",
-  "en": "Senior Brother",
-  "status": "decide",
-  "n_train": 127,
-  "corpus": "elder brother (35); martial brother (27); brother (101)"
- },
- {
-  "zh": "师弟",
-  "en": "Junior Brother",
-  "status": "ok",
-  "n_train": 80,
-  "corpus": "junior brother (36); junior (39); junior brother bai (12)"
- },
- {
-  "zh": "师姐",
-  "en": "Senior Sister",
-  "status": "decide",
-  "n_train": 26,
-  "corpus": "elder sister (13); senior sister (9); sister zhou (6)"
- },
- {
-  "zh": "师妹",
-  "en": "Junior Sister",
-  "status": "decide",
-  "n_train": 29,
-  "corpus": "martial sister (16); your martial sister (7); junior sister (6)"
- },
- {
-  "zh": "师叔",
-  "en": "Martial Uncle",
-  "status": "decide",
-  "n_train": 46,
-  "corpus": "martial uncle (20); sect uncle (14); uncle bai (9)"
- },
- {
-  "zh": "师父",
-  "en": "Master",
-  "status": "ok",
-  "n_train": 445,
-  "corpus": "master (319); masters (67); your (69)"
- },
- {
-  "zh": "师尊",
-  "en": "Master",
-  "status": "ok",
-  "n_train": 71,
-  "corpus": "his master (24); bai hao (15); master (58)"
- },
- {
-  "zh": "贤侄",
-  "en": "Junior",
-  "status": "decide",
-  "n_train": 21,
-  "corpus": "nephew guo (7); nephew (10); test was (3)"
- },
- {
-  "zh": "贤弟",
-  "en": "Junior Brother",
-  "status": "decide",
-  "n_train": 12,
-  "corpus": "brother huang (5); yang kang (3); brother (10)"
- },
- {
-  "zh": "弟子",
-  "en": "disciple",
-  "status": "ok",
-  "n_train": 503,
-  "corpus": "disciples (270); disciple (122); sect disciples (66)"
- },
- {
-  "zh": "长老",
-  "en": "Elder",
-  "status": "ok",
-  "n_train": 452,
-  "corpus": "elder (337); supreme elder (171); supreme (191)"
- },
- {
-  "zh": "掌门",
-  "en": "Sect Leader",
-  "status": "ok",
-  "n_train": 30,
-  "corpus": "sect leader (20); the sect leader (13); sect leader and (5)"
- },
- {
-  "zh": "宗主",
-  "en": "Sect Leader",
-  "status": "ok",
-  "n_train": 10,
-  "corpus": "sect leader (6); of shadow sect (3); of shadow (3)"
- },
- {
-  "zh": "少爷",
-  "en": "Young Master",
-  "status": "ok",
-  "n_train": 10,
-  "corpus": "young master fang (4); master fang (4); young master (10)"
- },
- {
-  "zh": "公子",
-  "en": "Young Master",
-  "status": "ok",
-  "n_train": 88,
-  "corpus": "young master (31); young (49); the young (15)"
- },
- {
-  "zh": "小姐",
-  "en": "Miss",
-  "status": "decide",
-  "n_train": 82,
-  "corpus": "miss (37); missy (13); miss cheng (16)"
- },
- {
-  "zh": "魔道",
-  "en": "demonic path",
-  "status": "ok",
-  "n_train": 196,
-  "corpus": "demonic path (141); demonic (191); demonic path gu (65)"
- },
- {
-  "zh": "正道",
-  "en": "righteous path",
-  "status": "ok",
-  "n_train": 298,
-  "corpus": "righteous path (258); righteous (279); the righteous (117)"
- },
- {
-  "zh": "仙窍",
-  "en": "immortal aperture",
-  "status": "ok",
-  "n_train": 615,
-  "corpus": "immortal aperture (480); aperture (490); sovereign immortal (212)"
- },
- {
-  "zh": "福地",
-  "en": "blessed land",
-  "status": "ok",
-  "n_train": 722,
-  "corpus": "blessed (699); blessed land (624); land (633)"
- },
- {
-  "zh": "洞天",
-  "en": "grotto-heaven",
-  "status": "ok",
-  "n_train": 328,
-  "corpus": "grotto-heaven (230); grotto-heavens (48); heaven (45)"
- },
- {
-  "zh": "储物袋",
-  "en": "bag of holding",
-  "status": "ok",
-  "n_train": 103,
-  "corpus": "of holding (84); bag of holding (77); bag of (77)"
- },
- {
-  "zh": "元石",
-  "en": "primeval stones",
-  "status": "ok",
-  "n_train": 255,
-  "corpus": "stones (223); primeval stones (113); immortal essence stones (112)"
- },
- {
-  "zh": "真元",
-  "en": "primeval essence",
-  "status": "ok",
-  "n_train": 182,
-  "corpus": "primeval essence (160); primeval (172); essence (161)"
- },
- {
-  "zh": "仙元",
-  "en": "immortal essence",
-  "status": "ok",
-  "n_train": 353,
-  "corpus": "immortal essence (340); essence (344); immortal essence stones (112)"
- },
- {
-  "zh": "元婴",
-  "en": "Nascent Soul",
-  "status": "ok",
-  "n_train": 141,
-  "corpus": "nascent soul (120); nascent (124); nascent soul stage (39)"
- },
- {
-  "zh": "金丹",
-  "en": "Gold Core",
-  "status": "ok",
-  "n_train": 30,
-  "corpus": "gold core (26); the gold core (9); heaven-dao gold core (8)"
- },
- {
-  "zh": "修为",
-  "en": "cultivation base",
-  "status": "ok",
-  "n_train": 643,
-  "corpus": "cultivation (509); cultivation base (257); base (257)"
- },
- {
-  "zh": "渡劫",
-  "en": "tribulation",
-  "status": "ok",
-  "n_train": 58,
-  "corpus": "tribulation (44); the tribulation (12); undergo tribulation (7)"
- },
- {
-  "zh": "外门",
-  "en": "Outer Sect",
-  "status": "ok",
-  "n_train": 74,
-  "corpus": "outer sect (56); outer (60); outer sect disciples (34)"
- },
- {
-  "zh": "内门",
-  "en": "Inner Sect",
-  "status": "ok",
-  "n_train": 37,
-  "corpus": "inner sect (34); inner sect disciples (20); inner (36)"
- },
- {
-  "zh": "蛊师",
-  "en": "Gu Master",
-  "status": "ok",
-  "n_train": 850,
-  "corpus": "gu masters (410); gu master (361); masters (411)"
- },
- {
-  "zh": "蛊仙",
-  "en": "Gu Immortal",
-  "status": "ok",
-  "n_train": 2601,
-  "corpus": "gu immortals (1458); immortals (1477); gu immortal (961)"
- },
- {
-  "zh": "蛊虫",
-  "en": "Gu worm",
-  "status": "ok",
-  "n_train": 666,
-  "corpus": "gu worms (372); worms (372); gu worm (167)"
- },
- {
-  "zh": "杀招",
-  "en": "killer move",
-  "status": "ok",
-  "n_train": 1406,
-  "corpus": "killer (1268); killer move (954); move (973)"
- },
- {
-  "zh": "内功",
-  "en": "internal energy",
-  "status": "decide",
-  "n_train": 75,
-  "corpus": "internal energy (32); neigong (20); internal (36)"
- },
- {
-  "zh": "武功",
-  "en": "martial arts",
-  "status": "ok",
-  "n_train": 314,
-  "corpus": "martial arts (125); arts (125); martial (193)"
- },
- {
-  "zh": "轻功",
-  "en": "lightness kungfu",
-  "status": "decide",
-  "n_train": 22,
-  "corpus": "lightness (17); lightness kungfu (10); kungfu (10)"
- },
- {
-  "zh": "江湖",
-  "en": "jianghu",
-  "status": "ok",
-  "n_train": 59,
-  "corpus": "jianghu (24); the jianghu (8); name (9)"
- },
- {
-  "zh": "武林",
-  "en": "wulin",
-  "status": "decide",
-  "n_train": 35,
-  "corpus": "wulin (9); the martial (7); heroes (5)"
- },
- {
-  "zh": "炉鼎",
-  "en": "furnace",
-  "status": "decide",
-  "n_train": 6,
-  "corpus": "test tube (3); tube (3); cauldron (3)"
- }
+  {"zh": "前辈", "en": "Senior", "category": "honorifics", "status": "ok"},
+  {"zh": "晚辈", "en": "Junior", "category": "honorifics", "status": "ok"},
+  {"zh": "道友", "en": "Fellow Daoist", "category": "honorifics", "status": "ok"},
+  {"zh": "道长", "en": "Daoist Priest", "category": "honorifics", "status": "ok"},
+  {"zh": "施主", "en": "Benefactor", "category": "honorifics", "status": "ok"},
+  {"zh": "师兄", "en": "Senior Brother", "category": "honorifics", "status": "ok"},
+  {"zh": "师弟", "en": "Junior Brother", "category": "honorifics", "status": "ok"},
+  {"zh": "师姐", "en": "Senior Sister", "category": "honorifics", "status": "ok"},
+  {"zh": "师妹", "en": "Junior Sister", "category": "honorifics", "status": "ok"},
+  {"zh": "师叔", "en": "Martial Uncle", "category": "honorifics", "status": "ok"},
+  {"zh": "师伯", "en": "Martial Uncle", "category": "honorifics", "status": "ok"},
+  {"zh": "师祖", "en": "Grandmaster", "category": "honorifics", "status": "ok"},
+  {"zh": "师侄", "en": "Martial Nephew", "category": "honorifics", "status": "ok"},
+  {"zh": "师父", "en": "Master", "category": "honorifics", "status": "ok"},
+  {"zh": "师尊", "en": "Master", "category": "honorifics", "status": "ok"},
+  {"zh": "贤侄", "en": "Junior", "category": "honorifics", "status": "ok"},
+  {"zh": "贤弟", "en": "Junior Brother", "category": "honorifics", "status": "ok"},
+  {"zh": "弟子", "en": "disciple", "category": "honorifics", "status": "ok"},
+  {"zh": "太上长老", "en": "Supreme Elder", "category": "honorifics", "status": "ok"},
+  {"zh": "大长老", "en": "Grand Elder", "category": "honorifics", "status": "ok"},
+  {"zh": "长老", "en": "Elder", "category": "honorifics", "status": "ok"},
+  {"zh": "掌门", "en": "Sect Leader", "category": "honorifics", "status": "ok"},
+  {"zh": "少宗主", "en": "Young Sect Master", "category": "honorifics", "status": "ok"},
+  {"zh": "宗主", "en": "Sect Master", "category": "honorifics", "status": "ok"},
+  {"zh": "门主", "en": "Sect Master", "category": "honorifics", "status": "ok"},
+  {"zh": "阁主", "en": "Pavilion Master", "category": "honorifics", "status": "ok"},
+  {"zh": "谷主", "en": "Valley Master", "category": "honorifics", "status": "ok"},
+  {"zh": "殿主", "en": "Hall Master", "category": "honorifics", "status": "ok"},
+  {"zh": "老祖", "en": "Ancestor", "category": "honorifics", "status": "ok"},
+  {"zh": "少爷", "en": "Young Master", "category": "honorifics", "status": "ok"},
+  {"zh": "公子", "en": "Young Master", "category": "honorifics", "status": "ok"},
+  {"zh": "小姐", "en": "Miss", "category": "honorifics", "status": "ok"},
+  {"zh": "少侠", "en": "Young Hero", "category": "honorifics", "status": "ok"},
+  {"zh": "阁下", "en": "Your Excellency", "category": "honorifics", "status": "ok"},
+  {"zh": "炼丹师", "en": "Alchemist", "category": "honorifics", "status": "ok"},
+  {"zh": "炼器师", "en": "Weapon Refiner", "category": "honorifics", "status": "ok"},
+  {"zh": "阵法师", "en": "formation master", "category": "honorifics", "status": "ok"},
+  {"zh": "散修", "en": "rogue cultivator", "category": "honorifics", "status": "ok"},
+  {"zh": "修士", "en": "cultivator", "category": "honorifics", "status": "ok"},
+
+  {"zh": "修为", "en": "cultivation base", "category": "cultivation", "status": "ok"},
+  {"zh": "炼气期", "en": "Qi Condensation stage", "category": "cultivation", "status": "ok"},
+  {"zh": "炼气境", "en": "Qi Condensation realm", "category": "cultivation", "status": "ok"},
+  {"zh": "炼气", "en": "Qi Condensation", "category": "cultivation", "status": "ok"},
+  {"zh": "练气", "en": "Qi Condensation", "category": "cultivation", "status": "ok"},
+  {"zh": "筑基期", "en": "Foundation Establishment stage", "category": "cultivation", "status": "ok"},
+  {"zh": "筑基境", "en": "Foundation Establishment realm", "category": "cultivation", "status": "ok"},
+  {"zh": "筑基", "en": "Foundation Establishment", "category": "cultivation", "status": "ok"},
+  {"zh": "结丹", "en": "Core Formation", "category": "cultivation", "status": "ok"},
+  {"zh": "金丹期", "en": "Golden Core stage", "category": "cultivation", "status": "ok"},
+  {"zh": "金丹境", "en": "Golden Core realm", "category": "cultivation", "status": "ok"},
+  {"zh": "金丹", "en": "Golden Core", "category": "cultivation", "status": "ok"},
+  {"zh": "元婴期", "en": "Nascent Soul stage", "category": "cultivation", "status": "ok"},
+  {"zh": "元婴境", "en": "Nascent Soul realm", "category": "cultivation", "status": "ok"},
+  {"zh": "元婴", "en": "Nascent Soul", "category": "cultivation", "status": "ok"},
+  {"zh": "化神期", "en": "Soul Formation stage", "category": "cultivation", "status": "ok"},
+  {"zh": "化神境", "en": "Soul Formation realm", "category": "cultivation", "status": "ok"},
+  {"zh": "化神", "en": "Soul Formation", "category": "cultivation", "status": "ok"},
+  {"zh": "合体期", "en": "Form Synthesis stage", "category": "cultivation", "status": "ok"},
+  {"zh": "合体境", "en": "Unity realm", "category": "cultivation", "status": "ok"},
+  {"zh": "大乘期", "en": "Mahayana stage", "category": "cultivation", "status": "ok"},
+  {"zh": "大乘境", "en": "Mahayana realm", "category": "cultivation", "status": "ok"},
+  {"zh": "渡劫期", "en": "Tribulation stage", "category": "cultivation", "status": "ok"},
+  {"zh": "渡劫", "en": "tribulation", "category": "cultivation", "status": "ok"},
+  {"zh": "后天境", "en": "Postnatal realm", "category": "cultivation", "status": "ok"},
+  {"zh": "先天境", "en": "Xiantian realm", "category": "cultivation", "status": "ok"},
+  {"zh": "大宗师", "en": "Martial Grandmaster", "category": "cultivation", "status": "ok"},
+  {"zh": "宗师", "en": "Grandmaster", "category": "cultivation", "status": "ok"},
+  {"zh": "闭关", "en": "seclusion", "category": "cultivation", "status": "ok"},
+  {"zh": "打坐", "en": "meditate", "category": "cultivation", "status": "ok"},
+  {"zh": "心魔", "en": "inner demon", "category": "cultivation", "status": "ok"},
+  {"zh": "天劫", "en": "heavenly tribulation", "category": "cultivation", "status": "ok"},
+  {"zh": "雷劫", "en": "thunder tribulation", "category": "cultivation", "status": "ok"},
+  {"zh": "走火入魔", "en": "qi deviation", "category": "cultivation", "status": "ok"},
+  {"zh": "辟谷", "en": "fasting", "category": "cultivation", "status": "ok"},
+  {"zh": "元神", "en": "primordial spirit", "category": "cultivation", "status": "ok"},
+  {"zh": "神魂", "en": "divine soul", "category": "cultivation", "status": "ok"},
+  {"zh": "神识", "en": "divine sense", "category": "cultivation", "status": "ok"},
+  {"zh": "灵识", "en": "spiritual sense", "category": "cultivation", "status": "ok"},
+  {"zh": "血脉", "en": "bloodline", "category": "cultivation", "status": "ok"},
+  {"zh": "灵根", "en": "spirit root", "category": "cultivation", "status": "ok"},
+  {"zh": "瓶颈", "en": "bottleneck", "category": "cultivation", "status": "ok"},
+
+  {"zh": "灵气", "en": "spiritual qi", "category": "energy", "status": "ok"},
+  {"zh": "灵力", "en": "spiritual power", "category": "energy", "status": "ok"},
+  {"zh": "真气", "en": "true qi", "category": "energy", "status": "ok"},
+  {"zh": "真元", "en": "true essence", "category": "energy", "status": "ok"},
+  {"zh": "仙元", "en": "immortal essence", "category": "energy", "status": "ok"},
+  {"zh": "仙气", "en": "immortal qi", "category": "energy", "status": "ok"},
+  {"zh": "玄气", "en": "profound qi", "category": "energy", "status": "ok"},
+  {"zh": "魔气", "en": "demonic qi", "category": "energy", "status": "ok"},
+  {"zh": "鬼气", "en": "ghost qi", "category": "energy", "status": "ok"},
+  {"zh": "剑意", "en": "sword intent", "category": "energy", "status": "ok"},
+  {"zh": "刀意", "en": "saber intent", "category": "energy", "status": "ok"},
+  {"zh": "剑气", "en": "sword qi", "category": "energy", "status": "ok"},
+  {"zh": "杀意", "en": "killing intent", "category": "energy", "status": "ok"},
+  {"zh": "丹田", "en": "dantian", "category": "body", "status": "ok"},
+  {"zh": "经脉", "en": "meridians", "category": "body", "status": "ok"},
+  {"zh": "穴道", "en": "acupoints", "category": "body", "status": "ok"},
+  {"zh": "穴位", "en": "acupoints", "category": "body", "status": "ok"},
+  {"zh": "识海", "en": "sea of consciousness", "category": "body", "status": "ok"},
+  {"zh": "气海", "en": "Qi Sea", "category": "body", "status": "ok"},
+
+  {"zh": "内功", "en": "internal energy", "category": "martial", "status": "ok"},
+  {"zh": "内力", "en": "inner energy", "category": "martial", "status": "ok"},
+  {"zh": "武功", "en": "martial arts", "category": "martial", "status": "ok"},
+  {"zh": "武技", "en": "martial skill", "category": "martial", "status": "ok"},
+  {"zh": "轻功", "en": "lightness skill", "category": "martial", "status": "ok"},
+  {"zh": "身法", "en": "movement technique", "category": "martial", "status": "ok"},
+  {"zh": "功法", "en": "cultivation technique", "category": "martial", "status": "ok"},
+  {"zh": "心法", "en": "cultivation method", "category": "martial", "status": "ok"},
+  {"zh": "神通", "en": "divine ability", "category": "martial", "status": "ok"},
+  {"zh": "剑诀", "en": "sword art", "category": "martial", "status": "ok"},
+  {"zh": "杀招", "en": "killer move", "category": "martial", "status": "ok"},
+
+  {"zh": "下品灵石", "en": "low-grade spirit stones", "category": "items", "status": "ok"},
+  {"zh": "中品灵石", "en": "mid-grade spirit stones", "category": "items", "status": "ok"},
+  {"zh": "上品灵石", "en": "high-grade spirit stones", "category": "items", "status": "ok"},
+  {"zh": "极品灵石", "en": "top-grade spirit stones", "category": "items", "status": "ok"},
+  {"zh": "灵石", "en": "spirit stones", "category": "items", "status": "ok"},
+  {"zh": "仙石", "en": "immortal stones", "category": "items", "status": "ok"},
+  {"zh": "储物袋", "en": "storage bag", "category": "items", "status": "ok"},
+  {"zh": "储物戒", "en": "storage ring", "category": "items", "status": "ok"},
+  {"zh": "空间戒指", "en": "spatial ring", "category": "items", "status": "ok"},
+  {"zh": "乾坤袋", "en": "Cosmos Sack", "category": "items", "status": "ok"},
+  {"zh": "本命法宝", "en": "natal magic treasure", "category": "items", "status": "ok"},
+  {"zh": "法宝", "en": "magic treasure", "category": "items", "status": "ok"},
+  {"zh": "法器", "en": "magic artifact", "category": "items", "status": "ok"},
+  {"zh": "灵器", "en": "spirit artifact", "category": "items", "status": "ok"},
+  {"zh": "仙器", "en": "immortal artifact", "category": "items", "status": "ok"},
+  {"zh": "神器", "en": "divine artifact", "category": "items", "status": "ok"},
+  {"zh": "飞剑", "en": "flying sword", "category": "items", "status": "ok"},
+  {"zh": "玉简", "en": "jade slip", "category": "items", "status": "ok"},
+  {"zh": "玉佩", "en": "jade pendant", "category": "items", "status": "ok"},
+  {"zh": "传音符", "en": "sound-transmission talisman", "category": "items", "status": "ok"},
+  {"zh": "符箓", "en": "talisman", "category": "items", "status": "ok"},
+  {"zh": "符篆", "en": "talisman", "category": "items", "status": "ok"},
+  {"zh": "丹药", "en": "medicinal pill", "category": "items", "status": "ok"},
+  {"zh": "灵药", "en": "spirit medicine", "category": "items", "status": "ok"},
+  {"zh": "灵草", "en": "spirit herb", "category": "items", "status": "ok"},
+  {"zh": "仙丹", "en": "immortal pill", "category": "items", "status": "ok"},
+  {"zh": "丹方", "en": "pill formula", "category": "items", "status": "ok"},
+  {"zh": "炼丹", "en": "alchemy", "category": "items", "status": "ok"},
+  {"zh": "丹炉", "en": "pill furnace", "category": "items", "status": "ok"},
+  {"zh": "药鼎", "en": "medicinal cauldron", "category": "items", "status": "ok"},
+  {"zh": "聚灵阵", "en": "Spirit Gathering Formation", "category": "items", "status": "ok"},
+  {"zh": "传送阵", "en": "teleportation array", "category": "items", "status": "ok"},
+  {"zh": "阵法", "en": "formation", "category": "items", "status": "ok"},
+
+  {"zh": "江湖", "en": "jianghu", "category": "world", "status": "ok"},
+  {"zh": "武林", "en": "wulin", "category": "world", "status": "ok"},
+  {"zh": "宗门", "en": "sect", "category": "world", "status": "ok"},
+  {"zh": "门派", "en": "sect", "category": "world", "status": "ok"},
+  {"zh": "外门", "en": "Outer Sect", "category": "world", "status": "ok"},
+  {"zh": "内门", "en": "Inner Sect", "category": "world", "status": "ok"},
+  {"zh": "核心弟子", "en": "core disciple", "category": "world", "status": "ok"},
+  {"zh": "亲传弟子", "en": "direct disciple", "category": "world", "status": "ok"},
+  {"zh": "记名弟子", "en": "honorary disciple", "category": "world", "status": "ok"},
+  {"zh": "正道", "en": "righteous path", "category": "world", "status": "ok"},
+  {"zh": "魔道", "en": "demonic path", "category": "world", "status": "ok"},
+  {"zh": "邪道", "en": "unorthodox path", "category": "world", "status": "ok"},
+  {"zh": "魔修", "en": "demonic cultivator", "category": "world", "status": "ok"},
+  {"zh": "剑修", "en": "sword cultivator", "category": "world", "status": "ok"},
+  {"zh": "体修", "en": "body cultivator", "category": "world", "status": "ok"},
+  {"zh": "鬼修", "en": "ghost cultivator", "category": "world", "status": "ok"},
+  {"zh": "秘境", "en": "mystic realm", "category": "world", "status": "ok"},
+  {"zh": "福地", "en": "blessed land", "category": "world", "status": "ok"},
+  {"zh": "洞天", "en": "grotto-heaven", "category": "world", "status": "ok"},
+  {"zh": "洞府", "en": "cave abode", "category": "world", "status": "ok"},
+  {"zh": "藏经阁", "en": "Scripture Pavilion", "category": "world", "status": "ok"},
+  {"zh": "炼丹房", "en": "alchemy room", "category": "world", "status": "ok"},
+  {"zh": "妖兽", "en": "demonic beast", "category": "creatures", "status": "ok"},
+  {"zh": "灵兽", "en": "spirit beast", "category": "creatures", "status": "ok"},
+  {"zh": "妖丹", "en": "beast core", "category": "creatures", "status": "ok"},
+  {"zh": "兽核", "en": "beast core", "category": "creatures", "status": "ok"},
+  {"zh": "蛊师", "en": "Gu Master", "category": "gu", "status": "ok"},
+  {"zh": "蛊仙", "en": "Gu Immortal", "category": "gu", "status": "ok"},
+  {"zh": "蛊虫", "en": "Gu worm", "category": "gu", "status": "ok"},
+
+  {"zh": "滴血认主", "en": "bind with blood", "category": "gestures", "status": "ok"},
+  {"zh": "天材地宝", "en": "heavenly treasures", "category": "idiom", "status": "ok"}
 ]

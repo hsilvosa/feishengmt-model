@@ -48,7 +48,7 @@ Speed on an RTX 3060 with llama.cpp (the same windows for every model): 1.73 s p
 
 ## Use it
 
-The `pipeline/` folder contains the glossary and the translation CLI. It cuts the text into windows of paragraphs and
+The `pipeline/` folder contains **Glossary v2** (175 curated genre terms, non-overlapping span matching, `时辰`/`一炷香`/`一盏茶`/`一刻钟` time rules, convention presets `core`/`ri`/`martial`/`pinyin`, and per-novel `--glossary` overrides) and the translation CLI. It cuts the text into windows of paragraphs and
 checks the answer, so use it for English.
 
 ```bash
@@ -58,6 +58,8 @@ llama-server -m feishengmt/{{GGUF_FILE}} -c 8192 -np 4 --jinja --port 8080
 # in another terminal
 cd feishengmt/pipeline
 python -m webnovel_mt.translate chapter_zh.txt -o chapter_en.txt --url http://127.0.0.1:8080
+# optional: pass a per-novel glossary (.json/.tsv/.csv) or convention preset
+python -m webnovel_mt.translate chapter_zh.txt -o chapter_en.txt --url http://127.0.0.1:8080 --glossary novel_terms.tsv --glossary-preset core
 ```
 
 `-np 4` with `-c 8192` gives each of the four parallel slots 2,048 tokens of context: enough for a window of up to 400

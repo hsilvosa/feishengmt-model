@@ -1,0 +1,35 @@
+{
+  "ri": {
+    "元石": "primeval stones",
+    "真元": "primeval essence",
+    "仙窍": "immortal aperture",
+    "福地": "blessed land",
+    "洞天": "grotto-heaven",
+    "杀招": "killer move",
+    "储物袋": "bag of holding",
+    "金丹": "Gold Core",
+    "道痕": "dao marks",
+    "宝黄天": "treasure yellow heaven"
+  },
+  "martial": {
+    "师兄": "Senior Martial Brother",
+    "师弟": "Junior Martial Brother",
+    "师姐": "Senior Martial Sister",
+    "师妹": "Junior Martial Sister",
+    "师叔": "Martial Uncle",
+    "师伯": "Martial Uncle"
+  },
+  "pinyin": {
+    "师兄": "Shixiong",
+    "师弟": "Shidi",
+    "师姐": "Shijie",
+    "师妹": "Shimei",
+    "师叔": "Shishu",
+    "师伯": "Shibo",
+    "前辈": "Qianbei",
+    "晚辈": "Wanbei",
+    "道友": "Daoyou",
+    "江湖": "jianghu",
+    "武林": "wulin"
+  }
+}

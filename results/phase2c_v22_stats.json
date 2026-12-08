@@ -1,0 +1,98 @@
+{
+  "base": "hsilvosa/feishengmt",
+  "oracle_stats": {
+    "multilang": {
+      "es": {
+        "valid_total": 2326,
+        "kept": 2000,
+        "mean_qe": -10.16,
+        "winners": {
+          "30b": 961,
+          "index2b": 1039
+        }
+      },
+      "fr": {
+        "valid_total": 2341,
+        "kept": 2000,
+        "mean_qe": -17.51,
+        "winners": {
+          "30b": 849,
+          "index2b": 1151
+        }
+      },
+      "id": {
+        "valid_total": 2371,
+        "kept": 2000,
+        "mean_qe": -6.67,
+        "winners": {
+          "index2b": 990,
+          "30b": 1010
+        }
+      },
+      "ja": {
+        "valid_total": 2322,
+        "kept": 2000,
+        "mean_qe": 13.95,
+        "winners": {
+          "30b": 895,
+          "index2b": 1105
+        }
+      },
+      "ko": {
+        "valid_total": 2286,
+        "kept": 2000,
+        "mean_qe": 6.0,
+        "winners": {
+          "30b": 1109,
+          "index2b": 891
+        }
+      },
+      "pt": {
+        "valid_total": 2357,
+        "kept": 2000,
+        "mean_qe": -7.21,
+        "winners": {
+          "index2b": 879,
+          "30b": 1121
+        }
+      }
+    },
+    "classical": {
+      "valid_total": 9006,
+      "kept": 6000,
+      "mean_qe": -33.62,
+      "winners": {
+        "30b": 3227,
+        "index2b": 2773
+      }
+    }
+  },
+  "sft_counts": {
+    "scale_train_gold": 107437,
+    "sentences_gold_plus_boost": 4392,
+    "term_preset_2x": 2064,
+    "term_sparse_core": 1500,
+    "classical_oracle": 6000,
+    "multilang_oracle": 12000
+  },
+  "dpo_pairs": 5257,
+  "dpo_steps": 328,
+  "dpo_stats": {
+    "en_kept": 3511,
+    "en_chosen_index2b": 1134,
+    "rej_nl": 333,
+    "rej_struct": 955,
+    "rej_gloss_or_lang": 430,
+    "en_small_gap": 51,
+    "rej_cjk": 400,
+    "en_no_valid": 38,
+    "classical_kept": 547,
+    "classical_chosen_index2b": 113,
+    "classical_no_valid": 451,
+    "classical_small_gap": 2,
+    "multilang_kept": 1199,
+    "multilang_chosen_index2b": 425,
+    "multilang_no_valid": 1
+  },
+  "train_secs": 700.3
+}

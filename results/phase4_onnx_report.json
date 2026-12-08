@@ -1,0 +1,97 @@
+{
+  "variants": {
+    "v22_18b_onnx_bs32": {
+      "onnx_graph_mb": 0.36,
+      "weights_mb": 1009.78,
+      "weights_mib": 963.0,
+      "total_mb": 1010.14,
+      "kv_tensors": 128,
+      "kv_dim3_static_128": true,
+      "ext_tensors": 389,
+      "rope_shapes": {
+        "cos_cache": [
+          8192,
+          64
+        ],
+        "sin_cache": [
+          8192,
+          64
+        ]
+      },
+      "tokenizer_class": "PreTrainedTokenizerFast",
+      "build_secs": 1.2,
+      "pre_rope_trim_weights_mb": 1074.79,
+      "rope_saved_mb": 65.01
+    },
+    "v22_18b_onnx_bs128_kq": {
+      "onnx_graph_mb": 0.39,
+      "weights_mb": 932.83,
+      "weights_mib": 889.61,
+      "total_mb": 933.22,
+      "kv_tensors": 128,
+      "kv_dim3_static_128": true,
+      "ext_tensors": 518,
+      "rope_shapes": {
+        "cos_cache": [
+          8192,
+          64
+        ],
+        "sin_cache": [
+          8192,
+          64
+        ]
+      },
+      "tokenizer_class": "PreTrainedTokenizerFast",
+      "build_secs": 560.6,
+      "pre_rope_trim_weights_mb": 997.84,
+      "rope_saved_mb": 65.01
+    },
+    "v2_mini_onnx_bs32": {
+      "onnx_graph_mb": 0.27,
+      "weights_mb": 665.26,
+      "weights_mib": 634.44,
+      "total_mb": 665.53,
+      "kv_tensors": 96,
+      "kv_dim3_static_128": true,
+      "ext_tensors": 293,
+      "rope_shapes": {
+        "cos_cache": [
+          8192,
+          64
+        ],
+        "sin_cache": [
+          8192,
+          64
+        ]
+      },
+      "tokenizer_class": "PreTrainedTokenizerFast",
+      "build_secs": 27.7,
+      "pre_rope_trim_weights_mb": 730.27,
+      "rope_saved_mb": 65.01
+    },
+    "v2_mini_onnx_bs128_kq": {
+      "onnx_graph_mb": 0.29,
+      "weights_mb": 614.61,
+      "weights_mib": 586.14,
+      "total_mb": 614.91,
+      "kv_tensors": 96,
+      "kv_dim3_static_128": true,
+      "ext_tensors": 390,
+      "rope_shapes": {
+        "cos_cache": [
+          8192,
+          64
+        ],
+        "sin_cache": [
+          8192,
+          64
+        ]
+      },
+      "tokenizer_class": "PreTrainedTokenizerFast",
+      "build_secs": 374.0,
+      "pre_rope_trim_weights_mb": 679.63,
+      "rope_saved_mb": 65.02
+    }
+  },
+  "total_secs": 963.6
+}

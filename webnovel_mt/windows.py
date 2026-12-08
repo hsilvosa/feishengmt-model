@@ -150,7 +150,8 @@ def valid(src, n_lines, out):
     return not grams or max(grams.values()) < 4
 
 
-def translate_documents_windows(texts, translate_prompts, cap=400, use_glossary=True):
+def translate_documents_windows(texts, translate_prompts, cap=400, use_glossary=True, extra_glossary=None,
+                                glossary_map=None):
     """Translate several documents paragraph by paragraph in windows. Every round sends the pending windows of all the
     documents in one call, so batches stay full. `translate_prompts` maps a list of prompts to their translations."""
     plans = [plan(t, cap) for t in texts]
@@ -159,7 +160,8 @@ def translate_documents_windows(texts, translate_prompts, cap=400, use_glossary=
     while pending:
         srcs = [window_source(plans[d][1], w) for d, w in pending]
         if use_glossary:
-            prompts = [glossary.build_prompt(s, glossary.entries_for(simplify(s))) for s, _ in srcs]
+            prompts = [glossary.build_prompt(s, glossary.entries_for(simplify(s), extra=extra_glossary,
+                                                                     glossary=glossary_map)) for s, _ in srcs]
         else:
             prompts = [glossary.PLAIN.format(src=s) for s, _ in srcs]
         retry = []
@@ -201,6 +203,8 @@ def drop_closers_of_continued_quotes(src_lines, out_lines):
     return out
 
 
-def translate_document_windows(text, translate_prompts, cap=400, use_glossary=True):
+def translate_document_windows(text, translate_prompts, cap=400, use_glossary=True, extra_glossary=None,
+                               glossary_map=None):
     """Translate `text` paragraph by paragraph in windows (see translate_documents_windows)."""
-    return translate_documents_windows([text], translate_prompts, cap, use_glossary)[0]
+    return translate_documents_windows([text], translate_prompts, cap, use_glossary,
+                                       extra_glossary=extra_glossary, glossary_map=glossary_map)[0]
